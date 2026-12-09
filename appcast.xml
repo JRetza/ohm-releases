@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Wed, 09 Dec 2026 08:24:33 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.2</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Chat now scans uploaded and dropped images locally via Apple Vision (objects, scenes, OCR text, faces, animals, barcodes, and color palette) with zero extra downloads
+- Added public-sharing confirmation warnings in Community & Store before posting or listing
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.2/OHM-1.0.2-macOS-arm64.dmg" length="107765829" type="application/octet-stream" sparkle:edSignature="MFLIe5zect+mHeWgIeU972BqsroIIY95+0Hy1GqXAYBUj9WQtndRzgg7QO/tsZOna3oOwim1w+bKLyCvpFwECQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.2/OHM3-2.delta" sparkle:deltaFrom="2" length="1271426" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FFXrWNFRwKdk3uGsXpnOsoX1WmvcqYgZaAfHbgfQYnF7mur5E9wFshj56TA+1ky6G2EKce2lY9EN4vMl7dBxBw=="/>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.2/OHM3-1.delta" sparkle:deltaFrom="1" length="1373782" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IPlepcV3gmoUfl6I5jS38Aqvk7pSoMqBW7a/+43rVSnBidOmgdxZSgm2laVudiydSGxrxVTCcQOuPB2VdBTTAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Wed, 09 Dec 2026 07:56:53 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.1</link>
