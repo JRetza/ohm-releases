@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.3</title>
+            <pubDate>Wed, 09 Dec 2026 09:25:42 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.3</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Automatic background download & install for signed OHM updates is now enabled by default (applies safely on relaunch and never interrupts active renders or model downloads)
+- Added an inline "Automatically download & install future updates" checkbox directly inside the Update Available and What's New dialogs
+- Synced update preferences two-way between OHM Settings (⌘,) and Sparkle so your choice always stays saved
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.3/OHM-1.0.3-macOS-arm64.dmg" length="107772897" type="application/octet-stream" sparkle:edSignature="QLhT8fzLwjrIhSScGUhMhsOgdUbOE0onDEpOFo+eGu7kp9U723QAARvDc+oii1pAmZfohE5LPL6XMTIUspGxAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.3/OHM4-3.delta" sparkle:deltaFrom="3" length="1013730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9lCya70amxDPUczQL1Y803IWv/PhvMqRjvFcnSGURbfsySrkt/hEmVwYAMqW8s7tJcXdNxRhPDZsXSqDJVbjAQ=="/>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.3/OHM4-2.delta" sparkle:deltaFrom="2" length="1301498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yiAx7xbx4lQ8tadQZLWaBmDZFoOtpcQhZLUFQbcffmtet6lLUkIaqC5rCvoFrEpIvAiOr5lshk4P3sHnfQPfAg=="/>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.3/OHM4-1.delta" sparkle:deltaFrom="1" length="1355162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="e/QWCepV8ksizbkOU659eCSRS8Hn1ckowSvLIXfVn3vpimfScb5tnCn1DrB12PNDFY7CK/jJ6Uzk3lQw+3k/Bg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.2</title>
             <pubDate>Wed, 09 Dec 2026 08:24:33 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.2</link>
@@ -35,18 +54,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.1/OHM2-1.delta" sparkle:deltaFrom="1" length="1148574" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="599YHxbabBorqHXrwixGb+jR+YXzNJvdCZmEIapFC5dCUmYWtJpotK8P1X1b4ys32ckgOiXNafzOczhRxD49Bw=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Tue, 08 Dec 2026 21:49:55 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.0</link>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Initial OHM 1.0.0 release
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.0/OHM-1.0.0-macOS-arm64.dmg" length="107734670" type="application/octet-stream" sparkle:edSignature="+Yf/eK8jG4+BdWejprJyttp++q+mpSrm4/4tU3imtguhiRmOmEoBXUU2UMsipiPCondRhqF4RteoqeNFoND2Bg=="/>
         </item>
     </channel>
 </rss>
