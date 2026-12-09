@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Wed, 09 Dec 2026 07:56:53 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.1</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Chat now scans uploaded and dropped images locally via Apple Vision (objects, scenes, OCR text, faces, animals, barcodes, and color palette) with zero extra downloads
+- Added public-sharing confirmation warnings in Community & Store before posting or listing
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.1/OHM-1.0.1-macOS-arm64.dmg" length="107747693" type="application/octet-stream" sparkle:edSignature="CkKRL6hfYS5itj3cHBkRGp2kR2oYYcPq/r9nKtfx/8m/vgkecq20kBlwhXF1KQlSm1MknkHEFpdO0NdN+3QGAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.1/OHM2-1.delta" sparkle:deltaFrom="1" length="1148574" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="599YHxbabBorqHXrwixGb+jR+YXzNJvdCZmEIapFC5dCUmYWtJpotK8P1X1b4ys32ckgOiXNafzOczhRxD49Bw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Tue, 08 Dec 2026 21:49:55 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.0</link>
