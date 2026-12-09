@@ -11,7 +11,6 @@
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[- Pressing Enter (or Numpad Enter) on any delete or clear confirmation dialog across OHM now immediately confirms the action, while Escape cancels safely
-- Simplified navigation in release builds to focus on the local Studio, Library, and Models experience (Community & Creator Store are hidden until launch)
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.9/OHM-1.0.9-macOS-arm64.dmg" length="107712801" type="application/octet-stream" sparkle:edSignature="EhXNEwlKpBn/n9j+Fd8eZobRWIVOQBK1c/o/Z2k2aaLi7acPEdzCzVAwoCTAGfBEyXQPUiBVM8rnZHJnDuL8DA=="/>
             <sparkle:deltas>
