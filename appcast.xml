@@ -3,6 +3,27 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.6</title>
+            <pubDate>Wed, 09 Dec 2026 10:59:57 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.6</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added a Model Switcher pill directly in the Notebook toolbar so you can switch local LLMs without leaving your note
+- Added hover tooltips to the Models storage bar showing exact drive space used by other programs & macOS, used by OHM, and free space
+- Background auto-updates now trigger Sparkle's silent delta download immediately when a new release is detected (no longer waiting for the 12-hour timer)
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.6/OHM-1.0.6-macOS-arm64.dmg" length="107778820" type="application/octet-stream" sparkle:edSignature="4DsFUtVZ7j0OzeXlZNjJunOKyIn0qBJTsjPL8gzJNUdWSUW8mCMx+x9cAST+Xrj88euSO/zVQW6Ps4W97vtVAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.6/OHM7-6.delta" sparkle:deltaFrom="6" length="668570" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MyUd5IiHqWBM/Ya/2gB3QAr8QMNGSeiz4wyRDCeQukKXfC6LAuTP/SygvFNl0MNN4tMZVDbZ2rkcWvwAtr3fAQ=="/>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.6/OHM7-5.delta" sparkle:deltaFrom="5" length="925122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Lz7I7lzQKXEcreAWNtaGmFNfJrOU+A4r3kCoSw+jVM/34Z/dhY3SSu1z5a/Vch8qB9FDj/DoGECkmGz5mizACQ=="/>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.6/OHM7-4.delta" sparkle:deltaFrom="4" length="1066822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bSk5OmrP6Kvp8BhT3eLk1hXszQsMUnnMP9CQbqsIRYyLIvdeqrl1/yTS9qYFJ/k2sxBAPa5Vv1Docv/YmM5JBA=="/>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.6/OHM7-3.delta" sparkle:deltaFrom="3" length="1102090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jqotpD1QcJZsYvkP28n68vQNOdUk1x4jPnGmc3qBDj7PigjKhZoLBKUiO6U+JNBqA43LIksovz/wCQWHCpQwBA=="/>
+                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.6/OHM7-2.delta" sparkle:deltaFrom="2" length="1320474" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Zl1Oj4bNy0FfFmB3HdMW1ZMHv1Gm+0qwiTrOO0qAmVbSPzxwZdaiLgv6fXfs1QimIhUhavNl3xSFp1ZbcUNAAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.5</title>
             <pubDate>Wed, 09 Dec 2026 09:45:16 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.5</link>
@@ -39,25 +60,6 @@
                 <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.4/OHM5-3.delta" sparkle:deltaFrom="3" length="1056282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LeaFIIRqVhBbClXIBuxKB+3QAUVNQrPiTsdlX3qxlsi1Dl/6I3jveE8tAHZ/83fdDHviQvLJ/cok7zxZaxlbCw=="/>
                 <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.4/OHM5-2.delta" sparkle:deltaFrom="2" length="1302306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p3z7DY717OuOj7wiu2xw075Kdb5k/rRl8ShJKpIm9mODUocVcryptol34fBfl3BxEq75InhMVN8PKLLQj7A5Cw=="/>
                 <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.4/OHM5-1.delta" sparkle:deltaFrom="1" length="1384014" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wO6P0EXFkH9iotxY2YV53bVQvMhKje7wKVq79ia8htKuYLgC9PBOsvV3BGuqnPbMfNp+ok1w38/RiBpZWFcTDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.3</title>
-            <pubDate>Wed, 09 Dec 2026 09:25:42 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.3</link>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Automatic background download & install for signed OHM updates is now enabled by default (applies safely on relaunch and never interrupts active renders or model downloads)
-- Added an inline "Automatically download & install future updates" checkbox directly inside the Update Available and What's New dialogs
-- Synced update preferences two-way between OHM Settings (⌘,) and Sparkle so your choice always stays saved
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.3/OHM-1.0.3-macOS-arm64.dmg" length="107772897" type="application/octet-stream" sparkle:edSignature="QLhT8fzLwjrIhSScGUhMhsOgdUbOE0onDEpOFo+eGu7kp9U723QAARvDc+oii1pAmZfohE5LPL6XMTIUspGxAw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.3/OHM4-3.delta" sparkle:deltaFrom="3" length="1013730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9lCya70amxDPUczQL1Y803IWv/PhvMqRjvFcnSGURbfsySrkt/hEmVwYAMqW8s7tJcXdNxRhPDZsXSqDJVbjAQ=="/>
-                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.3/OHM4-2.delta" sparkle:deltaFrom="2" length="1301498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yiAx7xbx4lQ8tadQZLWaBmDZFoOtpcQhZLUFQbcffmtet6lLUkIaqC5rCvoFrEpIvAiOr5lshk4P3sHnfQPfAg=="/>
-                <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.3/OHM4-1.delta" sparkle:deltaFrom="1" length="1355162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="e/QWCepV8ksizbkOU659eCSRS8Hn1ckowSvLIXfVn3vpimfScb5tnCn1DrB12PNDFY7CK/jJ6Uzk3lQw+3k/Bg=="/>
             </sparkle:deltas>
         </item>
     </channel>
