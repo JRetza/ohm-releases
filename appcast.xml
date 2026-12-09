@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>OHM</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Tue, 08 Dec 2026 21:49:55 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.0</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Initial OHM 1.0.0 release
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.0/OHM-1.0.0-macOS-arm64.dmg" length="107734670" type="application/octet-stream" sparkle:edSignature="+Yf/eK8jG4+BdWejprJyttp++q+mpSrm4/4tU3imtguhiRmOmEoBXUU2UMsipiPCondRhqF4RteoqeNFoND2Bg=="/>
+        </item>
+    </channel>
+</rss>
