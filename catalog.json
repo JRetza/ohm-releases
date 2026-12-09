@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T17:13:33Z",
+  "generated_at": "2026-12-09T21:46:53Z",
   "models": [
     {
       "id": "qwen2.5-3b-instruct-q4km",
@@ -14,7 +14,8 @@
       "size_gb": 2.1,
       "min_ram_gb": 4.0,
       "direct_download": true,
-      "released_at": "2024-09-19"
+      "released_at": "2024-09-19",
+      "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
     },
     {
       "id": "gemma-3-4b-it-q4km",
@@ -28,7 +29,8 @@
       "size_gb": 2.5,
       "min_ram_gb": 6.0,
       "direct_download": true,
-      "released_at": "2025-03-12"
+      "released_at": "2025-03-12",
+      "sha256": "04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19"
     },
     {
       "id": "qwen2.5-7b-instruct-q4km",
@@ -42,7 +44,8 @@
       "size_gb": 4.7,
       "min_ram_gb": 8.0,
       "direct_download": true,
-      "released_at": "2024-09-19"
+      "released_at": "2024-09-19",
+      "sha256": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423"
     },
     {
       "id": "llama-3.1-8b-q4km",
@@ -56,7 +59,8 @@
       "size_gb": 4.9,
       "min_ram_gb": 8.0,
       "direct_download": true,
-      "released_at": "2024-07-23"
+      "released_at": "2024-07-23",
+      "sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c"
     },
     {
       "id": "qwen3-8b-q4km",
@@ -70,7 +74,8 @@
       "size_gb": 5.0,
       "min_ram_gb": 8.0,
       "direct_download": true,
-      "released_at": "2025-04-29"
+      "released_at": "2025-04-29",
+      "sha256": "120307ba529eb2439d6c430d94104dabd578497bc7bfe7e322b5d9933b449bd4"
     },
     {
       "id": "qwen3.5-9b-q4km",
@@ -85,7 +90,8 @@
       "min_ram_gb": 10.0,
       "direct_download": true,
       "released_at": "2026-03-01",
-      "replaces_id": "qwen2.5-7b-instruct-q4km"
+      "replaces_id": "qwen2.5-7b-instruct-q4km",
+      "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
     },
     {
       "id": "gemma-3-12b-it-q4km",
@@ -99,7 +105,8 @@
       "size_gb": 7.3,
       "min_ram_gb": 14.0,
       "direct_download": true,
-      "released_at": "2025-03-12"
+      "released_at": "2025-03-12",
+      "sha256": "15b8fd9d8672cd4240c178c217ca781409291f34e353d2e913b29c7602ceb3ff"
     },
     {
       "id": "qwen2.5-14b-instruct-q4km",
@@ -113,7 +120,8 @@
       "size_gb": 9.0,
       "min_ram_gb": 16.0,
       "direct_download": true,
-      "released_at": "2024-09-19"
+      "released_at": "2024-09-19",
+      "sha256": "e47ad95dad6ff848b431053b375adb5d39321290ea2c638682577dafca87c008"
     },
     {
       "id": "qwen3-14b-q4km",
@@ -128,7 +136,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2025-04-29",
-      "replaces_id": "qwen2.5-14b-instruct-q4km"
+      "replaces_id": "qwen2.5-14b-instruct-q4km",
+      "sha256": "5eaa0870bd81ed3b58a630a271234cfa604e43ffb3a19cd68e54a80dd9d52a66"
     },
     {
       "id": "deepseek-r1-14b-q4km",
@@ -142,7 +151,8 @@
       "size_gb": 9.0,
       "min_ram_gb": 16.0,
       "direct_download": true,
-      "released_at": "2025-01-20"
+      "released_at": "2025-01-20",
+      "sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c"
     },
     {
       "id": "phi-4-14b-q4km",
@@ -156,7 +166,8 @@
       "size_gb": 8.9,
       "min_ram_gb": 16.0,
       "direct_download": true,
-      "released_at": "2025-01-08"
+      "released_at": "2025-01-08",
+      "sha256": "01e1f25b3e6931054c6c2227b06f4969828434eebc299e8e171f55dab6814485"
     },
     {
       "id": "mistral-small-3.1-24b-q4km",
@@ -170,7 +181,8 @@
       "size_gb": 14.3,
       "min_ram_gb": 24.0,
       "direct_download": true,
-      "released_at": "2025-03-17"
+      "released_at": "2025-03-17",
+      "sha256": "6d670773c3908584349d41a5048d1472226b593c881fd394e8ac196c802e81e2"
     },
     {
       "id": "mistral-small-3.2-24b-q4km",
@@ -185,7 +197,8 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2025-06-20",
-      "replaces_id": "mistral-small-3.1-24b-q4km"
+      "replaces_id": "mistral-small-3.1-24b-q4km",
+      "sha256": "a3cc56310807ed0d145eaf9f018ccda9ae7ad8edb41ec870aa2454b0d4700b3c"
     },
     {
       "id": "gemma-3-27b-it-q4km",
@@ -199,7 +212,8 @@
       "size_gb": 16.6,
       "min_ram_gb": 24.0,
       "direct_download": true,
-      "released_at": "2025-03-12"
+      "released_at": "2025-03-12",
+      "sha256": "f1b699659942c777bd3ec0bcb527d6ebf34ae14ca76e3af103d58d0c9cbdadee"
     },
     {
       "id": "qwen3-30b-a3b-q4km",
@@ -213,7 +227,8 @@
       "size_gb": 18.6,
       "min_ram_gb": 28.0,
       "direct_download": true,
-      "released_at": "2025-04-29"
+      "released_at": "2025-04-29",
+      "sha256": "9f1a24700a339b09c06009b729b5c809e0b64c213b8af5b711b3dbdfd0c5ba48"
     },
     {
       "id": "qwen3-32b-q4km",
@@ -227,7 +242,8 @@
       "size_gb": 19.8,
       "min_ram_gb": 32.0,
       "direct_download": true,
-      "released_at": "2025-04-29"
+      "released_at": "2025-04-29",
+      "sha256": "8df67573b2c23484e02ec7af295e39bed7ee774f3771d5fda2978265b59370e7"
     },
     {
       "id": "deepseek-r1-32b-q4km",
@@ -241,7 +257,8 @@
       "size_gb": 19.9,
       "min_ram_gb": 32.0,
       "direct_download": true,
-      "released_at": "2025-01-20"
+      "released_at": "2025-01-20",
+      "sha256": "ca171ca03554ee20cf67ad6b540610ae7eabb95af00c0abd36bb73542e140fb5"
     },
     {
       "id": "llama-3.3-70b-q4km",
@@ -255,7 +272,8 @@
       "size_gb": 42.5,
       "min_ram_gb": 64.0,
       "direct_download": true,
-      "released_at": "2024-12-06"
+      "released_at": "2024-12-06",
+      "sha256": "d7f4f209208f984fe95af82d014171f9d05427029746b1ae08297f102a6ddee4"
     },
     {
       "id": "dreamshaper-8-sd15",
@@ -269,7 +287,8 @@
       "size_gb": 2.1,
       "min_ram_gb": 8.0,
       "direct_download": true,
-      "released_at": "2023-07-28"
+      "released_at": "2023-07-28",
+      "sha256": "879db523c30d3b9017143d56705015e15a2cb5628762c11d086fed9538abd7fd"
     },
     {
       "id": "z-image-turbo",
@@ -298,7 +317,8 @@
       "size_gb": 6.9,
       "min_ram_gb": 12.0,
       "direct_download": true,
-      "released_at": "2023-11-28"
+      "released_at": "2023-11-28",
+      "sha256": "e869ac7d6942cb327d68d5ed83a40447aadf20e0c3358d98b2cc9e270db0da26"
     },
     {
       "id": "animagine-xl-4",
@@ -312,7 +332,8 @@
       "size_gb": 6.9,
       "min_ram_gb": 12.0,
       "direct_download": true,
-      "released_at": "2025-01-27"
+      "released_at": "2025-01-27",
+      "sha256": "1d5b43ff75b6ab598502d4c779d2fbfa3dceca51c60c3b609640a60772333916"
     },
     {
       "id": "cyberrealistic-xl",
@@ -326,7 +347,8 @@
       "size_gb": 6.9,
       "min_ram_gb": 12.0,
       "direct_download": true,
-      "released_at": "2025-02-15"
+      "released_at": "2025-02-15",
+      "sha256": "fd5e870b5bbce4bddeb64f4bb8e49c57f84ab793c0262a503f0123be435e667d"
     },
     {
       "id": "realvis-xl-5-lightning",
@@ -340,7 +362,8 @@
       "size_gb": 6.9,
       "min_ram_gb": 12.0,
       "direct_download": true,
-      "released_at": "2024-08-19"
+      "released_at": "2024-08-19",
+      "sha256": "fabcadd9330dcc4f9702063428d40b9d4d07168d8acefc819b8d1d9db466b3ec"
     },
     {
       "id": "realvis-xl-5-studio",
@@ -354,7 +377,8 @@
       "size_gb": 6.9,
       "min_ram_gb": 12.0,
       "direct_download": true,
-      "released_at": "2024-08-19"
+      "released_at": "2024-08-19",
+      "sha256": "6a35a7855770ae9820a3c931d4964c3817b6d9e3c6f9c4dabb5b3a94e5643b80"
     },
     {
       "id": "dreamshaper-xl-turbo",
@@ -368,7 +392,8 @@
       "size_gb": 6.9,
       "min_ram_gb": 12.0,
       "direct_download": true,
-      "released_at": "2024-02-01"
+      "released_at": "2024-02-01",
+      "sha256": "4496b36d48bfd7cfe4e5dbce3485db567bcefa2bef7238d290dbd45612125083"
     },
     {
       "id": "juggernaut-xl-v9",
@@ -382,7 +407,8 @@
       "size_gb": 7.1,
       "min_ram_gb": 12.0,
       "direct_download": true,
-      "released_at": "2024-02-23"
+      "released_at": "2024-02-23",
+      "sha256": "c9e3e68f89b8e38689e1097d4be4573cf308de4e3fd044c64ca697bdb4aa8bca"
     },
     {
       "id": "juggernaut-xi-v11",
@@ -397,7 +423,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2024-09-12",
-      "replaces_id": "juggernaut-xl-v9"
+      "replaces_id": "juggernaut-xl-v9",
+      "sha256": "33e58e86686f6b386c526682b5da9228ead4f91d994abd4b053442dc5b42719e"
     },
     {
       "id": "moss-image-sft",
@@ -498,7 +525,8 @@
       "size_gb": 0.35,
       "min_ram_gb": 4.0,
       "direct_download": true,
-      "released_at": "2025-01-01"
+      "released_at": "2025-01-01",
+      "sha256": "60703707bc05ccd48d60e1eb723f38b07d6e474795a0b6a588d7220400e0f7a4"
     },
     {
       "id": "kokoro-82m-int8-onnx",
@@ -513,7 +541,8 @@
       "min_ram_gb": 4.0,
       "direct_download": true,
       "released_at": "2025-01-15",
-      "min_app_version": "1.0.6"
+      "min_app_version": "1.0.6",
+      "sha256": "72c347230107ef8a31098ec4d468a605244beef5f1ed00db97efa13518800653"
     },
     {
       "id": "wan2.1-t2v-1.3b",
@@ -613,7 +642,8 @@
       "size_gb": 2.9,
       "min_ram_gb": 6.0,
       "direct_download": true,
-      "released_at": "2026-01-10"
+      "released_at": "2026-01-10",
+      "sha256": "e515c9ceb10ae503db22a201fade92167f757510d1247a65987f8b6ae9e296e7"
     },
     {
       "id": "qwen2.5-coder-7b-q4km",
@@ -627,7 +657,8 @@
       "size_gb": 4.7,
       "min_ram_gb": 8.0,
       "direct_download": true,
-      "released_at": "2024-11-12"
+      "released_at": "2024-11-12",
+      "sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c"
     },
     {
       "id": "qwen2.5-coder-14b-q4km",
@@ -641,7 +672,8 @@
       "size_gb": 9.0,
       "min_ram_gb": 16.0,
       "direct_download": true,
-      "released_at": "2024-11-12"
+      "released_at": "2024-11-12",
+      "sha256": "2946d28c9e1bb2bcae6d42e8678863a31775df6f740315c7d7e6d6b6411f5937"
     },
     {
       "id": "deepseek-coder-v2-lite-16b-q4km",
@@ -655,7 +687,8 @@
       "size_gb": 10.4,
       "min_ram_gb": 16.0,
       "direct_download": true,
-      "released_at": "2024-06-17"
+      "released_at": "2024-06-17",
+      "sha256": "603bd3f8a0281d16571da7c08bd661ee17ff0d1be6fcbd1b42242da257ef0bb8"
     },
     {
       "id": "devstral-small-24b-q4km",
@@ -669,7 +702,8 @@
       "size_gb": 14.3,
       "min_ram_gb": 24.0,
       "direct_download": true,
-      "released_at": "2025-07-10"
+      "released_at": "2025-07-10",
+      "sha256": "5578b1cd0733b496cdb2d309d9a275de2ea31681793c8f05f70f3adfa65a26c4"
     },
     {
       "id": "qwen3-coder-30b-a3b-q4km",
@@ -684,7 +718,8 @@
       "min_ram_gb": 28.0,
       "direct_download": true,
       "released_at": "2025-07-31",
-      "replaces_id": "qwen2.5-coder-14b-q4km"
+      "replaces_id": "qwen2.5-coder-14b-q4km",
+      "sha256": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad"
     },
     {
       "id": "qwen2.5-coder-32b-q4km",
@@ -698,7 +733,8 @@
       "size_gb": 19.9,
       "min_ram_gb": 32.0,
       "direct_download": true,
-      "released_at": "2024-11-12"
+      "released_at": "2024-11-12",
+      "sha256": "8e2fd78ff55e7cdf577fda257bac2776feb7d73d922613caf35468073807e815"
     },
     {
       "id": "nemotron-3.5-lightning-30b-a3b-q4km",
@@ -712,7 +748,8 @@
       "size_gb": 25.5,
       "min_ram_gb": 36.0,
       "direct_download": true,
-      "released_at": "2026-03-15"
+      "released_at": "2026-03-15",
+      "sha256": "b520a8992e94c4d61e6a0833edffc499a46f42522df446c290d75dc5787a9158"
     }
   ]
 }
