@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T13:57:43Z",
+  "generated_at": "2026-12-09T17:13:33Z",
   "models": [
     {
       "id": "qwen2.5-3b-instruct-q4km",
@@ -145,6 +145,20 @@
       "released_at": "2025-01-20"
     },
     {
+      "id": "phi-4-14b-q4km",
+      "display_name": "Microsoft Phi-4 14B Analyst",
+      "model_spec": "Phi-4-14B • GGUF Q4_K_M",
+      "subtitle": "Microsoft's dense 14B STEM, logic, and razor-sharp technical writing standout for 16–24 GB Macs.",
+      "kind": "text",
+      "hf_repo": "unsloth/phi-4-GGUF",
+      "filename": "phi-4-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/unsloth/phi-4-GGUF/resolve/main/phi-4-Q4_K_M.gguf",
+      "size_gb": 8.9,
+      "min_ram_gb": 16.0,
+      "direct_download": true,
+      "released_at": "2025-01-08"
+    },
+    {
       "id": "mistral-small-3.1-24b-q4km",
       "display_name": "Mistral Small 3.1 24B",
       "model_spec": "Mistral-Small-3.1-24B-Instruct • GGUF Q4_K_M",
@@ -157,6 +171,21 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2025-03-17"
+    },
+    {
+      "id": "mistral-small-3.2-24b-q4km",
+      "display_name": "Mistral Small 3.2 24B",
+      "model_spec": "Mistral-Small-3.2-24B-Instruct-2506 • GGUF Q4_K_M",
+      "subtitle": "Upgraded 24B European flagship with cleaner formatting, sharper instruction following & zero fluff.",
+      "kind": "text",
+      "hf_repo": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+      "filename": "Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF/resolve/main/Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M.gguf",
+      "size_gb": 14.3,
+      "min_ram_gb": 24.0,
+      "direct_download": true,
+      "released_at": "2025-06-20",
+      "replaces_id": "mistral-small-3.1-24b-q4km"
     },
     {
       "id": "gemma-3-27b-it-q4km",
@@ -185,6 +214,34 @@
       "min_ram_gb": 28.0,
       "direct_download": true,
       "released_at": "2025-04-29"
+    },
+    {
+      "id": "qwen3-32b-q4km",
+      "display_name": "Qwen3 32B Dense Flagship",
+      "model_spec": "Qwen3-32B • GGUF Q4_K_M",
+      "subtitle": "Dense 32B writing, long-document synthesis, and deep reasoning champion for 32–36 GB+ Macs.",
+      "kind": "text",
+      "hf_repo": "unsloth/Qwen3-32B-GGUF",
+      "filename": "Qwen3-32B-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/unsloth/Qwen3-32B-GGUF/resolve/main/Qwen3-32B-Q4_K_M.gguf",
+      "size_gb": 19.8,
+      "min_ram_gb": 32.0,
+      "direct_download": true,
+      "released_at": "2025-04-29"
+    },
+    {
+      "id": "deepseek-r1-32b-q4km",
+      "display_name": "DeepSeek-R1 32B Deep Researcher",
+      "model_spec": "DeepSeek-R1-Distill-Qwen-32B • GGUF Q4_K_M",
+      "subtitle": "Flagship 32B chain-of-thought reasoning engine for hard math, strategy, and deep research on 32–36 GB+ Macs.",
+      "kind": "text",
+      "hf_repo": "unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF",
+      "filename": "DeepSeek-R1-Distill-Qwen-32B-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF/resolve/main/DeepSeek-R1-Distill-Qwen-32B-Q4_K_M.gguf",
+      "size_gb": 19.9,
+      "min_ram_gb": 32.0,
+      "direct_download": true,
+      "released_at": "2025-01-20"
     },
     {
       "id": "llama-3.3-70b-q4km",
@@ -286,6 +343,20 @@
       "released_at": "2024-08-19"
     },
     {
+      "id": "realvis-xl-5-studio",
+      "display_name": "RealVisXL 5.0 Studio (Full Photoreal)",
+      "model_spec": "RealVisXL V5.0 • Full 25-Step SDXL (.safetensors)",
+      "subtitle": "Full non-distilled studio portrait, product & architectural photography champion with maximum skin and lighting fidelity.",
+      "kind": "image",
+      "hf_repo": "SG161222/RealVisXL_V5.0",
+      "filename": "RealVisXL_V5.0_fp16.safetensors",
+      "download_url": "https://huggingface.co/SG161222/RealVisXL_V5.0/resolve/main/RealVisXL_V5.0_fp16.safetensors",
+      "size_gb": 6.9,
+      "min_ram_gb": 12.0,
+      "direct_download": true,
+      "released_at": "2024-08-19"
+    },
+    {
       "id": "dreamshaper-xl-turbo",
       "display_name": "DreamShaper XL Turbo (Concept & Fantasy)",
       "model_spec": "DreamShaper XL v2.1 Turbo • 6-Step SDXL (.safetensors)",
@@ -312,6 +383,21 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2024-02-23"
+    },
+    {
+      "id": "juggernaut-xi-v11",
+      "display_name": "Juggernaut XI v11 (Cinema Flagship)",
+      "model_spec": "Juggernaut XI v11 by RunDiffusion • SDXL (.safetensors)",
+      "subtitle": "RunDiffusion's latest flagship SDXL cinema, portrait, and hyper-detailed worldbuilding checkpoint.",
+      "kind": "image",
+      "hf_repo": "RunDiffusion/Juggernaut-XI-v11",
+      "filename": "Juggernaut-XI-byRunDiffusion.safetensors",
+      "download_url": "https://huggingface.co/RunDiffusion/Juggernaut-XI-v11/resolve/main/Juggernaut-XI-byRunDiffusion.safetensors",
+      "size_gb": 7.1,
+      "min_ram_gb": 12.0,
+      "direct_download": true,
+      "released_at": "2024-09-12",
+      "replaces_id": "juggernaut-xl-v9"
     },
     {
       "id": "moss-image-sft",
@@ -342,10 +428,25 @@
       "released_at": "2024-08-01"
     },
     {
+      "id": "flux-dev-bundle",
+      "display_name": "FLUX.1-dev Pro Studio (20-Step Flagship)",
+      "model_spec": "FLUX.1-dev Q4_K + T5-XXL + CLIP-L + VAE (Metal Bundle)",
+      "subtitle": "Black Forest Labs' flagship high-detail pro diffusion model for maximum lighting realism, hands, and typography on 24–36 GB+ Macs.",
+      "kind": "image",
+      "hf_repo": "leejet/FLUX.1-dev-gguf",
+      "filename": "flux-dev",
+      "download_url": "bundle:flux-dev",
+      "size_gb": 12.4,
+      "min_ram_gb": 24.0,
+      "direct_download": true,
+      "released_at": "2024-08-01",
+      "min_app_version": "1.0.6"
+    },
+    {
       "id": "ace-step-v15-turbo",
-      "display_name": "ACE-Step 1.5 Neural Music Studio",
+      "display_name": "ACE-Step 1.5 Turbo Fast (0.6B LM)",
       "model_spec": "ACE-Step 1.5 Turbo • 48kHz Stereo GGUF Pack (Apple Metal)",
-      "subtitle": "Real studio songs with singing vocals, guitars, drums, orchestras & synths — 100% offline on Apple Metal (~3.1 GB).",
+      "subtitle": "Fast, compact songs with vocals, guitars, drums & synths — 100% offline on any 8 GB+ Apple Silicon Mac (~3.1 GB).",
       "kind": "music",
       "hf_repo": "Serveurperso/ACE-Step-1.5-GGUF",
       "filename": "acestep-v15-turbo",
@@ -356,9 +457,39 @@
       "released_at": "2026-01-15"
     },
     {
+      "id": "ace-step-v15-studio",
+      "display_name": "ACE-Step 1.5 Studio (1.7B LM + Q8)",
+      "model_spec": "ACE-Step 1.5 Turbo Q8_0 + 1.7B Composer LM (48kHz Metal)",
+      "subtitle": "3× smarter songwriting composer with crisp Q8_0 audio synthesis — ideal sweet spot for 12–16 GB+ Macs.",
+      "kind": "music",
+      "hf_repo": "Serveurperso/ACE-Step-1.5-GGUF",
+      "filename": "acestep-v15-studio",
+      "download_url": "bundle:acestep-v15-studio",
+      "size_gb": 5.7,
+      "min_ram_gb": 12.0,
+      "direct_download": true,
+      "released_at": "2026-02-01",
+      "min_app_version": "1.0.6"
+    },
+    {
+      "id": "ace-step-v15-xl-pro",
+      "display_name": "ACE-Step 1.5 XL Pro (4B LM + XL DiT)",
+      "model_spec": "ACE-Step 1.5 XL Turbo Q8_0 + 4B Composer LM (48kHz Metal)",
+      "subtitle": "Flagship 4B composer + XL 4B synthesizer for rich studio arrangements, complex chords & expressive lead vocals on 16–36 GB+ Macs.",
+      "kind": "music",
+      "hf_repo": "Serveurperso/ACE-Step-1.5-GGUF",
+      "filename": "acestep-v15-xl-pro",
+      "download_url": "bundle:acestep-v15-xl-pro",
+      "size_gb": 9.9,
+      "min_ram_gb": 16.0,
+      "direct_download": true,
+      "released_at": "2026-02-20",
+      "min_app_version": "1.0.6"
+    },
+    {
       "id": "kokoro-82m-onnx",
       "display_name": "Kokoro-82M Neural Voice Studio",
-      "model_spec": "Kokoro-82M v1.0 • 24kHz Neural TTS (53 Studio Voices)",
+      "model_spec": "Kokoro-82M v1.0 FP32 • 24kHz Neural TTS (53 Studio Voices)",
       "subtitle": "Warm, human-grade narration & two-host podcasts running 100% offline (~350 MB, 4× real-time on Apple Silicon).",
       "kind": "voice",
       "hf_repo": "hexgrad/Kokoro-82M (sherpa-onnx)",
@@ -368,6 +499,21 @@
       "min_ram_gb": 4.0,
       "direct_download": true,
       "released_at": "2025-01-01"
+    },
+    {
+      "id": "kokoro-82m-int8-onnx",
+      "display_name": "Kokoro-82M Compact Fast (INT8)",
+      "model_spec": "Kokoro-82M v1.0 INT8 • 24kHz Neural TTS (53 Studio Voices)",
+      "subtitle": "Same 53 studio US/UK voices at 1/3 the disk footprint (~132 MB) with ultra-low memory overhead on any Mac.",
+      "kind": "voice",
+      "hf_repo": "hexgrad/Kokoro-82M (sherpa-onnx)",
+      "filename": "kokoro-int8-multi-lang-v1_0.tar.bz2",
+      "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_0.tar.bz2",
+      "size_gb": 0.13,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2025-01-15",
+      "min_app_version": "1.0.6"
     },
     {
       "id": "wan2.1-t2v-1.3b",
@@ -411,6 +557,21 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2025-02-25"
+    },
+    {
+      "id": "wan2.1-i2v-14b-q4km",
+      "display_name": "Wan 2.1 I2V Cinema Pro (14B Image → Video)",
+      "model_spec": "Wan2.1-I2V-14B-480P • GGUF Q4_K_M + CLIP Vision",
+      "subtitle": "Dedicated 14B Image-to-Video flagship for animating OHM artwork and photos with cinema motion on 28–36 GB+ Macs.",
+      "kind": "video",
+      "hf_repo": "city96/Wan2.1-I2V-14B-480P-gguf",
+      "filename": "wan21-i2v-14b-bundle",
+      "download_url": "bundle:wan21-i2v-14b",
+      "size_gb": 16.5,
+      "min_ram_gb": 28.0,
+      "direct_download": true,
+      "released_at": "2025-02-25",
+      "min_app_version": "1.0.6"
     },
     {
       "id": "triposr-3d-fast",
@@ -483,6 +644,34 @@
       "released_at": "2024-11-12"
     },
     {
+      "id": "deepseek-coder-v2-lite-16b-q4km",
+      "display_name": "DeepSeek-Coder-V2 Lite (16B MoE)",
+      "model_spec": "DeepSeek-Coder-V2-Lite-Instruct • GGUF Q4_K_M (2.4B Active MoE)",
+      "subtitle": "Ultra-fast 16B Mixture-of-Experts coder with only 2.4B active params — snappy scripts & web apps on 16 GB Macs.",
+      "kind": "code",
+      "hf_repo": "bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF",
+      "filename": "DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF/resolve/main/DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf",
+      "size_gb": 10.4,
+      "min_ram_gb": 16.0,
+      "direct_download": true,
+      "released_at": "2024-06-17"
+    },
+    {
+      "id": "devstral-small-24b-q4km",
+      "display_name": "Devstral Small 24B (Agentic Engineer)",
+      "model_spec": "Devstral-Small-2507-24B • GGUF Q4_K_M",
+      "subtitle": "Mistral + All Hands AI's dedicated 24B software engineering model for multi-file apps, debugging & architecture on 24–36 GB Macs.",
+      "kind": "code",
+      "hf_repo": "unsloth/Devstral-Small-2507-GGUF",
+      "filename": "Devstral-Small-2507-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/resolve/main/Devstral-Small-2507-Q4_K_M.gguf",
+      "size_gb": 14.3,
+      "min_ram_gb": 24.0,
+      "direct_download": true,
+      "released_at": "2025-07-10"
+    },
+    {
       "id": "qwen3-coder-30b-a3b-q4km",
       "display_name": "Pro App & Game Architect",
       "model_spec": "Qwen3-Coder-30B-A3B-Instruct • GGUF Q4_K_M",
@@ -496,6 +685,20 @@
       "direct_download": true,
       "released_at": "2025-07-31",
       "replaces_id": "qwen2.5-coder-14b-q4km"
+    },
+    {
+      "id": "qwen2.5-coder-32b-q4km",
+      "display_name": "Qwen2.5-Coder 32B Dense Flagship",
+      "model_spec": "Qwen2.5-Coder-32B-Instruct • GGUF Q4_K_M",
+      "subtitle": "Dense 32B coding powerhouse for rock-solid Rust, Swift, Python, shaders & complex playable games on 32–36 GB+ Macs.",
+      "kind": "code",
+      "hf_repo": "bartowski/Qwen2.5-Coder-32B-Instruct-GGUF",
+      "filename": "Qwen2.5-Coder-32B-Instruct-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-32B-Instruct-GGUF/resolve/main/Qwen2.5-Coder-32B-Instruct-Q4_K_M.gguf",
+      "size_gb": 19.9,
+      "min_ram_gb": 32.0,
+      "direct_download": true,
+      "released_at": "2024-11-12"
     },
     {
       "id": "nemotron-3.5-lightning-30b-a3b-q4km",
