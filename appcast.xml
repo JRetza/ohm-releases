@@ -10,8 +10,9 @@
             <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Chat now scans uploaded and dropped images locally via Apple Vision (objects, scenes, OCR text, faces, animals, barcodes, and color palette) with zero extra downloads
-- Added public-sharing confirmation warnings in Community & Store before posting or listing
+            <description sparkle:format="markdown"><![CDATA[- Added a slowly blinking blue "Update Available" button in the upper-right header when a new OHM release is ready
+- Added a "What's New" pill and release notes dialog after updating (including for users with automatic updates enabled), plus quick access from About and Settings
+- Added an explicit "Automatically download & install updates" toggle in Settings (⌘,)
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.2/OHM-1.0.2-macOS-arm64.dmg" length="107765829" type="application/octet-stream" sparkle:edSignature="MFLIe5zect+mHeWgIeU972BqsroIIY95+0Hy1GqXAYBUj9WQtndRzgg7QO/tsZOna3oOwim1w+bKLyCvpFwECQ=="/>
             <sparkle:deltas>
