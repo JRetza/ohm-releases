@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T02:31:54Z",
+  "generated_at": "2026-12-10T05:59:26Z",
   "models": [
     {
       "id": "qwen2.5-3b-instruct-q4km",
@@ -589,6 +589,51 @@
       "released_at": "2025-01-15",
       "min_app_version": "1.0.6",
       "sha256": "72c347230107ef8a31098ec4d468a605244beef5f1ed00db97efa13518800653"
+    },
+    {
+      "id": "whisper-base-en-q5",
+      "display_name": "Whisper Base English (Instant Voice)",
+      "model_spec": "Whisper Base.en \u2022 GGML Q5_1 (Apple Metal STT)",
+      "subtitle": "Ultra-fast ~60 MB offline speech recognition for instant voice prompts and live chat with near-zero RAM overhead.",
+      "kind": "stt",
+      "hf_repo": "ggerganov/whisper.cpp",
+      "filename": "ggml-base.en-q5_1.bin",
+      "download_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.en-q5_1.bin",
+      "size_gb": 0.06,
+      "min_ram_gb": 2.0,
+      "direct_download": true,
+      "released_at": "2024-06-01",
+      "sha256": "4baf70dd0d7c4247ba2b81fafd9c01005ac77c2f9ef064e00dcf195d0e2fdd2f"
+    },
+    {
+      "id": "whisper-small-q5",
+      "display_name": "Whisper Small Multilingual",
+      "model_spec": "Whisper Small \u2022 GGML Q5_1 (99 Languages \u2022 Metal STT)",
+      "subtitle": "Crisp punctuation, technical vocabulary, and 99-language offline voice recognition in under 200 MB.",
+      "kind": "stt",
+      "hf_repo": "ggerganov/whisper.cpp",
+      "filename": "ggml-small-q5_1.bin",
+      "download_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small-q5_1.bin",
+      "size_gb": 0.19,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2024-06-01",
+      "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb"
+    },
+    {
+      "id": "whisper-large-v3-turbo-q5",
+      "display_name": "Whisper Large-v3 Turbo (Studio Flagship)",
+      "model_spec": "Whisper Large-v3-Turbo \u2022 GGML Q5_0 (Apple Metal STT)",
+      "subtitle": "OpenAI's flagship fast multilingual speech recognizer \u2014 studio accuracy for accents, jargon, and live voice conversations (~574 MB).",
+      "kind": "stt",
+      "hf_repo": "ggerganov/whisper.cpp",
+      "filename": "ggml-large-v3-turbo-q5_0.bin",
+      "download_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo-q5_0.bin",
+      "size_gb": 0.57,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2024-10-01",
+      "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
     },
     {
       "id": "wan2.1-t2v-1.3b",
