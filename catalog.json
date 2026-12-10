@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T05:59:26Z",
+  "generated_at": "2026-12-10T21:35:00Z",
   "models": [
     {
       "id": "qwen2.5-3b-instruct-q4km",
@@ -63,6 +63,21 @@
       "sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c"
     },
     {
+      "id": "llama-3.1-8b-abliterated-q4km",
+      "display_name": "Llama 3.1 8B Abliterated",
+      "model_spec": "Meta-Llama-3.1-8B-Instruct-Abliterated \u2022 GGUF Q4_K_M",
+      "subtitle": "Uncensored abliterated Llama 3.1 8B for unfiltered creative fiction, red-teaming, and open brainstorming.",
+      "kind": "text",
+      "hf_repo": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "filename": "meta-llama-3.1-8b-instruct-abliterated.Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF/resolve/main/meta-llama-3.1-8b-instruct-abliterated.Q4_K_M.gguf",
+      "size_gb": 4.9,
+      "min_ram_gb": 8.0,
+      "direct_download": true,
+      "released_at": "2024-07-25",
+      "sha256": "c4735f9efaba8eb2c30113291652e3ffe13bf940b675ed61f6be749608b4f266"
+    },
+    {
       "id": "qwen3-8b-q4km",
       "display_name": "Qwen3 8B Hybrid Reasoner",
       "model_spec": "Qwen3-8B \u2022 GGUF Q4_K_M",
@@ -107,6 +122,21 @@
       "direct_download": true,
       "released_at": "2025-03-12",
       "sha256": "15b8fd9d8672cd4240c178c217ca781409291f34e353d2e913b29c7602ceb3ff"
+    },
+    {
+      "id": "mistral-nemo-12b-q4km",
+      "display_name": "Mistral Nemo 12B (128K Context)",
+      "model_spec": "Mistral-Nemo-Instruct-2407 12B \u2022 GGUF Q4_K_M",
+      "subtitle": "Mistral + NVIDIA 12B workhorse with 128K context, rich multilingual fluency, and expressive creative writing.",
+      "kind": "text",
+      "hf_repo": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+      "filename": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/resolve/main/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+      "size_gb": 7.5,
+      "min_ram_gb": 12.0,
+      "direct_download": true,
+      "released_at": "2024-07-18",
+      "sha256": "7c1a10d202d8788dbe5628dc962254d10654c853cae6aaeca0618f05490d4a46"
     },
     {
       "id": "qwen2.5-14b-instruct-q4km",
