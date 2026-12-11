@@ -3,6 +3,21 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.35</title>
+            <pubDate>Thu, 10 Dec 2026 21:30:34 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.35</link>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.0.35</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Expanded OHM Community into a richer social hub with quick posts for text, photos, video, music, and 3D creations, trending & media feeds, reposting, author-themed feed cards, and fully customizable creator profiles with custom color schemes, uploadable or AI-generated background wallpapers, profile anthems, Top 8 friends, and guestbook walls
+- Added a remaining-item counter badge to the macOS Dock icon whenever a tool is rendering a multi-item batch or queue
+- Expanded the macOS Menu Bar Companion menu with quick shortcuts for Profile, Community, and your 5 most recently used Studio tools
+- Improved background update checking so newly published app and catalog updates surface promptly while OHM stays open
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.35/OHM-1.0.35-macOS-arm64.dmg" length="109970058" type="application/octet-stream" sparkle:edSignature="PS5zrNP26PcpdlXWk4zoKfdLhOusQpC/jpiswz8H4OKNlMZWdluhrxKYz/ca0oC7aZg5MHoagYSXvTxqFH93Dg=="/>
+        </item>
+        <item>
             <title>1.0.34</title>
             <pubDate>Thu, 10 Dec 2026 20:22:15 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.34</link>
@@ -31,25 +46,6 @@
 - Softened Chat response typography with dedicated reading brightness and an adjustable Response Text Weight preference (defaulting to Light)
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.33/OHM-1.0.33-macOS-arm64.dmg" length="109809282" type="application/octet-stream" sparkle:edSignature="oxcxy26i6cLR00sbSHvKJEYXxtzMxzdKfPyNtyqGb0wp/7lK8YOWQL2LzurQuywagjCbrJCzS6lyJedtOcErAg=="/>
-        </item>
-        <item>
-            <title>1.0.32</title>
-            <pubDate>Thu, 10 Dec 2026 19:27:25 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.32</link>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>1.0.32</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added a Text Brightness preference (defaulting to a comfortable 64%) to soften white text across the app for dark-mode viewing
-- Added inline prompt editing and one-click submit or queue from the Library image prompt sidebar while preserving original image settings
-- Replaced the Models sidebar Cleanup button with a spacious Manage Storage modal showing a larger drive usage overview and model management controls
-- Saved new chats to the Chat sidebar immediately upon sending a message
-- Added native macOS Quick Look previewing, Dock progress tracking, offline completion alerts, an optional Menu Bar Companion, and right-click "Ask OHM Privately" Services support
-- Added an opt-in local API server in Preferences, cross-pillar "Send to" creative workflows (including 4-style locked-seed variations and Chat prompt refinement), and faster local Library search
-- Hardened reliability, privacy controls, Unified Memory management, download verification, and smooth UI responsiveness across all local engines
-- Automatically focused the prompt input whenever switching to any Studio tool
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.32/OHM-1.0.32-macOS-arm64.dmg" length="109792239" type="application/octet-stream" sparkle:edSignature="0PPiZAUP2SeDqimXL1d3p0HlmP6s7N8UKxFoLOUux+v7bAVa1bEFDb4emIenpM8X6jfVF9zGT3sEWXhGk5vSBg=="/>
         </item>
     </channel>
 </rss>
