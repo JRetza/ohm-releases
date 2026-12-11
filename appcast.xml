@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.50</title>
+            <pubDate>Fri, 11 Dec 2026 13:40:43 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.50</link>
+            <sparkle:version>56</sparkle:version>
+            <sparkle:shortVersionString>1.0.50</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Fixed an issue where moving focus back to OHM across Macs with Universal Control could trigger an unintended macOS clipboard paste prompt
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.50/OHM-1.0.50-macOS-arm64.dmg" length="110589761" type="application/octet-stream" sparkle:edSignature="zSwcRlmnwMSQKt8NPFiMb71ptUasGGe3bQ4Cz6Iz4uo1YinZ4zgG+AOGXg9ywBXxyJbVZK3a+v5p2PU4lmERAw=="/>
+        </item>
+        <item>
             <title>1.0.49</title>
             <pubDate>Fri, 11 Dec 2026 12:37:38 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.49</link>
@@ -50,18 +62,6 @@
 - Unified all app modals, preview lightboxes, and LAN Mesh dialogs to match the frosted obsidian Hardware Monitor styling
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.48/OHM-1.0.48-macOS-arm64.dmg" length="110499944" type="application/octet-stream" sparkle:edSignature="LsAps3fRysz3ySXK2W5KhAfz8TCtdhk93YMKppYVDaVCHanE3pmtZsjWr/ZcJMhUWWRCvIvUbUKk5kAKBB+iAw=="/>
-        </item>
-        <item>
-            <title>1.0.47</title>
-            <pubDate>Fri, 11 Dec 2026 10:29:02 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.47</link>
-            <sparkle:version>53</sparkle:version>
-            <sparkle:shortVersionString>1.0.47</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Hardened local engine lifecycle, integrated terminal process cleanup, speech dictation continuity, LAN Mesh / Local API concurrency, and low-disk storage handling for improved stability and memory safety
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.47/OHM-1.0.47-macOS-arm64.dmg" length="110306201" type="application/octet-stream" sparkle:edSignature="UdNoXWIA+LarBP15ZxFbOkZPCtS65XpaKv4qaSpY02/+b00zhBiQKCp+hkCgOaPMTI86RbWLCsel55E+ii77Cg=="/>
         </item>
     </channel>
 </rss>
