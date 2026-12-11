@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.42</title>
+            <pubDate>Fri, 11 Dec 2026 06:57:13 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.42</link>
+            <sparkle:version>46</sparkle:version>
+            <sparkle:shortVersionString>1.0.42</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Upgraded Tasks & Automation into a local Tasks Studio with saved 1-click tasks, recurring interval/daily schedules, folder watchers, starter templates, an inline script editor, and run logs
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.42/OHM-1.0.42-macOS-arm64.dmg" length="110134572" type="application/octet-stream" sparkle:edSignature="twK5YAng8ufY/u/n+W07oKY7kzLBrLViNj2L+E/VpDY+gobPIylgwfk6Yw7ErzfxzGIn1Q2SSlaIK/OaLpJ2Bw=="/>
+        </item>
+        <item>
             <title>1.0.41</title>
             <pubDate>Fri, 11 Dec 2026 01:16:03 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.41</link>
@@ -29,21 +41,6 @@
             <description sparkle:format="markdown"><![CDATA[OHM 1.0.40
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.40/OHM-1.0.40-macOS-arm64.dmg" length="110011987" type="application/octet-stream" sparkle:edSignature="v9PLH9OtfrALnUrk5NzEY7YQGPj04ubXpdtvAYhBiUMyPestdZj7fz4bKZPf8RNJcNuZmOmixOHMzvCY/PfJDQ=="/>
-        </item>
-        <item>
-            <title>1.0.39</title>
-            <pubDate>Thu, 10 Dec 2026 23:21:22 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.39</link>
-            <sparkle:version>43</sparkle:version>
-            <sparkle:shortVersionString>1.0.39</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added inline local image generation directly inside Chat via natural requests, iterative follow-up edits, and the `/imagine` slash command
-- Added Command+Click and middle-click to open links in new Browser tabs, plus New Tab and Open Link in New Tab options in right-click menus
-- Expanded OHM Community with additional creator profiles, posts, clubs, and guestbook activity
-- Unified the top-bar live hardware meter to open the full System Resources monitor directly on click
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.39/OHM-1.0.39-macOS-arm64.dmg" length="110011537" type="application/octet-stream" sparkle:edSignature="2368mZ4Z85QvZ/0w3SpcnN3ivmvVfqCvt9YMhEqE2Ghvs4tac/6r6u7AzBWVQIgddrMXyp1X2Zn0ers2C5QbDg=="/>
         </item>
     </channel>
 </rss>
