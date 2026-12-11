@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T01:23:38Z",
+  "generated_at": "2026-12-11T17:44:07Z",
   "models": [
     {
       "id": "qwen2.5-3b-instruct-q4km",
@@ -736,6 +736,20 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-03-04"
+    },
+    {
+      "id": "hunyuan3d-2mini-turbo",
+      "display_name": "Hunyuan3D-2mini Turbo (Pro 3D)",
+      "model_spec": "Hunyuan3D-2mini-Turbo \u2022 0.6B DiT + ShapeVAE ONNX (.GLB / .USDZ / .STL)",
+      "subtitle": "Next-gen 0.6B flow-matching 3D diffusion for sharp characters, faces, and hard surfaces \u2014 with UV texture baking & humanoid auto-rigging.",
+      "kind": "3d",
+      "hf_repo": "creador/hunyuan3d-2mini-turbo-onnx",
+      "filename": "hunyuan3d-2mini-turbo-bundle",
+      "download_url": "bundle:hunyuan3d-2mini-turbo",
+      "size_gb": 2.75,
+      "min_ram_gb": 12.0,
+      "direct_download": true,
+      "released_at": "2025-03-18"
     },
     {
       "id": "depth-anything-v2-small",
