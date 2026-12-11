@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T21:35:00Z",
+  "generated_at": "2026-12-11T01:23:38Z",
   "models": [
     {
       "id": "qwen2.5-3b-instruct-q4km",
