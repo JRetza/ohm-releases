@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.40</title>
+            <pubDate>Thu, 10 Dec 2026 23:24:43 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.40</link>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>1.0.40</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[OHM 1.0.40
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.40/OHM-1.0.40-macOS-arm64.dmg" length="110011987" type="application/octet-stream" sparkle:edSignature="v9PLH9OtfrALnUrk5NzEY7YQGPj04ubXpdtvAYhBiUMyPestdZj7fz4bKZPf8RNJcNuZmOmixOHMzvCY/PfJDQ=="/>
+        </item>
+        <item>
             <title>1.0.39</title>
             <pubDate>Thu, 10 Dec 2026 23:21:22 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.39</link>
@@ -31,18 +43,6 @@
 - Unified the top-bar live hardware meter to open the full System Resources monitor directly on click instead of a separate mini popover
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.38/OHM-1.0.38-macOS-arm64.dmg" length="110011575" type="application/octet-stream" sparkle:edSignature="D1gii5oO0I1nlRqZiTnI88xnZMpYsjDN8OMUl6Q3XsYSLHNi3vYXZqpukZ7dsiYB2SR6raHiyhy3sxkntnjxDA=="/>
-        </item>
-        <item>
-            <title>1.0.37</title>
-            <pubDate>Thu, 10 Dec 2026 22:23:25 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.37</link>
-            <sparkle:version>41</sparkle:version>
-            <sparkle:shortVersionString>1.0.37</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Fixed visual banding artifacts along the top edge of themed Community feed cards
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.37/OHM-1.0.37-macOS-arm64.dmg" length="109971401" type="application/octet-stream" sparkle:edSignature="LlyxQyJL940DBs+rPpAXDzk2fEh4K0G6FXNGnCuVbnKTKQKHiO5putyYoR423yFxOWYpFZX9lwP8lO/akAFuDw=="/>
         </item>
     </channel>
 </rss>
