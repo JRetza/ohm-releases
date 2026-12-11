@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.36</title>
+            <pubDate>Thu, 10 Dec 2026 21:56:38 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.36</link>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>1.0.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Expanded OHM Community with customizable creator profiles featuring custom color schemes, background art, profile music, Top 8 friends, guestbook walls, and author-themed feed cards
+- Enhanced the macOS Menu Bar Companion with quick shortcuts for Profile, Community, and your most recently used Studio tools, and fixed menu bar item responsiveness
+- Added a remaining-item counter badge to the macOS Dock icon during multi-item renders and queues
+- Improved background update checking so newly published app and catalog updates surface promptly while OHM stays open
+- Tightened spacing in the Library sidebar for projects and polished profile customization dialogs
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.36/OHM-1.0.36-macOS-arm64.dmg" length="109975154" type="application/octet-stream" sparkle:edSignature="/pWEPG5INT/yy9BiBMivUsqnTcXCkD35ycaM3qlE942qFNc2Z6TEm2tnJ59NfojshjCgEfjl6ZwKjIGV3nToAQ=="/>
+        </item>
+        <item>
             <title>1.0.35</title>
             <pubDate>Thu, 10 Dec 2026 21:30:34 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.35</link>
@@ -29,23 +45,6 @@
 - Refined the Updates and What's New dialog with cleaner layout organization and balanced footer controls
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.34/OHM-1.0.34-macOS-arm64.dmg" length="109831543" type="application/octet-stream" sparkle:edSignature="qufSEofj4EitCP6l9k/fKE7DRPv8e21QFaKVY7G0Z6FLmY1PxwNC0ZZaXqYm/i6O2fEwFaD0evnzJAHBjp4iBg=="/>
-        </item>
-        <item>
-            <title>1.0.33</title>
-            <pubDate>Thu, 10 Dec 2026 20:05:17 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.33</link>
-            <sparkle:version>35</sparkle:version>
-            <sparkle:shortVersionString>1.0.33</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Improved Chat toolbar clarity by separating the Persona switcher from a dedicated Settings button
-- Enabled the macOS Menu Bar Companion by default
-- Streamlined the top navigation and Studio toolbar into a more compact, organized layout
-- Refined the Community visual theme with a calmer, distinct atmosphere to separate public spaces from your private local workspace
-- Fixed opening saved image prompts from the Library so the full prompt text and style are restored accurately
-- Softened Chat response typography with dedicated reading brightness and an adjustable Response Text Weight preference (defaulting to Light)
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.33/OHM-1.0.33-macOS-arm64.dmg" length="109809282" type="application/octet-stream" sparkle:edSignature="oxcxy26i6cLR00sbSHvKJEYXxtzMxzdKfPyNtyqGb0wp/7lK8YOWQL2LzurQuywagjCbrJCzS6lyJedtOcErAg=="/>
         </item>
     </channel>
 </rss>
