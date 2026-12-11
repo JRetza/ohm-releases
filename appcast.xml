@@ -3,6 +3,19 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.43</title>
+            <pubDate>Fri, 11 Dec 2026 07:34:42 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.43</link>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>1.0.43</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Unified Apps and Games into a single Code workspace with a full desktop IDE experience, nested Files Explorer, workspace search, local Git support, and a multi-session integrated terminal
+- Fixed Command+W keyboard closing on detached preview windows
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.43/OHM-1.0.43-macOS-arm64.dmg" length="110216399" type="application/octet-stream" sparkle:edSignature="LLk9BDv1daqNq/lSju+4tv2dPRYtYVkiac5hNJuvAg3jP2Jfex0mJBPpGBdB7YD1816ZJF6EgqiRbxgMSdHLDg=="/>
+        </item>
+        <item>
             <title>1.0.42</title>
             <pubDate>Fri, 11 Dec 2026 06:57:13 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.42</link>
@@ -29,18 +42,6 @@
 - Expanded OHM Community with additional creator profiles, posts, clubs, guestbook activity, and two-character avatar monograms, and enhanced first-run onboarding with combined starter bundle download progress
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.41/OHM-1.0.41-macOS-arm64.dmg" length="110113115" type="application/octet-stream" sparkle:edSignature="uLY0jOQ3JCZbtc8/0Izyk+jSyULhwqbMzazWQJQ3evk8RLOD1c9AgQ8WE9eqW1y3C7CsNARVPadaSezAGRxUBA=="/>
-        </item>
-        <item>
-            <title>1.0.40</title>
-            <pubDate>Thu, 10 Dec 2026 23:24:43 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.40</link>
-            <sparkle:version>44</sparkle:version>
-            <sparkle:shortVersionString>1.0.40</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[OHM 1.0.40
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.40/OHM-1.0.40-macOS-arm64.dmg" length="110011987" type="application/octet-stream" sparkle:edSignature="v9PLH9OtfrALnUrk5NzEY7YQGPj04ubXpdtvAYhBiUMyPestdZj7fz4bKZPf8RNJcNuZmOmixOHMzvCY/PfJDQ=="/>
         </item>
     </channel>
 </rss>
