@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.44</title>
+            <pubDate>Fri, 11 Dec 2026 08:19:13 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.44</link>
+            <sparkle:version>49</sparkle:version>
+            <sparkle:shortVersionString>1.0.44</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Integrated the Code AI Prompt directly into the bottom workbench panel alongside Terminal, Problems, and Output to maximize vertical editor space
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.44/OHM-1.0.44-macOS-arm64.dmg" length="110283755" type="application/octet-stream" sparkle:edSignature="46OK7onYxjo5Z0q2g3sBE9kmpy3OPn6d3VksKmlqSefsE9k5QQgFD9Wj1Y5gngB+W5SYO3zjVyyoDSkvYlFqCQ=="/>
+        </item>
+        <item>
             <title>1.0.43</title>
             <pubDate>Fri, 11 Dec 2026 07:34:42 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.43</link>
@@ -30,18 +42,6 @@
 - Fixed Command+W keyboard closing on detached preview windows
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.43/OHM-1.0.43-macOS-arm64.dmg" length="110216399" type="application/octet-stream" sparkle:edSignature="LLk9BDv1daqNq/lSju+4tv2dPRYtYVkiac5hNJuvAg3jP2Jfex0mJBPpGBdB7YD1816ZJF6EgqiRbxgMSdHLDg=="/>
-        </item>
-        <item>
-            <title>1.0.42</title>
-            <pubDate>Fri, 11 Dec 2026 06:57:13 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.42</link>
-            <sparkle:version>46</sparkle:version>
-            <sparkle:shortVersionString>1.0.42</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Upgraded Tasks & Automation into a local Tasks Studio with saved 1-click tasks, recurring interval/daily schedules, folder watchers, starter templates, an inline script editor, and run logs
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.42/OHM-1.0.42-macOS-arm64.dmg" length="110134572" type="application/octet-stream" sparkle:edSignature="twK5YAng8ufY/u/n+W07oKY7kzLBrLViNj2L+E/VpDY+gobPIylgwfk6Yw7ErzfxzGIn1Q2SSlaIK/OaLpJ2Bw=="/>
         </item>
     </channel>
 </rss>
