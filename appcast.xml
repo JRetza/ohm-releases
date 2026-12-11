@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.51</title>
+            <pubDate>Fri, 11 Dec 2026 15:40:52 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.51</link>
+            <sparkle:version>57</sparkle:version>
+            <sparkle:shortVersionString>1.0.51</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added automatic Notebook saving when navigating away so both brand-new unsaved notes and edited notes are preserved seamlessly
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.51/OHM-1.0.51-macOS-arm64.dmg" length="110593788" type="application/octet-stream" sparkle:edSignature="2i+WeHnsjb+9E9OEJlT0o6UrIwv9A3qHr66HVUR6FDu9/O8AS+G0JYJFKXY5+X5zA5Q8yCQ5ZpF8ioR7edrADw=="/>
+        </item>
+        <item>
             <title>1.0.50</title>
             <pubDate>Fri, 11 Dec 2026 13:40:43 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.50</link>
@@ -36,32 +48,6 @@
 - Redesigned Voice & Podcast Studio into a full-window Director workspace with line-by-line multi-speaker script cards, single-line auditioning, inline pacing pauses, an auto-ducking background music bed and acoustic EQ mixer, mic dictation, expanded studio voices, WebVTT/chapter/Audiogram exports, and one-click Notebook-to-Podcast conversion
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.49/OHM-1.0.49-macOS-arm64.dmg" length="110593544" type="application/octet-stream" sparkle:edSignature="oWBT1R2m5aodaJ5Ow0naDt26MQtEb9hjotSSAAyZB+aSTivY7XHQPMtjhL3HWztp8tyqqMSQxyBv9hamMyL+Cg=="/>
-        </item>
-        <item>
-            <title>1.0.48</title>
-            <pubDate>Fri, 11 Dec 2026 11:47:33 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.48</link>
-            <sparkle:version>54</sparkle:version>
-            <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Redesigned the 3D Studio into a full-window Apple Metal viewport matching the Code and Browser frame styling, with an embedded bottom prompt dock, consolidated Export menu, collapsible Sculpt/CAD inspectors, and balanced obsidian studio lighting
-
-- Added Hunyuan3D-2mini Turbo (Pro 3D) to the local Models catalog alongside TripoSR 360°, with upgraded mesh smoothing, triangle decimation, multi-view color projection, embedded UV albedo texture baking, and Mixamo-compatible humanoid auto-rigging for Character mode
-
-- Expanded 3D CAD with Revolve, Loft, Sweep, Helical Thread, Knurl, and smooth fillet blending primitives, plus a live 3D-printability overhang heatmap (Print Check) right inside the Metal viewport
-
-- Improved Notebook saving so edits update the same note in place while keeping previous versions cleanly in Revision History instead of creating duplicate sidebar entries
-
-- Added one-click Send to Image, Video, and 3D actions for highlighted Notebook text, plus standard macOS text formatting shortcuts
-
-- Refined Studio and Notebook toolbars with larger, cleaner buttons and crisper background-render progress indicators
-
-- Unified Chat, Notebook, and Board workspaces into the same framed dark studio layout as Browser, Code, and 3D
-
-- Unified all app modals, preview lightboxes, and LAN Mesh dialogs to match the frosted obsidian Hardware Monitor styling
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.48/OHM-1.0.48-macOS-arm64.dmg" length="110499944" type="application/octet-stream" sparkle:edSignature="LsAps3fRysz3ySXK2W5KhAfz8TCtdhk93YMKppYVDaVCHanE3pmtZsjWr/ZcJMhUWWRCvIvUbUKk5kAKBB+iAw=="/>
         </item>
     </channel>
 </rss>
