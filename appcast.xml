@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.37</title>
+            <pubDate>Thu, 10 Dec 2026 22:23:25 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.37</link>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>1.0.37</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Fixed visual banding artifacts along the top edge of themed Community feed cards
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.37/OHM-1.0.37-macOS-arm64.dmg" length="109971401" type="application/octet-stream" sparkle:edSignature="LlyxQyJL940DBs+rPpAXDzk2fEh4K0G6FXNGnCuVbnKTKQKHiO5putyYoR423yFxOWYpFZX9lwP8lO/akAFuDw=="/>
+        </item>
+        <item>
             <title>1.0.36</title>
             <pubDate>Thu, 10 Dec 2026 21:56:38 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.36</link>
@@ -32,19 +44,6 @@
 - Improved background update checking so newly published app and catalog updates surface promptly while OHM stays open
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.35/OHM-1.0.35-macOS-arm64.dmg" length="109970058" type="application/octet-stream" sparkle:edSignature="PS5zrNP26PcpdlXWk4zoKfdLhOusQpC/jpiswz8H4OKNlMZWdluhrxKYz/ca0oC7aZg5MHoagYSXvTxqFH93Dg=="/>
-        </item>
-        <item>
-            <title>1.0.34</title>
-            <pubDate>Thu, 10 Dec 2026 20:22:15 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.34</link>
-            <sparkle:version>36</sparkle:version>
-            <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Accelerated app startup, live streaming responsiveness, long-context prompt ingestion, and model warm-up across Chat and Images
-- Refined the Updates and What's New dialog with cleaner layout organization and balanced footer controls
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.34/OHM-1.0.34-macOS-arm64.dmg" length="109831543" type="application/octet-stream" sparkle:edSignature="qufSEofj4EitCP6l9k/fKE7DRPv8e21QFaKVY7G0Z6FLmY1PxwNC0ZZaXqYm/i6O2fEwFaD0evnzJAHBjp4iBg=="/>
         </item>
     </channel>
 </rss>
