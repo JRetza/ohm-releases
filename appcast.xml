@@ -3,6 +3,21 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.39</title>
+            <pubDate>Thu, 10 Dec 2026 23:21:22 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.39</link>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>1.0.39</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added inline local image generation directly inside Chat via natural requests, iterative follow-up edits, and the `/imagine` slash command
+- Added Command+Click and middle-click to open links in new Browser tabs, plus New Tab and Open Link in New Tab options in right-click menus
+- Expanded OHM Community with additional creator profiles, posts, clubs, and guestbook activity
+- Unified the top-bar live hardware meter to open the full System Resources monitor directly on click
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.39/OHM-1.0.39-macOS-arm64.dmg" length="110011537" type="application/octet-stream" sparkle:edSignature="2368mZ4Z85QvZ/0w3SpcnN3ivmvVfqCvt9YMhEqE2Ghvs4tac/6r6u7AzBWVQIgddrMXyp1X2Zn0ers2C5QbDg=="/>
+        </item>
+        <item>
             <title>1.0.38</title>
             <pubDate>Thu, 10 Dec 2026 23:09:41 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.38</link>
@@ -28,22 +43,6 @@
             <description sparkle:format="markdown"><![CDATA[- Fixed visual banding artifacts along the top edge of themed Community feed cards
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.37/OHM-1.0.37-macOS-arm64.dmg" length="109971401" type="application/octet-stream" sparkle:edSignature="LlyxQyJL940DBs+rPpAXDzk2fEh4K0G6FXNGnCuVbnKTKQKHiO5putyYoR423yFxOWYpFZX9lwP8lO/akAFuDw=="/>
-        </item>
-        <item>
-            <title>1.0.36</title>
-            <pubDate>Thu, 10 Dec 2026 21:56:38 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.36</link>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>1.0.36</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Expanded OHM Community with customizable creator profiles featuring custom color schemes, background art, profile music, Top 8 friends, guestbook walls, and author-themed feed cards
-- Enhanced the macOS Menu Bar Companion with quick shortcuts for Profile, Community, and your most recently used Studio tools, and fixed menu bar item responsiveness
-- Added a remaining-item counter badge to the macOS Dock icon during multi-item renders and queues
-- Improved background update checking so newly published app and catalog updates surface promptly while OHM stays open
-- Tightened spacing in the Library sidebar for projects and polished profile customization dialogs
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.36/OHM-1.0.36-macOS-arm64.dmg" length="109975154" type="application/octet-stream" sparkle:edSignature="/pWEPG5INT/yy9BiBMivUsqnTcXCkD35ycaM3qlE942qFNc2Z6TEm2tnJ59NfojshjCgEfjl6ZwKjIGV3nToAQ=="/>
         </item>
     </channel>
 </rss>
