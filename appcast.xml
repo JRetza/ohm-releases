@@ -3,6 +3,19 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.55</title>
+            <pubDate>Sat, 12 Dec 2026 10:53:56 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.55</link>
+            <sparkle:version>61</sparkle:version>
+            <sparkle:shortVersionString>1.0.55</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added click-to-expand fullsize preview for the Live Concept thumbnail while generating 3D models
+- Redesigned the 3D live progress overlay to clearly display full stage status, progress bar, elapsed time, and remaining time estimate
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.55/OHM-1.0.55-macOS-arm64.dmg" length="110644875" type="application/octet-stream" sparkle:edSignature="4sjpaAwU42qMKjudSeujTXZOJBdpSeAeiz/5dP99YlAAAB3U2EcSgRW/zLiYMxPxA5eIvu74cc2ZXxft3HHECQ=="/>
+        </item>
+        <item>
             <title>1.0.54</title>
             <pubDate>Sat, 12 Dec 2026 09:30:51 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.54</link>
@@ -26,21 +39,6 @@
 - Fixed Image prompt history entries to display the full saved prompt, and added Clear All and Disable History privacy controls to Prompt History and Settings
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.53/OHM-1.0.53-macOS-arm64.dmg" length="110635175" type="application/octet-stream" sparkle:edSignature="c5vDU0Bj249oiAywfDMkYVZCk96cJPwCZs+YkW4gtuGI24SMMVdPO17ssfVsIkJDhBOr4bY6XlLwk72B4IvABw=="/>
-        </item>
-        <item>
-            <title>1.0.52</title>
-            <pubDate>Fri, 11 Dec 2026 23:49:56 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.52</link>
-            <sparkle:version>58</sparkle:version>
-            <sparkle:shortVersionString>1.0.52</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Improved 3D Studio with dedicated 3D engine and concept image model switching, hardware-matched optimal defaults, and live progressive preview while generating
-- Expanded Prompt History across all Studio tools with a refreshed unified dark glass design and cross-tool browsing
-- Preserved active Code Studio terminal sessions when navigating between tools and added full-height terminal maximize mode
-- Added automatic Notebook saving when navigating away from new or edited notes
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.52/OHM-1.0.52-macOS-arm64.dmg" length="110619195" type="application/octet-stream" sparkle:edSignature="PA91/9FWpSRCYwHj8xJNWXwziwn3u4eGib6/77k/87YqWqDHHbYqKEz3t3gW+8HOZuD/6r0mtnOSups6kXKwCA=="/>
         </item>
     </channel>
 </rss>
