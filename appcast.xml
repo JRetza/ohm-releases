@@ -3,6 +3,21 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.58</title>
+            <pubDate>Sat, 12 Dec 2026 13:38:08 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.58</link>
+            <sparkle:version>64</sparkle:version>
+            <sparkle:shortVersionString>1.0.58</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added local AI inline Auto-Complete to Notebook with ghost-text suggestions, Tab and word-by-word acceptance, type-through support, and toolbar/Preferences toggles
+- Added 100% local private autocomplete to the Browser address & search bar with inline domain completion, open-tab/bookmark/history/local-path suggestions, and full keyboard navigation
+- Added arrow-key and Spacebar navigation across the Private Library, Image Studio filmstrip, and Browser local file explorer, plus a Show Hidden Files toggle for browsing dotfiles
+- Added Back/Forward navigation history (⌘[ / ⌘]) and a quick Return to Library shortcut (⌘⇧L) that resumes your exact folder, selection, and scroll position
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.58/OHM-1.0.58-macOS-arm64.dmg" length="110715049" type="application/octet-stream" sparkle:edSignature="bheRn7duAWv4OV7XNJ+LaL/yCEUhUoe6c9Gs9dshflOhIMaCK+9fH2h14E0AmrDXZwxYhCFA9Jnau/ysdkZ+DA=="/>
+        </item>
+        <item>
             <title>1.0.57</title>
             <pubDate>Sat, 12 Dec 2026 12:45:05 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.57</link>
@@ -26,19 +41,6 @@
 - Added 100% local private autocomplete to the Browser address & search bar with inline domain completion, open-tab/bookmark/history/local-path suggestions, and full keyboard navigation
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.56/OHM-1.0.56-macOS-arm64.dmg" length="110689335" type="application/octet-stream" sparkle:edSignature="GYhONrjnVLrzm4vWpjChH2gwaVUtlZIqeR4VD9GLx+UG16YDvhOwgCWymtWSKJcNNKnn97REibB6TtnWfkfLDg=="/>
-        </item>
-        <item>
-            <title>1.0.55</title>
-            <pubDate>Sat, 12 Dec 2026 10:53:56 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.55</link>
-            <sparkle:version>61</sparkle:version>
-            <sparkle:shortVersionString>1.0.55</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added click-to-expand fullsize preview for the Live Concept thumbnail while generating 3D models
-- Redesigned the 3D live progress overlay to clearly display full stage status, progress bar, elapsed time, and remaining time estimate
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.55/OHM-1.0.55-macOS-arm64.dmg" length="110644875" type="application/octet-stream" sparkle:edSignature="4sjpaAwU42qMKjudSeujTXZOJBdpSeAeiz/5dP99YlAAAB3U2EcSgRW/zLiYMxPxA5eIvu74cc2ZXxft3HHECQ=="/>
         </item>
     </channel>
 </rss>
