@@ -3,6 +3,21 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.52</title>
+            <pubDate>Fri, 11 Dec 2026 23:49:56 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.52</link>
+            <sparkle:version>58</sparkle:version>
+            <sparkle:shortVersionString>1.0.52</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Improved 3D Studio with dedicated 3D engine and concept image model switching, hardware-matched optimal defaults, and live progressive preview while generating
+- Expanded Prompt History across all Studio tools with a refreshed unified dark glass design and cross-tool browsing
+- Preserved active Code Studio terminal sessions when navigating between tools and added full-height terminal maximize mode
+- Added automatic Notebook saving when navigating away from new or edited notes
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.52/OHM-1.0.52-macOS-arm64.dmg" length="110619195" type="application/octet-stream" sparkle:edSignature="PA91/9FWpSRCYwHj8xJNWXwziwn3u4eGib6/77k/87YqWqDHHbYqKEz3t3gW+8HOZuD/6r0mtnOSups6kXKwCA=="/>
+        </item>
+        <item>
             <title>1.0.51</title>
             <pubDate>Fri, 11 Dec 2026 15:40:52 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.51</link>
@@ -25,29 +40,6 @@
             <description sparkle:format="markdown"><![CDATA[- Fixed an issue where moving focus back to OHM across Macs with Universal Control could trigger an unintended macOS clipboard paste prompt
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.50/OHM-1.0.50-macOS-arm64.dmg" length="110589761" type="application/octet-stream" sparkle:edSignature="zSwcRlmnwMSQKt8NPFiMb71ptUasGGe3bQ4Cz6Iz4uo1YinZ4zgG+AOGXg9ywBXxyJbVZK3a+v5p2PU4lmERAw=="/>
-        </item>
-        <item>
-            <title>1.0.49</title>
-            <pubDate>Fri, 11 Dec 2026 12:37:38 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.49</link>
-            <sparkle:version>55</sparkle:version>
-            <sparkle:shortVersionString>1.0.49</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Redesigned the 3D Studio into a full-window Apple Metal viewport matching the Code and Browser frame styling, with an embedded bottom prompt dock, consolidated Export menu, collapsible Sculpt/CAD inspectors, and balanced obsidian studio lighting
-
-- Added Hunyuan3D-2mini Turbo (Pro 3D) to the local Models catalog alongside TripoSR 360°, with upgraded mesh smoothing, triangle decimation, multi-view color projection, embedded UV albedo texture baking, and Mixamo-compatible humanoid auto-rigging for Character mode
-- Expanded 3D CAD with Revolve, Loft, Sweep, Helical Thread, Knurl, and smooth fillet blending primitives, plus a live 3D-printability overhang heatmap (Print Check) right inside the Metal viewport
-- Improved Notebook saving so edits update the same note in place while keeping previous versions cleanly in Revision History instead of creating duplicate sidebar entries
-- Added one-click Send to Image, Video, and 3D actions for highlighted Notebook text, plus standard macOS text formatting shortcuts
-- Refined Studio and Notebook toolbars with larger, cleaner buttons and crisper background-render progress indicators
-- Unified Chat, Notebook, and Board workspaces into the same framed dark studio layout as Browser, Code, and 3D
-- Unified all app modals, preview lightboxes, and LAN Mesh dialogs to match the frosted obsidian Hardware Monitor styling
-- Fixed high memory usage, rapid disk-space drops, and system slowdowns during local 3D model generation by freeing background models, caching compiled neural engines, and lowering CPU pressure
-- Redesigned Music Studio into a full-window framed workspace with a high-resolution interactive waveform deck, A–B region looping, audio-to-audio Remix and Style Reference support, region repainting, track extension, instant studio mastering presets, a collapsible Takes sidebar, and Audiogram video export
-- Redesigned Voice & Podcast Studio into a full-window Director workspace with line-by-line multi-speaker script cards, single-line auditioning, inline pacing pauses, an auto-ducking background music bed and acoustic EQ mixer, mic dictation, expanded studio voices, WebVTT/chapter/Audiogram exports, and one-click Notebook-to-Podcast conversion
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.49/OHM-1.0.49-macOS-arm64.dmg" length="110593544" type="application/octet-stream" sparkle:edSignature="oWBT1R2m5aodaJ5Ow0naDt26MQtEb9hjotSSAAyZB+aSTivY7XHQPMtjhL3HWztp8tyqqMSQxyBv9hamMyL+Cg=="/>
         </item>
     </channel>
 </rss>
