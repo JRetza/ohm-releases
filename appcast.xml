@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.62</title>
+            <pubDate>Sat, 12 Dec 2026 23:43:34 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.62</link>
+            <sparkle:version>68</sparkle:version>
+            <sparkle:shortVersionString>1.0.62</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Updated about OHM modal
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.62/OHM-1.0.62-macOS-arm64.dmg" length="111060835" type="application/octet-stream" sparkle:edSignature="RERI6Q1lnmg3mRpUqZyj6HHmPmdS29EhlhFLAItd37TmwSzk9859ELwbHN8CCcHQ49vrWWBMq0c43ZUYwYQYDg=="/>
+        </item>
+        <item>
             <title>1.0.61</title>
             <pubDate>Sat, 12 Dec 2026 19:26:24 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.61</link>
@@ -26,24 +38,6 @@
 - Polished the About OHM modal layout
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.60/OHM-1.0.60-macOS-arm64.dmg" length="111059234" type="application/octet-stream" sparkle:edSignature="6BUE04XwKwqg+6SCNqUKwOnEoAgez8S19CE/J60h6etcw0uquW0pPqLldUIPHZDQgck1hJlXiaSJQpjhelKJAg=="/>
-        </item>
-        <item>
-            <title>1.0.59</title>
-            <pubDate>Sat, 12 Dec 2026 14:38:11 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.59</link>
-            <sparkle:version>65</sparkle:version>
-            <sparkle:shortVersionString>1.0.59</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added local AI inline Auto-Complete to Notebook with ghost-text suggestions, Tab and word-by-word acceptance, type-through support, and toolbar/Preferences toggles
-- Added 100% local private autocomplete to the Browser address & search bar with inline domain completion, open-tab/bookmark/history/local-path suggestions, and full keyboard navigation
-- Added arrow-key and Spacebar navigation across the Private Library, Image Studio filmstrip, and Browser local file explorer, plus a Show Hidden Files toggle for browsing dotfiles
-- Added Back/Forward navigation history (⌘[ / ⌘]) and a quick Return to Library shortcut (⌘⇧L) that resumes your exact folder, selection, and scroll position
-- Expanded the Hardware Monitor & About modal with a dedicated About & Share section, native macOS Share sheet integration, and a clickable creator badge linking to profotomedia.com
-- Added Undo (⌘Z) and Redo (⌘⇧Z) support to 3D Studio for reverting and reapplying mesh generations, sculpt sliders, CAD edits, materials, shading, and lighting presets
-- Upgraded 3D Studio into a full multi-object 3D modeling and animation workstation with classic 4-screen Quad Viewports (Top, Front, Left, Perspective) by default, interactive transform gizmos, a Scene Explorer, parametric primitives, a non-destructive modifier stack, Editable Poly & sculpting tools, PBR material & local AI texture authoring, custom scene lights, high-resolution rendering, keyframe animation, and natural-language scene commands
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.59/OHM-1.0.59-macOS-arm64.dmg" length="111058789" type="application/octet-stream" sparkle:edSignature="od6stKJ8lgV/elf8PbymHL15Ff/7qJGaP0kKwqn5O/doMwfKNWzZv6ve+VQCXZ7tZG90oDcE3qeMbP+7pr/gDg=="/>
         </item>
     </channel>
 </rss>
