@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.65</title>
+            <pubDate>Sun, 13 Dec 2026 11:37:54 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.65</link>
+            <sparkle:version>71</sparkle:version>
+            <sparkle:shortVersionString>1.0.65</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Updated the macOS Menu Bar Companion
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.65/OHM-1.0.65-macOS-arm64.dmg" length="111061182" type="application/octet-stream" sparkle:edSignature="nCFjbxCX/p/+Jf2+lXGtS+qEz0NEuye4jCLTU3BWP5VhxwH+DLLQdifz01BuFLHB8TwNxdaNJtQ4woPp9ABXAA=="/>
+        </item>
+        <item>
             <title>1.0.64</title>
             <pubDate>Sun, 13 Dec 2026 01:53:38 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.64</link>
@@ -25,18 +37,6 @@
             <description sparkle:format="markdown"><![CDATA[- Added voluntary project support via Stripe in the About OHM modal
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.63/OHM-1.0.63-macOS-arm64.dmg" length="111060717" type="application/octet-stream" sparkle:edSignature="7l/O33BSjGPmoCJc/dUo3BM34Pe71qlh/0PRtGxlG+G8I6je8ZJsre9yAGLlraakeWXnuPG6+bbM+VY/GRtsBQ=="/>
-        </item>
-        <item>
-            <title>1.0.62</title>
-            <pubDate>Sat, 12 Dec 2026 23:43:34 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.62</link>
-            <sparkle:version>68</sparkle:version>
-            <sparkle:shortVersionString>1.0.62</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Updated about OHM modal
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.62/OHM-1.0.62-macOS-arm64.dmg" length="111060835" type="application/octet-stream" sparkle:edSignature="RERI6Q1lnmg3mRpUqZyj6HHmPmdS29EhlhFLAItd37TmwSzk9859ELwbHN8CCcHQ49vrWWBMq0c43ZUYwYQYDg=="/>
         </item>
     </channel>
 </rss>
