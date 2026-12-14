@@ -3,6 +3,28 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.68</title>
+            <pubDate>Mon, 14 Dec 2026 16:37:16 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.68</link>
+            <sparkle:version>74</sparkle:version>
+            <sparkle:shortVersionString>1.0.68</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Fixed a background worker error that prevented 3D CAD builds and 3D scene operations from completing reliably
+- Improved multi-image batch generation so mid-batch prompt and settings edits apply cleanly to upcoming renders and are saved accurately per image in Prompt History and the Private Library
+- Added local-only crash logging and a privacy-redacted Diagnostics copy button in the Hardware Monitor & About window, along with 3D scratch-file cleanup and modifier memory safeguards
+- Improved UI responsiveness during model downloads, audio playback, and active media renders by isolating live progress updates from unrelated screens
+- Added high-contrast accessibility preferences, actionable local error recovery cards, and local-first foundations for Library-wide search, persisted job queues, and offline multi-tool recipes
+- Upgraded Notebook with reliable per-note Undo/Redo (⌘Z / ⌘⇧Z), clean in-place saving with zero duplicate sidebar entries, and Open File… (⌘O) to open local documents directly from disk
+- Fixed Chat session persistence so switching tools or saving updates the active chat in place instead of creating duplicate chat entries
+- Supercharged Notebook with disk-linked editing that remembers file paths across restarts, live [[Wiki-Link]] autocomplete & clickable links, inline `/` block & AI command palette, visual diff Revision History drawer, inline local image embeds, clickable Markdown checkboxes in Read & Split views, inline Find & Replace (⌘F), smart list continuation & tables, live Heading Outline, Zen Focus Mode (⌘⇧F), sidebar #tag filtering, and inline AI diff previews
+- Supercharged Chat with a live Artifacts preview side panel (including 1-click live HTML/SVG & offline Mermaid diagram preview), docked side-by-side "Chat with Note" companion mode, highlight-to-quote follow-up actions, reusable Prompt Templates, 1-click side-by-side model comparison, message pinning & filtering, collapsible thinking blocks, Library-wide grounded citations, Project filters & persistent shared instructions, turn version switching, clipboard image paste, smart auto-titling, and 1-click Turn Chat into Note
+- Upgraded Private Browser with Split-View dual tab reading (with highlight-to-quote actions), persistent Tab Workspaces & sessions, live WebKit viewport screenshot capture to Chat/Image/Notebook, structured page data extraction to Markdown & CSV, and 1-click Send Page Snapshot to Chat or Notebook
+- Upgraded Image Studio with an interactive XY Prompt Matrix comparison grid & Contact-Sheet Grid View, Prompt Craft Bar (emphasis weighting, lighting/camera modifier chips, local LLM prompt enhancement, and 1-click Seed Lock), Outpaint canvas expansion, and live non-destructive Exposure/Contrast/Saturation/Warmth adjustments with 1-click Save Adjusted Copy
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.68/OHM-1.0.68-macOS-arm64.dmg" length="111248851" type="application/octet-stream" sparkle:edSignature="Hp+kG8EN4YDkRy8JBijMH5gF4G1AA+gv0vpKq04IUzpxNTRaZEvS82gwI54HjcluksjdJzCOM0dBKkcVEzQ9CQ=="/>
+        </item>
+        <item>
             <title>1.0.67</title>
             <pubDate>Mon, 14 Dec 2026 15:17:27 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.67</link>
@@ -27,18 +49,6 @@
             <description sparkle:format="markdown"><![CDATA[- Fixed a background worker error that prevented 3D CAD builds and 3D scene operations from completing reliably
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.66/OHM-1.0.66-macOS-arm64.dmg" length="111061487" type="application/octet-stream" sparkle:edSignature="t4Wj4wqhg2tBfXhn2zJINswyE49XZZlMtmyJwKNCreLRhws/bx9TENU76qknbz36UPB+x5WX5Gci8zZS2W8uCA=="/>
-        </item>
-        <item>
-            <title>1.0.65</title>
-            <pubDate>Sun, 13 Dec 2026 11:37:54 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.65</link>
-            <sparkle:version>71</sparkle:version>
-            <sparkle:shortVersionString>1.0.65</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Updated the macOS Menu Bar Companion
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.65/OHM-1.0.65-macOS-arm64.dmg" length="111061182" type="application/octet-stream" sparkle:edSignature="nCFjbxCX/p/+Jf2+lXGtS+qEz0NEuye4jCLTU3BWP5VhxwH+DLLQdifz01BuFLHB8TwNxdaNJtQ4woPp9ABXAA=="/>
         </item>
     </channel>
 </rss>
