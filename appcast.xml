@@ -3,6 +3,20 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.67</title>
+            <pubDate>Mon, 14 Dec 2026 15:17:27 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.67</link>
+            <sparkle:version>73</sparkle:version>
+            <sparkle:shortVersionString>1.0.67</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added local-only crash logging and a privacy-redacted Diagnostics copy button in the Hardware Monitor & About window, along with 3D scratch-file cleanup and modifier memory safeguards
+- Improved UI responsiveness during model downloads, audio playback, and active media renders by isolating live progress updates from unrelated screens
+- Added high-contrast accessibility preferences, actionable local error recovery cards, and local-first foundations for Library-wide search, persisted job queues, and offline multi-tool recipes
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.67/OHM-1.0.67-macOS-arm64.dmg" length="111082838" type="application/octet-stream" sparkle:edSignature="+jWMMXSzh/R6MUtlR/+xjXG9aVC4QPWn9EeTicJhw2ZaycQ8ox2W6YsbEqWUO//ntwgqBw56VI5y0L7VFes3BA=="/>
+        </item>
+        <item>
             <title>1.0.66</title>
             <pubDate>Sun, 13 Dec 2026 12:14:16 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.66</link>
@@ -25,18 +39,6 @@
             <description sparkle:format="markdown"><![CDATA[- Updated the macOS Menu Bar Companion
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.65/OHM-1.0.65-macOS-arm64.dmg" length="111061182" type="application/octet-stream" sparkle:edSignature="nCFjbxCX/p/+Jf2+lXGtS+qEz0NEuye4jCLTU3BWP5VhxwH+DLLQdifz01BuFLHB8TwNxdaNJtQ4woPp9ABXAA=="/>
-        </item>
-        <item>
-            <title>1.0.64</title>
-            <pubDate>Sun, 13 Dec 2026 01:53:38 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.64</link>
-            <sparkle:version>70</sparkle:version>
-            <sparkle:shortVersionString>1.0.64</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Updated the macOS Menu Bar Companion
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.64/OHM-1.0.64-macOS-arm64.dmg" length="111061156" type="application/octet-stream" sparkle:edSignature="V94xbu+ccmGddzb5ofoHrdeJKLWiEzMLZZ6oJDNqot0ZADSnU/4ovUn2BZiQz5zAhfs/7WPAI9ID5z6k4cDSAQ=="/>
         </item>
     </channel>
 </rss>
