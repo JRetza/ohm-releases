@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.8</title>
+            <pubDate>Tue, 15 Dec 2026 17:11:02 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.8</link>
+            <sparkle:version>92</sparkle:version>
+            <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added native macOS Light Mode & live System Accent Color support alongside translucent glass toolbars, modals, floating drawers, and prompt overlays that adapt to macOS appearance preferences
+- Expanded the subtle animated 3D perspective backdrop across studios, Library, Models, and idle Chat while keeping 3D Studio viewports focused and distraction-free
+- Unified Hardware Monitor, LAN Mesh, Preferences, and About into a single streamlined macOS Settings window and hid idle LAN Mesh chrome from the top bar
+- Simplified Image Studio framing for edge-to-edge artwork previews and refreshed the Library Lightbox & Asset Inspector with translucent glass controls
+- Added Finder-style 1-click color labels & customizable color label names in Private Library, plus a Prompt Enforcement section in Image Settings for strictly enforcing must-include and must-avoid phrases
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.8/OHM-1.1.8-macOS-arm64.dmg" length="111698940" type="application/octet-stream" sparkle:edSignature="H4zexLU/oAs7VQxAHVpcu5thfuICUIFqQZP1s5KoRdICTlrPi5eCBoqc7TlcmKF0+914B0eSctSLRtjk6+iPDw=="/>
+        </item>
+        <item>
             <title>1.1.7</title>
             <pubDate>Tue, 15 Dec 2026 16:17:41 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.7</link>
@@ -30,21 +46,6 @@
             <description sparkle:format="markdown"><![CDATA[- Enabled smooth continuous arrow-key repeat navigation when holding down arrow keys in the Private Library, Image Studio filmstrip, Lightbox gallery, and Command Palette
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.6/OHM-1.1.6-macOS-arm64.dmg" length="111684661" type="application/octet-stream" sparkle:edSignature="ICaVwiWKh5NC+EZUxZIYwBEohUgdhslxE/WVtgG+AQdbWTKV6Dsy0U6IOc9YM9AC1wPawrNHykrE4a8P/fecBA=="/>
-        </item>
-        <item>
-            <title>1.1.5</title>
-            <pubDate>Tue, 15 Dec 2026 00:17:45 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.5</link>
-            <sparkle:version>88</sparkle:version>
-            <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added 1-click Local OHM Vault Backup & Restore in Preferences so you can archive and migrate your Notes, Chats, Prompts, Presets, Memory, and Recipes offline with automatic pre-restore safety snapshots
-- Added native macOS "Open With OHM" file associations for `.ohmrecipe`, `.ohmvault`, Markdown/text notes, 3D meshes, and video clips directly from Finder
-- Upgraded the Command Palette (`⌘K`) with full-text search across Notes, Chats, and Media plus instant Theme, Vault Backup, Video Editor, Browser Tab Switcher, and Active Project controls, and added a searchable Keyboard Shortcuts guide (`⌘/`)
-- Added an Active Studio Project indicator in the top bar and upgraded Multi-Tool Creative Recipes with stage reordering and 1-click `.ohmrecipe` import & export
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.5/OHM-1.1.5-macOS-arm64.dmg" length="111684473" type="application/octet-stream" sparkle:edSignature="0bsWA4WGnqDZl1QZmkbb/MGzA8G7f1B0WxUdU9EzfaWs9A/uGv2iD3G9u4ftXt+LyKGvZwVBC70X2Eh4tNJlCg=="/>
         </item>
     </channel>
 </rss>
