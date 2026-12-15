@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.7</title>
+            <pubDate>Tue, 15 Dec 2026 16:17:41 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.7</link>
+            <sparkle:version>91</sparkle:version>
+            <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Enabled smooth continuous arrow-key repeat navigation when holding down arrow keys in the Private Library, Image Studio filmstrip, Lightbox gallery, and Command Palette
+- Upgraded OHM's macOS design language with a unified full-size Liquid Glass titlebar, native behind-window macOS vibrancy, Apple continuous squircle glass surfaces with optical specular top rims, calm borderless-until-hover toolbar controls, tabular live hardware readouts, and an accessible Reduce Transparency preference
+- Combined Preferences, Updates, Memory & AI, Storage & Privacy, Live Hardware Telemetry, LAN Mesh, and About OHM into a single unified macOS System Settings modal, and streamlined the top bar so LAN Mesh only appears when actively hosting or connected
+- Completed a full Dark Mode & Frosted Light Mode surface pass across all studios, dialogs, and the Private Browser Start Page for consistent Apple-grade contrast
+- Added live macOS System Accent Color syncing (`Follow macOS · OHM Classic · Graphite`) so the OHM logo, buttons, switches, sliders, and active highlights automatically match your Mac's chosen Accent Color
+- Upgraded Image, Video, and Chat studios with true floating Liquid Glass prompt overlays so generated artwork and scrolling conversations visibly refract behind translucent frosted glass
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.7/OHM-1.1.7-macOS-arm64.dmg" length="111686600" type="application/octet-stream" sparkle:edSignature="dgNYQ6rD4CsmzT+rEeZG2qz7zbHFjjUKxrF+BAZvFcvP2O5ydrsUkMZmgnS/1zuVApWFp21OekbaOGZhlOAsCg=="/>
+        </item>
+        <item>
             <title>1.1.6</title>
             <pubDate>Tue, 15 Dec 2026 15:49:53 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.6</link>
@@ -28,18 +45,6 @@
 - Added an Active Studio Project indicator in the top bar and upgraded Multi-Tool Creative Recipes with stage reordering and 1-click `.ohmrecipe` import & export
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.5/OHM-1.1.5-macOS-arm64.dmg" length="111684473" type="application/octet-stream" sparkle:edSignature="0bsWA4WGnqDZl1QZmkbb/MGzA8G7f1B0WxUdU9EzfaWs9A/uGv2iD3G9u4ftXt+LyKGvZwVBC70X2Eh4tNJlCg=="/>
-        </item>
-        <item>
-            <title>1.1.4</title>
-            <pubDate>Mon, 14 Dec 2026 23:23:55 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.4</link>
-            <sparkle:version>87</sparkle:version>
-            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added Frosted Light Mode with Dark, Light, and Follow macOS System appearance options in Preferences and the macOS View menu, automatically syncing native macOS window chrome, dialogs, and high-contrast light-mode accents
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.4/OHM-1.1.4-macOS-arm64.dmg" length="111659368" type="application/octet-stream" sparkle:edSignature="2p2IeMVt2ZS9ADmRTSYDUIwckrtfwycpqqSsK9RDZcTXdy51WglKdX3qj+PUkxI2UeQV23YT1kZo8TRPN3r+Ag=="/>
         </item>
     </channel>
 </rss>
