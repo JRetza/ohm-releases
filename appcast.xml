@@ -3,6 +3,21 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.5</title>
+            <pubDate>Tue, 15 Dec 2026 00:17:45 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.5</link>
+            <sparkle:version>88</sparkle:version>
+            <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added 1-click Local OHM Vault Backup & Restore in Preferences so you can archive and migrate your Notes, Chats, Prompts, Presets, Memory, and Recipes offline with automatic pre-restore safety snapshots
+- Added native macOS "Open With OHM" file associations for `.ohmrecipe`, `.ohmvault`, Markdown/text notes, 3D meshes, and video clips directly from Finder
+- Upgraded the Command Palette (`⌘K`) with full-text search across Notes, Chats, and Media plus instant Theme, Vault Backup, Video Editor, Browser Tab Switcher, and Active Project controls, and added a searchable Keyboard Shortcuts guide (`⌘/`)
+- Added an Active Studio Project indicator in the top bar and upgraded Multi-Tool Creative Recipes with stage reordering and 1-click `.ohmrecipe` import & export
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.5/OHM-1.1.5-macOS-arm64.dmg" length="111684473" type="application/octet-stream" sparkle:edSignature="0bsWA4WGnqDZl1QZmkbb/MGzA8G7f1B0WxUdU9EzfaWs9A/uGv2iD3G9u4ftXt+LyKGvZwVBC70X2Eh4tNJlCg=="/>
+        </item>
+        <item>
             <title>1.1.4</title>
             <pubDate>Mon, 14 Dec 2026 23:23:55 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.4</link>
@@ -27,18 +42,6 @@
 - Refined the Private Browser address bar suggestions so clicking a loaded page stays calm and clutter-free, with floating obsidian styling and instant local history access
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.3/OHM-1.1.3-macOS-arm64.dmg" length="111606636" type="application/octet-stream" sparkle:edSignature="gXP7MpTWtEUjbv5pitwidzTHHS0fi5eQtgK+vXyguXIjuSazCXx7FMidipGsK9bk4w0LXT9y10Aic1rhQzasBQ=="/>
-        </item>
-        <item>
-            <title>1.1.2</title>
-            <pubDate>Mon, 14 Dec 2026 22:26:00 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.2</link>
-            <sparkle:version>85</sparkle:version>
-            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[OHM v1.1.2 release.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.2/OHM-1.1.2-macOS-arm64.dmg" length="111606916" type="application/octet-stream" sparkle:edSignature="G960flv/umWYC7YqNUNrGj8duHaGyQEzQDAt1j7vy7BF8J7m8CDtOrtTuZ5ZRlvNDPamwNXZekjI9O0t0Hk2Bw=="/>
         </item>
     </channel>
 </rss>
