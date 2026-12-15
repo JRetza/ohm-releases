@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Mon, 14 Dec 2026 22:26:00 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.2</link>
+            <sparkle:version>85</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[OHM v1.1.2 release.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.2/OHM-1.1.2-macOS-arm64.dmg" length="111606916" type="application/octet-stream" sparkle:edSignature="G960flv/umWYC7YqNUNrGj8duHaGyQEzQDAt1j7vy7BF8J7m8CDtOrtTuZ5ZRlvNDPamwNXZekjI9O0t0Hk2Bw=="/>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Mon, 14 Dec 2026 22:18:44 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.1</link>
@@ -27,18 +39,6 @@
 - Streamlined the Private Browser toolbar by grouping page actions into a unified Tools menu for a cleaner, wider address bar, and expanded the native macOS menu bar with complete File, View, Studios, Browser, Tools, and Help menus
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.0/OHM-1.1.0-macOS-arm64.dmg" length="111542221" type="application/octet-stream" sparkle:edSignature="oOFDZWErJ42vKMW9MwaKAdzc+4Znhs5lwaXNaNq3sqBKSZqnL2t4Q3t47aaytlIFXQ4v8cvKiiQt7zgY1ED8Aw=="/>
-        </item>
-        <item>
-            <title>1.0.76</title>
-            <pubDate>Mon, 14 Dec 2026 20:39:01 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.76</link>
-            <sparkle:version>82</sparkle:version>
-            <sparkle:shortVersionString>1.0.76</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Upgraded the Private Browser with Tab Hibernation ("Sleeping Tabs") to reduce memory usage on inactive tabs, Instant Tab & Bookmark Switcher (`⌘⇧A`), Closed-Tab Undo (`⌘⇧T`), unified Per-Site Privacy & Tab Controls (Shield, Saved Login, Mute Audio, Page Zoom, and Copy Clean URL), and 1-click Local Translation inside the AI Page Sidekick
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.76/OHM-1.0.76-macOS-arm64.dmg" length="111456439" type="application/octet-stream" sparkle:edSignature="Bhv0swS3sv75Upn9U87HdII5LSCr3KtczWcBpNp10eaEyNdgGE0V87Snt4WwS1o58A2tH32EUsWXmWEdJtEcCQ=="/>
         </item>
     </channel>
 </rss>
