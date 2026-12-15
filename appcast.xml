@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.9</title>
+            <pubDate>Tue, 15 Dec 2026 17:20:40 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.9</link>
+            <sparkle:version>93</sparkle:version>
+            <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[OHM v1.1.9 release.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.9/OHM-1.1.9-macOS-arm64.dmg" length="111699743" type="application/octet-stream" sparkle:edSignature="joSr7NG1osekuoIC11DTJWJiwl9bti+NpbdQKc+rvMJUconYteeY6vMwdgxDmxbXYIuTHvElDj/ZhxTGz++eDg=="/>
+        </item>
+        <item>
             <title>1.1.8</title>
             <pubDate>Tue, 15 Dec 2026 17:11:02 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.8</link>
@@ -34,18 +46,6 @@
 - Upgraded Image, Video, and Chat studios with true floating Liquid Glass prompt overlays so generated artwork and scrolling conversations visibly refract behind translucent frosted glass
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.7/OHM-1.1.7-macOS-arm64.dmg" length="111686600" type="application/octet-stream" sparkle:edSignature="dgNYQ6rD4CsmzT+rEeZG2qz7zbHFjjUKxrF+BAZvFcvP2O5ydrsUkMZmgnS/1zuVApWFp21OekbaOGZhlOAsCg=="/>
-        </item>
-        <item>
-            <title>1.1.6</title>
-            <pubDate>Tue, 15 Dec 2026 15:49:53 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.6</link>
-            <sparkle:version>90</sparkle:version>
-            <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Enabled smooth continuous arrow-key repeat navigation when holding down arrow keys in the Private Library, Image Studio filmstrip, Lightbox gallery, and Command Palette
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.6/OHM-1.1.6-macOS-arm64.dmg" length="111684661" type="application/octet-stream" sparkle:edSignature="ICaVwiWKh5NC+EZUxZIYwBEohUgdhslxE/WVtgG+AQdbWTKV6Dsy0U6IOc9YM9AC1wPawrNHykrE4a8P/fecBA=="/>
         </item>
     </channel>
 </rss>
