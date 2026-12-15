@@ -3,6 +3,20 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.3</title>
+            <pubDate>Mon, 14 Dec 2026 22:34:54 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.3</link>
+            <sparkle:version>86</sparkle:version>
+            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Expanded 3D Studio with a Pro Tools suite featuring Live Boolean modeling (Union, Subtract, Intersect), a 3D Text & Plaque Extruder, a full PBR Material & local texture editor, exact millimeter sizing with 1-click Center on Print Bed, Object Grouping (`⌘G`), Saved Camera Shots, Transparent PNG renders, and 1-click 360° Turntable `.mp4` export
+- Upgraded Image Studio with a slowly animated 3D perspective grid behind the canvas during active generation, interactive Before/After wipe comparison for live color grades, Paint-to-Edit Inpaint brush masking, local Color Palette & Mood extraction, and Privacy-Clean Social & Print export with metadata stripping
+- Refined the Private Browser address bar suggestions so clicking a loaded page stays calm and clutter-free, with floating obsidian styling and instant local history access
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.3/OHM-1.1.3-macOS-arm64.dmg" length="111606636" type="application/octet-stream" sparkle:edSignature="gXP7MpTWtEUjbv5pitwidzTHHS0fi5eQtgK+vXyguXIjuSazCXx7FMidipGsK9bk4w0LXT9y10Aic1rhQzasBQ=="/>
+        </item>
+        <item>
             <title>1.1.2</title>
             <pubDate>Mon, 14 Dec 2026 22:26:00 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.2</link>
@@ -26,19 +40,6 @@
 - Upgraded Image Studio with a slowly animated 3D perspective skewing grid behind the canvas during active renders, interactive Before/After wipe comparison for live color grades, Paint-to-Edit Inpaint brush masking, local Color Palette & Mood extraction, and Privacy-Clean Social & Print export with prompt metadata stripping
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.1/OHM-1.1.1-macOS-arm64.dmg" length="111608125" type="application/octet-stream" sparkle:edSignature="P+Xq43vfq4oDOO4SKmjTVhOxAm5ZmGduTtQjrZJnjyvnfhL2zzQRv6DCUPPFYJstG3aZ1eWMfRFIsSi2yGCTAQ=="/>
-        </item>
-        <item>
-            <title>1.1.0</title>
-            <pubDate>Mon, 14 Dec 2026 21:47:11 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.0</link>
-            <sparkle:version>83</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added a built-in native Video Editor inside Video Studio with visual filmstrip scrubbing, precision In/Out trimming, speed retiming (slow-mo & time-lapse), reverse & Boomerang loops, aspect-ratio cropping, rotation/flip, film looks & color grading, title overlays, audio track mixing, local video import, and 1-click Playhead Frame PNG export
-- Streamlined the Private Browser toolbar by grouping page actions into a unified Tools menu for a cleaner, wider address bar, and expanded the native macOS menu bar with complete File, View, Studios, Browser, Tools, and Help menus
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.0/OHM-1.1.0-macOS-arm64.dmg" length="111542221" type="application/octet-stream" sparkle:edSignature="oOFDZWErJ42vKMW9MwaKAdzc+4Znhs5lwaXNaNq3sqBKSZqnL2t4Q3t47aaytlIFXQ4v8cvKiiQt7zgY1ED8Aw=="/>
         </item>
     </channel>
 </rss>
