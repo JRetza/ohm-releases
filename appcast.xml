@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.72</title>
+            <pubDate>Mon, 14 Dec 2026 18:10:05 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.72</link>
+            <sparkle:version>78</sparkle:version>
+            <sparkle:shortVersionString>1.0.72</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Unified the Hardware Monitor, LAN Mesh, and About OHM modals into a single multi-page OHM System Hub with direct deep-links from the top bar, Hardware meters, LAN Mesh pill, and macOS Menu Bar
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.72/OHM-1.0.72-macOS-arm64.dmg" length="111399523" type="application/octet-stream" sparkle:edSignature="1Mb87aD4BeGQzj6E1dbMVQLBhkXgicD9y5InxtYbqxdFtuycgKadECKlgPwb/qxJKYm7Fb/W7WtenpGqhuPTAg=="/>
+        </item>
+        <item>
             <title>1.0.71</title>
             <pubDate>Mon, 14 Dec 2026 17:46:31 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.71</link>
@@ -43,28 +55,6 @@
 - Added a Multi-Tool Creative Recipes (.ohmrecipe) runner and expanded the Global Command Palette (⌘K) with instant access to all new pro studio workflows
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.70/OHM-1.0.70-macOS-arm64.dmg" length="111325586" type="application/octet-stream" sparkle:edSignature="n4Gy0eSeTQmFvea5NER2iYRcngs+gXeRpiPv+UUdLK+rZ2EGKVZfO6K8JSFI76Yi1nUtLaAE9YPywA1eD+u6Dg=="/>
-        </item>
-        <item>
-            <title>1.0.69</title>
-            <pubDate>Mon, 14 Dec 2026 16:48:03 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.69</link>
-            <sparkle:version>75</sparkle:version>
-            <sparkle:shortVersionString>1.0.69</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Fixed a background worker error that prevented 3D CAD builds and 3D scene operations from completing reliably
-- Improved multi-image batch generation so mid-batch prompt and settings edits apply cleanly to upcoming renders and are saved accurately per image in Prompt History and the Private Library
-- Added local-only crash logging and a privacy-redacted Diagnostics copy button in the Hardware Monitor & About window, along with 3D scratch-file cleanup and modifier memory safeguards
-- Improved UI responsiveness during model downloads, audio playback, and active media renders by isolating live progress updates from unrelated screens
-- Added high-contrast accessibility preferences, actionable local error recovery cards, and local-first foundations for Library-wide search, persisted job queues, and offline multi-tool recipes
-- Upgraded Notebook with reliable per-note Undo/Redo (⌘Z / ⌘⇧Z), clean in-place saving with zero duplicate sidebar entries, and Open File… (⌘O) to open local documents directly from disk
-- Fixed Chat session persistence so switching tools or saving updates the active chat in place instead of creating duplicate chat entries
-- Supercharged Notebook with disk-linked editing that remembers file paths across restarts, live [[Wiki-Link]] autocomplete & clickable links, inline `/` block & AI command palette, visual diff Revision History drawer, inline local image embeds, clickable Markdown checkboxes in Read & Split views, inline Find & Replace (⌘F), smart list continuation & tables, live Heading Outline, Zen Focus Mode (⌘⇧F), sidebar #tag filtering, and inline AI diff previews
-- Supercharged Chat with a live Artifacts preview side panel (including 1-click live HTML/SVG & offline Mermaid diagram preview), docked side-by-side "Chat with Note" companion mode, highlight-to-quote follow-up actions, reusable Prompt Templates, 1-click side-by-side model comparison, message pinning & filtering, collapsible thinking blocks, Library-wide grounded citations, Project filters & persistent shared instructions, turn version switching, clipboard image paste, smart auto-titling, and 1-click Turn Chat into Note
-- Upgraded Private Browser with Split-View dual tab reading (with highlight-to-quote actions), persistent Tab Workspaces & sessions, live WebKit viewport screenshot capture to Chat/Image/Notebook, structured page data extraction to Markdown & CSV, and 1-click Send Page Snapshot to Chat or Notebook
-- Upgraded Image Studio with an interactive XY Prompt Matrix comparison grid & Contact-Sheet Grid View, Prompt Craft Bar (emphasis weighting, lighting/camera modifier chips, local LLM prompt enhancement, and 1-click Seed Lock), Outpaint canvas expansion, and live non-destructive Exposure/Contrast/Saturation/Warmth adjustments with 1-click Save Adjusted Copy
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.69/OHM-1.0.69-macOS-arm64.dmg" length="111248657" type="application/octet-stream" sparkle:edSignature="skpIhWjClAZKaOqmEOeTJdegi/9DQ997DJfStRtuARrJuUdpcJu8YFneXsD54aylbLQG0fuJ+Pveh3bURhd7CA=="/>
         </item>
     </channel>
 </rss>
