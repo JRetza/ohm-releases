@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.76</title>
+            <pubDate>Mon, 14 Dec 2026 20:39:01 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.76</link>
+            <sparkle:version>82</sparkle:version>
+            <sparkle:shortVersionString>1.0.76</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Upgraded the Private Browser with Tab Hibernation ("Sleeping Tabs") to reduce memory usage on inactive tabs, Instant Tab & Bookmark Switcher (`⌘⇧A`), Closed-Tab Undo (`⌘⇧T`), unified Per-Site Privacy & Tab Controls (Shield, Saved Login, Mute Audio, Page Zoom, and Copy Clean URL), and 1-click Local Translation inside the AI Page Sidekick
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.76/OHM-1.0.76-macOS-arm64.dmg" length="111456439" type="application/octet-stream" sparkle:edSignature="Bhv0swS3sv75Upn9U87HdII5LSCr3KtczWcBpNp10eaEyNdgGE0V87Snt4WwS1o58A2tH32EUsWXmWEdJtEcCQ=="/>
+        </item>
+        <item>
             <title>1.0.75</title>
             <pubDate>Mon, 14 Dec 2026 20:22:09 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.75</link>
@@ -34,21 +46,6 @@
 - Upgraded Chat with a live Context Window Budget bar, 1-click Compact History, Custom AI Personas, and inline `/image`, `/3d`, `/music`, `/voice`, and `/note` tool commands
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.74/OHM-1.0.74-macOS-arm64.dmg" length="111419827" type="application/octet-stream" sparkle:edSignature="DGyTszg9LINB+S33OiPi7TfRB5Kz5Eu+0GQIwWGGDFnchpsrnCgN3lcs8/xXTXa2RH7y3YmbIMJ7EESx5L2sBw=="/>
-        </item>
-        <item>
-            <title>1.0.73</title>
-            <pubDate>Mon, 14 Dec 2026 19:39:35 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.73</link>
-            <sparkle:version>79</sparkle:version>
-            <sparkle:shortVersionString>1.0.73</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Upgraded 3D Studio with 3ds Max / Maya / Blender navigation presets, X/Y/Z Axis Lock, Isolate Selection (Alt+Q), Drop to Floor (End), Mirror, Center Pivot, Reset Transform, and a live X/Y/Z Transform Type-In bar
-- Cleaned up the Image Studio Prompt Craft bar with a compact categorized Modifiers menu, added `{Wildcard|Variation}` batch prompt expansion, and added 1-click Film Look presets to Quick Adjust
-- Upgraded Notebook with live Backlinks & Unlinked Mentions, Daily Notes with automatic unfinished-task rollover, Word Goal & Reading Time status bar, and a fast Quick Switcher
-- Upgraded Chat with a live Context Window Budget bar, 1-click Compact History, Custom AI Personas Studio, and inline `/image`, `/3d`, `/music`, `/voice`, and `/note` tool commands
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.73/OHM-1.0.73-macOS-arm64.dmg" length="111416585" type="application/octet-stream" sparkle:edSignature="cVp3Su7ncgVzHsU/vF6iqR1IKsdmSndsqVAmiDm1uhjMy6p3RjwBtUC1RB5tImAjgByEI4yENtPhXCsT1IcACQ=="/>
         </item>
     </channel>
 </rss>
