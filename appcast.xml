@@ -3,6 +3,26 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.0.74</title>
+            <pubDate>Mon, 14 Dec 2026 19:56:43 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.74</link>
+            <sparkle:version>80</sparkle:version>
+            <sparkle:shortVersionString>1.0.74</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Upgraded the Local Models hub with Sort & Grid/Compact List views, per-card Unified Memory headroom indicators, side-by-side model comparison, hardware-matched Curated Packs, a full Model Details Inspector, and 1-click on-device speed benchmarking
+- Redesigned Community & Creator Profiles around people first — putting creators, hardware rigs, and personal Spaces front-and-center with collapsible format filters
+- Upgraded the Private Library into a full Creative Vault with Adjustable Grid Density (Compact / Balanced / Large), Chronological Timeline view, Side-by-Side Asset Compare, persistent custom #Tags & Color Labels, Date & Model filters, 1-click "Ask Library AI" semantic search, Vault Health storage/duplicate insights, upgraded bulk actions, and 1-click cross-tool handoffs
+- Unified Hardware Monitor, LAN Mesh, and About OHM into a single multi-page OHM System Hub modal with direct deep-links from the top bar, resource meters, LAN Mesh pill, and macOS Menu Bar
+- Added a subtle live shimmer & broadcast-wave animation to the top-left OHM logo and wordmark whenever any local tool or background job is actively running
+- Upgraded 3D Studio with 3ds Max / Maya / Blender navigation presets, X/Y/Z Axis Lock, Isolate Selection, Drop to Floor, Mirror, Center Pivot, live Transform Type-In controls, a cleaner single-row toolbar with zero viewport overlap, `⌘N` for starting a new 3D project, and reliable real-scale rendering for all standard and extended primitives across all four viewports
+- Cleaned up the Image Studio prompt bar with a compact categorized Modifiers menu, added `{Wildcard|Variation}` batch prompt expansion, and added 1-click Film Look presets to Quick Adjust
+- Upgraded Notebook with live Backlinks & Unlinked Mentions, Daily Notes with automatic unfinished-task rollover, a Word Goal & Reading Time status bar, and a fast Quick Switcher
+- Upgraded Chat with a live Context Window Budget bar, 1-click Compact History, Custom AI Personas, and inline `/image`, `/3d`, `/music`, `/voice`, and `/note` tool commands
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.74/OHM-1.0.74-macOS-arm64.dmg" length="111419827" type="application/octet-stream" sparkle:edSignature="DGyTszg9LINB+S33OiPi7TfRB5Kz5Eu+0GQIwWGGDFnchpsrnCgN3lcs8/xXTXa2RH7y3YmbIMJ7EESx5L2sBw=="/>
+        </item>
+        <item>
             <title>1.0.73</title>
             <pubDate>Mon, 14 Dec 2026 19:39:35 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.73</link>
@@ -28,22 +48,6 @@
             <description sparkle:format="markdown"><![CDATA[- Unified the Hardware Monitor, LAN Mesh, and About OHM modals into a single multi-page OHM System Hub with direct deep-links from the top bar, Hardware meters, LAN Mesh pill, and macOS Menu Bar
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.72/OHM-1.0.72-macOS-arm64.dmg" length="111399523" type="application/octet-stream" sparkle:edSignature="1Mb87aD4BeGQzj6E1dbMVQLBhkXgicD9y5InxtYbqxdFtuycgKadECKlgPwb/qxJKYm7Fb/W7WtenpGqhuPTAg=="/>
-        </item>
-        <item>
-            <title>1.0.71</title>
-            <pubDate>Mon, 14 Dec 2026 17:46:31 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.0.71</link>
-            <sparkle:version>77</sparkle:version>
-            <sparkle:shortVersionString>1.0.71</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Upgraded the Local Models hub with Sort & Grid/Compact List controls, per-card Unified Memory headroom bars, side-by-side model comparison, hardware-matched Curated Packs, a full Model Details Inspector, and 1-click on-device LLM speed benchmarking
-- Redesigned Community & Creator Profiles around people first — putting your circle, active creators, hardware rigs, and personal Spaces front-and-center with collapsible format filters
-
-- Upgraded the Private Library into a full Creative Vault with Adjustable Grid Density (Compact / Balanced / Large), Chronological Timeline view, Side-by-Side Asset Compare (2–4 items), custom #Tags & Color Labels, Date & Model filters, 1-click "Ask Library AI" semantic search, Vault Health storage/duplicate insights, upgraded bulk actions (including Bulk Export .zip and Send Selected Images to Storyboard), and 1-click cross-tool "Use In…" handoffs
-- Added a live shimmer and rippling broadcast-wave animation to the top-left OHM logo & wordmark whenever any local tool or background job is actively running
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.0.71/OHM-1.0.71-macOS-arm64.dmg" length="111395349" type="application/octet-stream" sparkle:edSignature="+cLdSdL4CU6I/eKOch4+Gx9OlKafA158oYMWsZeqTjdiPDWnOAEJosEwN7yEhT3JgRKXvCk1LrJJvdKJ+SAoAg=="/>
         </item>
     </channel>
 </rss>
