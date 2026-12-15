@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.4</title>
+            <pubDate>Mon, 14 Dec 2026 23:23:55 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.4</link>
+            <sparkle:version>87</sparkle:version>
+            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added Frosted Light Mode with Dark, Light, and Follow macOS System appearance options in Preferences and the macOS View menu, automatically syncing native macOS window chrome, dialogs, and high-contrast light-mode accents
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.4/OHM-1.1.4-macOS-arm64.dmg" length="111659368" type="application/octet-stream" sparkle:edSignature="2p2IeMVt2ZS9ADmRTSYDUIwckrtfwycpqqSsK9RDZcTXdy51WglKdX3qj+PUkxI2UeQV23YT1kZo8TRPN3r+Ag=="/>
+        </item>
+        <item>
             <title>1.1.3</title>
             <pubDate>Mon, 14 Dec 2026 22:34:54 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.3</link>
@@ -27,19 +39,6 @@
             <description sparkle:format="markdown"><![CDATA[OHM v1.1.2 release.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.2/OHM-1.1.2-macOS-arm64.dmg" length="111606916" type="application/octet-stream" sparkle:edSignature="G960flv/umWYC7YqNUNrGj8duHaGyQEzQDAt1j7vy7BF8J7m8CDtOrtTuZ5ZRlvNDPamwNXZekjI9O0t0Hk2Bw=="/>
-        </item>
-        <item>
-            <title>1.1.1</title>
-            <pubDate>Mon, 14 Dec 2026 22:18:44 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.1</link>
-            <sparkle:version>84</sparkle:version>
-            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Expanded 3D Studio with a Pro Tools suite featuring Live Boolean modeling (Union / Subtract / Intersect), a 3D Text & Plaque Extruder, a full PBR Material & local texture editor, exact millimeter dimension resizing with 1-click Center on Print Bed, Object Grouping (`⌘G`), Saved Camera Shots, Transparent PNG renders, and 1-click 360° Turntable `.mp4` video export
-- Upgraded Image Studio with a slowly animated 3D perspective skewing grid behind the canvas during active renders, interactive Before/After wipe comparison for live color grades, Paint-to-Edit Inpaint brush masking, local Color Palette & Mood extraction, and Privacy-Clean Social & Print export with prompt metadata stripping
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.1/OHM-1.1.1-macOS-arm64.dmg" length="111608125" type="application/octet-stream" sparkle:edSignature="P+Xq43vfq4oDOO4SKmjTVhOxAm5ZmGduTtQjrZJnjyvnfhL2zzQRv6DCUPPFYJstG3aZ1eWMfRFIsSi2yGCTAQ=="/>
         </item>
     </channel>
 </rss>
