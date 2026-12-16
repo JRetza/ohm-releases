@@ -3,6 +3,19 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.32</title>
+            <pubDate>Wed, 16 Dec 2026 11:31:00 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.32</link>
+            <sparkle:version>116</sparkle:version>
+            <sparkle:shortVersionString>1.1.32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Expanded Personal Photos into a full local pro photo organizer with Lightroom-speed keyboard culling & 1:1 face-focus compare loupe, EXIF & RGB histogram inspector, perceptual near-duplicate & cross-library deduplication, Smart Junk Sweeper, interactive GPS World Map & Trips, on-device People & Pets portraits, Smart Dynamic Albums, 1-click Subject Cutout, privacy-clean EXIF-stripped export, cold-storage offline drive search, auto-mount SSD backup detection, SHA-256 vault integrity scrubbing, and direct Image/Video/3D/Memory Film Studio handoffs
+- Added a "From URL" downloader in Models Hub so you can paste any HTTPS model weight link or Hugging Face repository URL, browse compatible quantizations with RAM-fit guidance, verify optional SHA-256 checksums, and add models directly to your local library
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.32/OHM-1.1.32-macOS-arm64.dmg" length="112100417" type="application/octet-stream" sparkle:edSignature="wmANSkDOdXzUfJosMhPwYhsBnlq7wnWSPRnKaRuBJJGvUZIzlgM9Hj4uUbMTlA3HPe7fu6sRlH+5l82arsnPCA=="/>
+        </item>
+        <item>
             <title>1.1.31</title>
             <pubDate>Wed, 16 Dec 2026 10:34:50 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.31</link>
@@ -31,24 +44,6 @@
             <description sparkle:format="markdown"><![CDATA[- Added in-folder sorting and filtering inside Private Library folders (Favorites, Unstarred, Tagged, mixed-media type filtering, plus Newest, Oldest, Favorites First, A–Z, Z–A, Type, and Color Label sorting) across both Full-Page Library and the quick Library Drawer
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.30/OHM-1.1.30-macOS-arm64.dmg" length="111968632" type="application/octet-stream" sparkle:edSignature="RIVmQ3/jUS/tdD6QDW3/+/GnPH1AyFlAJyyxoVQ0CnXLgu1Dk7yMi0scacThShWuck6Mn5T5DKNDXOPZ0KxdCw=="/>
-        </item>
-        <item>
-            <title>1.1.29</title>
-            <pubDate>Wed, 16 Dec 2026 01:16:32 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.29</link>
-            <sparkle:version>113</sparkle:version>
-            <sparkle:shortVersionString>1.1.29</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added Personal Photos & External SSD Vault inside Private Library with zero-copy Apple Photos & local folder browsing, on-device AI search & OCR, Smart Events, burst culling, incremental open-file SSD backups, and multi-library external drive support
-- Introduced the Model Tuning Lab and Create My Model wizard across all studios and Models Hub, plus full visibility and controls in Settings → Memory & AI for everything OHM learns locally
-- Added native macOS Light Mode, live System Accent Color support, Graphite Dark Mode default, translucent glass panels & modals across every tool, and distraction-free Zen Mode
-- Upgraded the animated 3D perspective backdrop across workspaces with multi-directional energy pulses, occasional bright surges, and a subtle periodic gravitational-wave ripple
-- Overhauled Storyboards with sequential render queueing, live render status, panel-to-panel consistency controls, drag-to-reorder, one-click Animatic playback, and Open from Library
-- Added Prompt Enforcement in Image Settings, unified rounded artwork previews across Image Studio and Library Lightbox, and Finder-style customizable color labels in Private Library
-- Added a full native macOS Menu Bar with live synced checkmarks, unified Settings window, automatic updates on launch with an in-app update prompt, and wide-ranging studio & small-screen polish
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.29/OHM-1.1.29-macOS-arm64.dmg" length="111956748" type="application/octet-stream" sparkle:edSignature="mc6fimLCud+DuS3RA4i63vfuSTDA/cNRe4awKtEcyMosBEzz4o+DpEFNVbFBwOnF83dLtJJ56TXgfIyF2JB4CA=="/>
         </item>
     </channel>
 </rss>
