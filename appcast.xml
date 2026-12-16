@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.39</title>
+            <pubDate>Wed, 16 Dec 2026 15:25:49 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.39</link>
+            <sparkle:version>123</sparkle:version>
+            <sparkle:shortVersionString>1.1.39</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added an optical magnifying glass tool and smooth zoom controls to Image and Personal Photos preview modals, and fixed corner resize cursors on macOS.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.39/OHM-1.1.39-macOS-arm64.dmg" length="112210667" type="application/octet-stream" sparkle:edSignature="a7hKRVtHyCmmD2EX/wWUzYf4EmGWgwDKLHXHIvagOZMizdJHXwvBb3bf3n0jQrOYJiX6Zri3W0s58q6qgpG0Dg=="/>
+        </item>
+        <item>
             <title>1.1.38</title>
             <pubDate>Wed, 16 Dec 2026 15:07:45 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.38</link>
@@ -31,22 +43,6 @@
 - Added right-click context menus to thumbnails and folder cards across both Creations and Personal Photos, plus drag-and-drop folder combining directly in the main thumbnails view.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.37/OHM-1.1.37-macOS-arm64.dmg" length="112196512" type="application/octet-stream" sparkle:edSignature="w0PcCua3YBebHlRFb7tUEmKZsUJH9MaVJo/c4uAq92hSSG94QOXR4vc5YYwV6r/qSoRQZkG30n4ELuo8aVy+Bw=="/>
-        </item>
-        <item>
-            <title>1.1.36</title>
-            <pubDate>Wed, 16 Dec 2026 13:24:53 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.36</link>
-            <sparkle:version>120</sparkle:version>
-            <sparkle:shortVersionString>1.1.36</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- BYOM Build your own model
-- Streamlined the Models Hub top bar, surfaced complete generation settings (including Prompt Enforcement, Must Avoid, and Hires Fix) in Library metadata drawers, and significantly accelerated Personal Photos browsing for multi-thousand-photo libraries with Sort and Grid Size controls
-- Added destination folder selection in Image Settings for multi-image generations so you can save directly into any existing Library folder or name a custom new folder
-- Added a shatter-and-vanish animation in Image Studio when skipping to the next image or stopping a render, breaking the in-progress frame into blocks that burst outward and get pulled back into the 3D grid's central vanishing point
-- Added nested folders and subfolders with drag-and-drop organization, multi-select management, and safe native photo deletion in Personal Photos.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.36/OHM-1.1.36-macOS-arm64.dmg" length="112169396" type="application/octet-stream" sparkle:edSignature="3WTJmryQP8XhS0h/jsOLHFwMnnrjAKdGiJDnIgS9YesJdMj5wY2X20zc/eqye1BHcqxQrG9LzqthQ0yzQaTwBA=="/>
         </item>
     </channel>
 </rss>
