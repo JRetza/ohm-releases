@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.19</title>
+            <pubDate>Tue, 15 Dec 2026 22:30:10 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.19</link>
+            <sparkle:version>103</sparkle:version>
+            <sparkle:shortVersionString>1.1.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added Zen Mode across every Studio tool so you can hide all top toolbars and expand your workspace full-screen with one click (or ⌘⌥F), with a calm floating "Exit Zen Mode" pill in the top-right corner to return anytime
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.19/OHM-1.1.19-macOS-arm64.dmg" length="111760393" type="application/octet-stream" sparkle:edSignature="88HV1wTCnZl090Zr4ZsFv8IhWwia3i+Tq7ydNjT2pvSc6BNPu99GyEXtWL2mO/rk+t9EUY+O/zuKUMH2tlbpDg=="/>
+        </item>
+        <item>
             <title>1.1.18</title>
             <pubDate>Tue, 15 Dec 2026 22:17:21 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.18</link>
@@ -31,18 +43,6 @@
 - Added an Open button directly inside Storyboards to browse, search, and open saved Storyboards straight from your Private Library
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.17/OHM-1.1.17-macOS-arm64.dmg" length="111767989" type="application/octet-stream" sparkle:edSignature="v2pyz7SMtqWkiocCubV9XglrHcppqgl56C2wj3PX4/s/4GmaYRlnlyDHPxLuq1qqNaThU6K9YB242sajRWE0DA=="/>
-        </item>
-        <item>
-            <title>1.1.16</title>
-            <pubDate>Tue, 15 Dec 2026 20:48:52 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.16</link>
-            <sparkle:version>100</sparkle:version>
-            <sparkle:shortVersionString>1.1.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Completed an app-wide macOS design polish pass across Models, Community, Library, Voice, Audio Deck, Run Queue, and Image Settings — upgrading Models cards, sidebar, starter pack cards, and dialogs to crisp frosted glass with consistent native menu styling and Light Mode contrast
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.16/OHM-1.1.16-macOS-arm64.dmg" length="111764173" type="application/octet-stream" sparkle:edSignature="tP1uN5JpsS/3Mcxy1fwcAFK5UJKRQccvrv/QvwynGvnThT6ZCYx5Wf1rvfRYvmSrGYVkC6tN9yorADZXXkTJDA=="/>
         </item>
     </channel>
 </rss>
