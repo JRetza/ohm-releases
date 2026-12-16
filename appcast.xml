@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.40</title>
+            <pubDate>Wed, 16 Dec 2026 16:09:18 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.40</link>
+            <sparkle:version>124</sparkle:version>
+            <sparkle:shortVersionString>1.1.40</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- support form fixes
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.40/OHM-1.1.40-macOS-arm64.dmg" length="112210923" type="application/octet-stream" sparkle:edSignature="iQP92jlK9d44YwXCzBL/y6oJWOlIdqnVzzPAPY7dLsEN6c0DZZGCf2H7owP1XBcilYhYmy4/UvqJuew9m5q1BQ=="/>
+        </item>
+        <item>
             <title>1.1.39</title>
             <pubDate>Wed, 16 Dec 2026 15:25:49 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.39</link>
@@ -29,20 +41,6 @@
 - Refined macOS window control alignment, improved Background Removal and Duplicate & Edit workflows in Image Studio, and expanded on-device Model Tuning, Custom Model Builder, and direct URL model downloads.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.38/OHM-1.1.38-macOS-arm64.dmg" length="112199090" type="application/octet-stream" sparkle:edSignature="lAcg4oS0ijeL6zRM78PuoVdIupfJSyzeem/lN79C47lmCCj5OWhzfLw0jnadwPX5QUzwvlfV4lS2o+cN5PloAQ=="/>
-        </item>
-        <item>
-            <title>1.1.37</title>
-            <pubDate>Wed, 16 Dec 2026 14:52:29 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.37</link>
-            <sparkle:version>121</sparkle:version>
-            <sparkle:shortVersionString>1.1.37</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added nested folders and subfolders with drag-and-drop organization, multi-select management, and safe native photo deletion in Personal Photos.
-- Added a "Help Us Improve OHM" feedback form in OHM Settings and a clear startup updating modal when an automatic update is downloading.
-- Added right-click context menus to thumbnails and folder cards across both Creations and Personal Photos, plus drag-and-drop folder combining directly in the main thumbnails view.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.37/OHM-1.1.37-macOS-arm64.dmg" length="112196512" type="application/octet-stream" sparkle:edSignature="w0PcCua3YBebHlRFb7tUEmKZsUJH9MaVJo/c4uAq92hSSG94QOXR4vc5YYwV6r/qSoRQZkG30n4ELuo8aVy+Bw=="/>
         </item>
     </channel>
 </rss>
