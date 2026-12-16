@@ -3,6 +3,20 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.37</title>
+            <pubDate>Wed, 16 Dec 2026 14:52:29 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.37</link>
+            <sparkle:version>121</sparkle:version>
+            <sparkle:shortVersionString>1.1.37</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added nested folders and subfolders with drag-and-drop organization, multi-select management, and safe native photo deletion in Personal Photos.
+- Added a "Help Us Improve OHM" feedback form in OHM Settings and a clear startup updating modal when an automatic update is downloading.
+- Added right-click context menus to thumbnails and folder cards across both Creations and Personal Photos, plus drag-and-drop folder combining directly in the main thumbnails view.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.37/OHM-1.1.37-macOS-arm64.dmg" length="112196512" type="application/octet-stream" sparkle:edSignature="w0PcCua3YBebHlRFb7tUEmKZsUJH9MaVJo/c4uAq92hSSG94QOXR4vc5YYwV6r/qSoRQZkG30n4ELuo8aVy+Bw=="/>
+        </item>
+        <item>
             <title>1.1.36</title>
             <pubDate>Wed, 16 Dec 2026 13:24:53 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.36</link>
@@ -31,18 +45,6 @@
 - Added a shatter-and-vanish animation in Image Studio when skipping to the next image or stopping a render, breaking the in-progress frame into blocks that burst outward and get pulled back into the 3D grid's central vanishing point
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.35/OHM-1.1.35-macOS-arm64.dmg" length="112128209" type="application/octet-stream" sparkle:edSignature="/mdy6iW280p3/juZZ+HGsT66PzfNR3l07XvodgEV0lNVXlM3WS/U37BxxgnzHkThAZVVixDCU5MzvYy0VWHYBQ=="/>
-        </item>
-        <item>
-            <title>1.1.34</title>
-            <pubDate>Wed, 16 Dec 2026 12:12:05 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.34</link>
-            <sparkle:version>118</sparkle:version>
-            <sparkle:shortVersionString>1.1.34</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Made both the Personal Photos Pro Loupe and the Private Library Image Lightbox freely resizable (drag-to-resize corner handle + 1-click Expand/Shrink) and surfaced complete metadata views for both photos and generated images
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.34/OHM-1.1.34-macOS-arm64.dmg" length="112105656" type="application/octet-stream" sparkle:edSignature="7LSMkOsCZQ0Pzs3DfZunZmkDfkZ0EhkaInmsgMGZvdb2I4RJvyz8xiMnhBHPfnsbcE2iQR+B5JuGp1eGZLMMBQ=="/>
         </item>
     </channel>
 </rss>
