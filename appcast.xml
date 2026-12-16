@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.33</title>
+            <pubDate>Wed, 16 Dec 2026 12:00:38 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.33</link>
+            <sparkle:version>117</sparkle:version>
+            <sparkle:shortVersionString>1.1.33</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Made both the Personal Photos Pro Loupe and the Private Library Image Lightbox freely resizable (drag-to-resize corner handle + 1-click Expand/Shrink) and surfaced complete metadata views for both photos and generated images
+- Added **Personal Photos & External SSD Vault** inside Private Library with zero-copy Apple Photos & local folder browsing, on-device AI search & OCR, Smart Events, sharpest-shot burst culling, incremental open-file SSD backups, and multi-library support for combining backed-up Apple Photos libraries from external drives
+- Added direct access to the **Model Tuning Lab** from Models Hub and restored full inspection and reset controls in **Settings → Memory & AI** so you can review or clear everything OHM learns locally
+- Added in-folder **sorting and filtering** inside Private Library folders (Favorites, Unstarred, Tagged, mixed-media type filtering, plus Newest, Oldest, Favorites First, A–Z, Z–A, Type, and Color Label sorting) across both Full-Page Library and the quick Library Drawer
+- Added a subtle periodic **gravitational-wave ripple** across the animated 3D studio backdrop so the grid and energy pulses gently warp as an invisible wave sweeps past
+- Added one-click **Clear** and per-item dismiss controls for the recent shortcuts strip under Chat ideas (without deleting anything from Private Library), and refined the Private Browser Page Actions menu so every option fits cleanly without clipping
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.33/OHM-1.1.33-macOS-arm64.dmg" length="112099819" type="application/octet-stream" sparkle:edSignature="0LzNAswd/rOoGfMT3t3oMqFM31F+fh8A1NpX04qbJrnE4jL7op2R1SWn6co67hn4CH+6jo6qhG4+2ufVWpN4Dw=="/>
+        </item>
+        <item>
             <title>1.1.32</title>
             <pubDate>Wed, 16 Dec 2026 11:31:00 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.32</link>
@@ -32,18 +49,6 @@
 - Added one-click **Clear** and per-item dismiss controls for the recent shortcuts strip under Chat ideas (without deleting anything from Private Library), and refined the Private Browser Page Actions menu so every option fits cleanly without clipping
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.31/OHM-1.1.31-macOS-arm64.dmg" length="111975221" type="application/octet-stream" sparkle:edSignature="NJfioKxMfgBrU5C3mjfXsXEPlB0rv5FfgqW7YgaQVhzHNc1bRiteWrkj4sGJ6ie3sefSWv5mYIbglB249pv8Cw=="/>
-        </item>
-        <item>
-            <title>1.1.30</title>
-            <pubDate>Wed, 16 Dec 2026 10:14:45 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.30</link>
-            <sparkle:version>114</sparkle:version>
-            <sparkle:shortVersionString>1.1.30</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added in-folder sorting and filtering inside Private Library folders (Favorites, Unstarred, Tagged, mixed-media type filtering, plus Newest, Oldest, Favorites First, A–Z, Z–A, Type, and Color Label sorting) across both Full-Page Library and the quick Library Drawer
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.30/OHM-1.1.30-macOS-arm64.dmg" length="111968632" type="application/octet-stream" sparkle:edSignature="RIVmQ3/jUS/tdD6QDW3/+/GnPH1AyFlAJyyxoVQ0CnXLgu1Dk7yMi0scacThShWuck6Mn5T5DKNDXOPZ0KxdCw=="/>
         </item>
     </channel>
 </rss>
