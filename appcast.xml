@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.30</title>
+            <pubDate>Wed, 16 Dec 2026 10:14:45 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.30</link>
+            <sparkle:version>114</sparkle:version>
+            <sparkle:shortVersionString>1.1.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added in-folder sorting and filtering inside Private Library folders (Favorites, Unstarred, Tagged, mixed-media type filtering, plus Newest, Oldest, Favorites First, A–Z, Z–A, Type, and Color Label sorting) across both Full-Page Library and the quick Library Drawer
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.30/OHM-1.1.30-macOS-arm64.dmg" length="111968632" type="application/octet-stream" sparkle:edSignature="RIVmQ3/jUS/tdD6QDW3/+/GnPH1AyFlAJyyxoVQ0CnXLgu1Dk7yMi0scacThShWuck6Mn5T5DKNDXOPZ0KxdCw=="/>
+        </item>
+        <item>
             <title>1.1.29</title>
             <pubDate>Wed, 16 Dec 2026 01:16:32 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.29</link>
@@ -32,18 +44,6 @@
 - Added multi-library support in Personal Photos so you can open multiple backed-up Apple Photos Library packages from external hard drives at once, save them as a unified new OHM Photo Library, and automatically index every photo with on-device Vision AI
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.28/OHM-1.1.28-macOS-arm64.dmg" length="111962728" type="application/octet-stream" sparkle:edSignature="SPOhtQh4AEWg5qqExHtxlbanoGAmMydmrhGWPNqgfWVxm9FO2MY99JHwHu0JifefD/PcvJAamkP7AL27fqZxAQ=="/>
-        </item>
-        <item>
-            <title>1.1.27</title>
-            <pubDate>Wed, 16 Dec 2026 01:07:38 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.27</link>
-            <sparkle:version>111</sparkle:version>
-            <sparkle:shortVersionString>1.1.27</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added OHM Personal Photos & External SSD Vault inside Private Library: zero-copy Apple Photos Library and local folder browsing, on-device Apple Neural Engine Vision OCR & semantic AI search, automatic spatiotemporal Smart Events, burst sharpest-shot culling, 1-click incremental SHA-256 verified open-file External SSD backups, and direct handoff to Image Studio
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.27/OHM-1.1.27-macOS-arm64.dmg" length="111962974" type="application/octet-stream" sparkle:edSignature="11dG6295SQs2Mb/4abgk6UC0XUKrq++TMvuKYb0klinO1APU/pVf+2t8McNLfYE8F6BAc58pB1Xo/yXHndn1BA=="/>
         </item>
     </channel>
 </rss>
