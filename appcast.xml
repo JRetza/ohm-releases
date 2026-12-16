@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.16</title>
+            <pubDate>Tue, 15 Dec 2026 20:48:52 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.16</link>
+            <sparkle:version>100</sparkle:version>
+            <sparkle:shortVersionString>1.1.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Completed an app-wide macOS design polish pass across Models, Community, Library, Voice, Audio Deck, Run Queue, and Image Settings — upgrading Models cards, sidebar, starter pack cards, and dialogs to crisp frosted glass with consistent native menu styling and Light Mode contrast
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.16/OHM-1.1.16-macOS-arm64.dmg" length="111764173" type="application/octet-stream" sparkle:edSignature="tP1uN5JpsS/3Mcxy1fwcAFK5UJKRQccvrv/QvwynGvnThT6ZCYx5Wf1rvfRYvmSrGYVkC6tN9yorADZXXkTJDA=="/>
+        </item>
+        <item>
             <title>1.1.15</title>
             <pubDate>Tue, 15 Dec 2026 20:23:30 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.15</link>
@@ -33,18 +45,6 @@
 - Added a subtle animated perspective backdrop to the Private Browser start page with automatic Dark & Light Mode adaptation
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.14/OHM-1.1.14-macOS-arm64.dmg" length="111761570" type="application/octet-stream" sparkle:edSignature="ORVctGt9H2uiLGmwonUY1gPTZtb1JG4YgqxbiPH2tagvbGnqWmbb77BNQjP1k3yACUIfHwchf+jl8iXMGeBwDA=="/>
-        </item>
-        <item>
-            <title>1.1.13</title>
-            <pubDate>Tue, 15 Dec 2026 19:12:14 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.13</link>
-            <sparkle:version>97</sparkle:version>
-            <sparkle:shortVersionString>1.1.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Extended the subtle animated perspective backdrop to the Private Browser start page, Browser AI Sidebar, and idle Chat workspace, automatically pausing and fading out once you start typing or messages are generating so focus stays on your conversation
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.13/OHM-1.1.13-macOS-arm64.dmg" length="111753671" type="application/octet-stream" sparkle:edSignature="pm6D/guKBaE7h7VKHsmXtITUYkpcU01NiU4krycWNtu4W+5dwNUJqmeZuCoXe9dq5kbNTP3Wd40JM1NGy3auBg=="/>
         </item>
     </channel>
 </rss>
