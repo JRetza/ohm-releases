@@ -3,6 +3,21 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.22</title>
+            <pubDate>Tue, 15 Dec 2026 23:42:16 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.22</link>
+            <sparkle:version>106</sparkle:version>
+            <sparkle:shortVersionString>1.1.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Image Studio's live batch filmstrip now automatically updates its source paths when photos are moved between Library folders during an active multi-image render, and cleanly drops any files moved or removed outside the app
+- Added a live macOS-style Settings Search bar, External SSD Models Folder picker, and Battery & Thermal Guard toggle inside Settings, plus expanded the ⌘K Command Palette with Zen Mode and Open Storyboard actions
+- Added drag-to-reorder panels and 1-click Match Style Bible sync in Storyboards, offline local dictation buttons in Notebook and Storyboard panel editors, 1-click Subject Cutout PNG export in Library Lightbox, silky Zen Mode transitions, and a subtle "Continue Where You Left Off" recent creations strip on idle Studio screens
+- Streamlined the Storyboards workspace with a compact single-row toolbar, a unified Export & Send menu, instant click-and-drag panel reordering, and rounded live image rendering previews
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.22/OHM-1.1.22-macOS-arm64.dmg" length="111781543" type="application/octet-stream" sparkle:edSignature="2t2WThz2+sST0rRj713f0NehZfrfFzxVZHgcUGlelhCE4sBpKWTC+3Y2EAUlUItLsz0MK9r+4n4ehqjANVCqCA=="/>
+        </item>
+        <item>
             <title>1.1.21</title>
             <pubDate>Tue, 15 Dec 2026 23:29:09 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.21</link>
@@ -29,18 +44,6 @@
 - Added drag-to-reorder panels and 1-click Match Style Bible sync in Storyboards, offline local dictation buttons in Notebook and Storyboard panel editors, 1-click Subject Cutout PNG export in Library Lightbox, silky Zen Mode transitions, and a subtle "Continue Where You Left Off" recent creations strip on idle Studio screens
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.20/OHM-1.1.20-macOS-arm64.dmg" length="111778255" type="application/octet-stream" sparkle:edSignature="Z1JZmsNf7piQFRlj9qLVYbsmy51PPCwzQV7mT1Ats7TifkkzGhljIwlFKkSH9/2b/3NYN9LkJuWnemttcpVrBw=="/>
-        </item>
-        <item>
-            <title>1.1.19</title>
-            <pubDate>Tue, 15 Dec 2026 22:30:10 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.19</link>
-            <sparkle:version>103</sparkle:version>
-            <sparkle:shortVersionString>1.1.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added Zen Mode across every Studio tool so you can hide all top toolbars and expand your workspace full-screen with one click (or ⌘⌥F), with a calm floating "Exit Zen Mode" pill in the top-right corner to return anytime
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.19/OHM-1.1.19-macOS-arm64.dmg" length="111760393" type="application/octet-stream" sparkle:edSignature="88HV1wTCnZl090Zr4ZsFv8IhWwia3i+Tq7ydNjT2pvSc6BNPu99GyEXtWL2mO/rk+t9EUY+O/zuKUMH2tlbpDg=="/>
         </item>
     </channel>
 </rss>
