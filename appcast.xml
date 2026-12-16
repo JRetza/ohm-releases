@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.41</title>
+            <pubDate>Wed, 16 Dec 2026 16:13:54 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.41</link>
+            <sparkle:version>125</sparkle:version>
+            <sparkle:shortVersionString>1.1.41</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added an optical magnifying glass tool and smooth zoom controls to Image and Personal Photos preview modals, along with improved macOS corner resize cursors.
+- Added a "Help Us Improve OHM" feedback form inside OHM Settings and the macOS Help menu so you can send feature requests, bug reports, and model suggestions straight from the app.
+- Added right-click context menus across Creations and Personal Photos thumbnails, plus drag-and-drop folder combining directly in the main grid view.
+- Added nested folders and subfolders with drag-and-drop organization, multi-select management, and safe native photo deletion in Personal Photos.
+- Added full-canvas image previews in both standard and Zen Mode, a startup updating modal for automatic updates, reliable Enter-to-confirm keyboard support across delete dialogs, and refined Background Removal and Duplicate & Edit workflows.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.41/OHM-1.1.41-macOS-arm64.dmg" length="112211847" type="application/octet-stream" sparkle:edSignature="e1ygfhkQ78/9fH1aF4zffUhtyPXU9PZpZqMJOuIM5G2wk1uWPKSLX5DZcGgFup7+W/R5zSOsH9MMFQ9phhU+Bw=="/>
+        </item>
+        <item>
             <title>1.1.40</title>
             <pubDate>Wed, 16 Dec 2026 16:09:18 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.40</link>
@@ -25,22 +41,6 @@
             <description sparkle:format="markdown"><![CDATA[- Added an optical magnifying glass tool and smooth zoom controls to Image and Personal Photos preview modals, and fixed corner resize cursors on macOS.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.39/OHM-1.1.39-macOS-arm64.dmg" length="112210667" type="application/octet-stream" sparkle:edSignature="a7hKRVtHyCmmD2EX/wWUzYf4EmGWgwDKLHXHIvagOZMizdJHXwvBb3bf3n0jQrOYJiX6Zri3W0s58q6qgpG0Dg=="/>
-        </item>
-        <item>
-            <title>1.1.38</title>
-            <pubDate>Wed, 16 Dec 2026 15:07:45 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.38</link>
-            <sparkle:version>122</sparkle:version>
-            <sparkle:shortVersionString>1.1.38</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added a new "Help Us Improve OHM" feedback form in OHM Settings so you can send feature requests, bug reports, and model suggestions directly from the app.
-- Added right-click context menus across Creations and Personal Photos thumbnails, plus drag-and-drop folder combining directly in the main grid view.
-- Added nested folders and subfolders with drag-and-drop organization, multi-select management, and safe native photo deletion in Personal Photos.
-- Added full-canvas image previews in both standard and Zen Mode, a startup updating modal for automatic updates, and reliable Enter-to-confirm keyboard support across delete dialogs.
-- Refined macOS window control alignment, improved Background Removal and Duplicate & Edit workflows in Image Studio, and expanded on-device Model Tuning, Custom Model Builder, and direct URL model downloads.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.38/OHM-1.1.38-macOS-arm64.dmg" length="112199090" type="application/octet-stream" sparkle:edSignature="lAcg4oS0ijeL6zRM78PuoVdIupfJSyzeem/lN79C47lmCCj5OWhzfLw0jnadwPX5QUzwvlfV4lS2o+cN5PloAQ=="/>
         </item>
     </channel>
 </rss>
