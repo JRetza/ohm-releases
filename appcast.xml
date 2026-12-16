@@ -3,6 +3,24 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.29</title>
+            <pubDate>Wed, 16 Dec 2026 01:16:32 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.29</link>
+            <sparkle:version>113</sparkle:version>
+            <sparkle:shortVersionString>1.1.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added Personal Photos & External SSD Vault inside Private Library with zero-copy Apple Photos & local folder browsing, on-device AI search & OCR, Smart Events, burst culling, incremental open-file SSD backups, and multi-library external drive support
+- Introduced the Model Tuning Lab and Create My Model wizard across all studios and Models Hub, plus full visibility and controls in Settings → Memory & AI for everything OHM learns locally
+- Added native macOS Light Mode, live System Accent Color support, Graphite Dark Mode default, translucent glass panels & modals across every tool, and distraction-free Zen Mode
+- Upgraded the animated 3D perspective backdrop across workspaces with multi-directional energy pulses, occasional bright surges, and a subtle periodic gravitational-wave ripple
+- Overhauled Storyboards with sequential render queueing, live render status, panel-to-panel consistency controls, drag-to-reorder, one-click Animatic playback, and Open from Library
+- Added Prompt Enforcement in Image Settings, unified rounded artwork previews across Image Studio and Library Lightbox, and Finder-style customizable color labels in Private Library
+- Added a full native macOS Menu Bar with live synced checkmarks, unified Settings window, automatic updates on launch with an in-app update prompt, and wide-ranging studio & small-screen polish
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.29/OHM-1.1.29-macOS-arm64.dmg" length="111956748" type="application/octet-stream" sparkle:edSignature="mc6fimLCud+DuS3RA4i63vfuSTDA/cNRe4awKtEcyMosBEzz4o+DpEFNVbFBwOnF83dLtJJ56TXgfIyF2JB4CA=="/>
+        </item>
+        <item>
             <title>1.1.28</title>
             <pubDate>Wed, 16 Dec 2026 01:11:48 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.28</link>
@@ -26,22 +44,6 @@
             <description sparkle:format="markdown"><![CDATA[- Added OHM Personal Photos & External SSD Vault inside Private Library: zero-copy Apple Photos Library and local folder browsing, on-device Apple Neural Engine Vision OCR & semantic AI search, automatic spatiotemporal Smart Events, burst sharpest-shot culling, 1-click incremental SHA-256 verified open-file External SSD backups, and direct handoff to Image Studio
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.27/OHM-1.1.27-macOS-arm64.dmg" length="111962974" type="application/octet-stream" sparkle:edSignature="11dG6295SQs2Mb/4abgk6UC0XUKrq++TMvuKYb0klinO1APU/pVf+2t8McNLfYE8F6BAc58pB1Xo/yXHndn1BA=="/>
-        </item>
-        <item>
-            <title>1.1.26</title>
-            <pubDate>Wed, 16 Dec 2026 00:50:40 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.26</link>
-            <sparkle:version>110</sparkle:version>
-            <sparkle:shortVersionString>1.1.26</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Launched the on-device Model Tuning Lab with Visual Hyperparameter controls, Multi-LoRA Mixer, interactive 2D Style & Creativity Pad, private Local Taste Graph, LoRA Studio, Auto-Tune & adapter blending, and offline pipeline scripting
-- Added a guided "Create My Model" wizard and local Data Factory inside Models Hub for preparing private datasets and building custom Text, Visual, and Hybrid Merged models tailored to your Mac
-- Added a direct Tuning Lab button in the Models Hub toolbar and restored one-click access to inspect or clear learned memories and taste signals directly inside Settings → Memory & AI
-- Upgraded the native macOS menu bar with complete studio, view, browser, and tool navigation plus live checkmarks for active workspaces, Zen Mode, Appearance, and Accent Color
-- Streamlined Storyboards with a compact single-row toolbar, restored the one-click Animatic button, unified frosted glass styling across all panels and dialogs, and matched rounded artwork preview styling across Image Studio and Private Library
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.26/OHM-1.1.26-macOS-arm64.dmg" length="111879864" type="application/octet-stream" sparkle:edSignature="qtn0YdNMHRYNkqucq1dfOnyXE18t6l+9avddYpJ+ub/C4S4bCShSaMHpnkuxXV7LcEr2w2RQy02gVZeHDi4dDw=="/>
         </item>
     </channel>
 </rss>
