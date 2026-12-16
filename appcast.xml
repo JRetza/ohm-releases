@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.38</title>
+            <pubDate>Wed, 16 Dec 2026 15:07:45 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.38</link>
+            <sparkle:version>122</sparkle:version>
+            <sparkle:shortVersionString>1.1.38</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added a new "Help Us Improve OHM" feedback form in OHM Settings so you can send feature requests, bug reports, and model suggestions directly from the app.
+- Added right-click context menus across Creations and Personal Photos thumbnails, plus drag-and-drop folder combining directly in the main grid view.
+- Added nested folders and subfolders with drag-and-drop organization, multi-select management, and safe native photo deletion in Personal Photos.
+- Added full-canvas image previews in both standard and Zen Mode, a startup updating modal for automatic updates, and reliable Enter-to-confirm keyboard support across delete dialogs.
+- Refined macOS window control alignment, improved Background Removal and Duplicate & Edit workflows in Image Studio, and expanded on-device Model Tuning, Custom Model Builder, and direct URL model downloads.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.38/OHM-1.1.38-macOS-arm64.dmg" length="112199090" type="application/octet-stream" sparkle:edSignature="lAcg4oS0ijeL6zRM78PuoVdIupfJSyzeem/lN79C47lmCCj5OWhzfLw0jnadwPX5QUzwvlfV4lS2o+cN5PloAQ=="/>
+        </item>
+        <item>
             <title>1.1.37</title>
             <pubDate>Wed, 16 Dec 2026 14:52:29 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.37</link>
@@ -31,20 +47,6 @@
 - Added nested folders and subfolders with drag-and-drop organization, multi-select management, and safe native photo deletion in Personal Photos.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.36/OHM-1.1.36-macOS-arm64.dmg" length="112169396" type="application/octet-stream" sparkle:edSignature="3WTJmryQP8XhS0h/jsOLHFwMnnrjAKdGiJDnIgS9YesJdMj5wY2X20zc/eqye1BHcqxQrG9LzqthQ0yzQaTwBA=="/>
-        </item>
-        <item>
-            <title>1.1.35</title>
-            <pubDate>Wed, 16 Dec 2026 12:29:48 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.35</link>
-            <sparkle:version>119</sparkle:version>
-            <sparkle:shortVersionString>1.1.35</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Streamlined the Models Hub top bar to eliminate sideways scrolling, surfaced complete generation settings (including Prompt Enforcement, Must Avoid, and Hires Fix) in Library metadata drawers, and significantly accelerated Personal Photos browsing for multi-thousand-photo libraries with Sort and Grid Size controls
-- Added destination folder selection in Image Settings for multi-image generations so you can save directly into any existing Library folder or name a custom new folder
-- Added a shatter-and-vanish animation in Image Studio when skipping to the next image or stopping a render, breaking the in-progress frame into blocks that burst outward and get pulled back into the 3D grid's central vanishing point
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.35/OHM-1.1.35-macOS-arm64.dmg" length="112128209" type="application/octet-stream" sparkle:edSignature="/mdy6iW280p3/juZZ+HGsT66PzfNR3l07XvodgEV0lNVXlM3WS/U37BxxgnzHkThAZVVixDCU5MzvYy0VWHYBQ=="/>
         </item>
     </channel>
 </rss>
