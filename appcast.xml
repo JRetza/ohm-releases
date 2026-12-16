@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.36</title>
+            <pubDate>Wed, 16 Dec 2026 13:24:53 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.36</link>
+            <sparkle:version>120</sparkle:version>
+            <sparkle:shortVersionString>1.1.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- BYOM Build your own model
+- Streamlined the Models Hub top bar, surfaced complete generation settings (including Prompt Enforcement, Must Avoid, and Hires Fix) in Library metadata drawers, and significantly accelerated Personal Photos browsing for multi-thousand-photo libraries with Sort and Grid Size controls
+- Added destination folder selection in Image Settings for multi-image generations so you can save directly into any existing Library folder or name a custom new folder
+- Added a shatter-and-vanish animation in Image Studio when skipping to the next image or stopping a render, breaking the in-progress frame into blocks that burst outward and get pulled back into the 3D grid's central vanishing point
+- Added nested folders and subfolders with drag-and-drop organization, multi-select management, and safe native photo deletion in Personal Photos.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.36/OHM-1.1.36-macOS-arm64.dmg" length="112169396" type="application/octet-stream" sparkle:edSignature="3WTJmryQP8XhS0h/jsOLHFwMnnrjAKdGiJDnIgS9YesJdMj5wY2X20zc/eqye1BHcqxQrG9LzqthQ0yzQaTwBA=="/>
+        </item>
+        <item>
             <title>1.1.35</title>
             <pubDate>Wed, 16 Dec 2026 12:29:48 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.35</link>
@@ -27,23 +43,6 @@
             <description sparkle:format="markdown"><![CDATA[- Made both the Personal Photos Pro Loupe and the Private Library Image Lightbox freely resizable (drag-to-resize corner handle + 1-click Expand/Shrink) and surfaced complete metadata views for both photos and generated images
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.34/OHM-1.1.34-macOS-arm64.dmg" length="112105656" type="application/octet-stream" sparkle:edSignature="7LSMkOsCZQ0Pzs3DfZunZmkDfkZ0EhkaInmsgMGZvdb2I4RJvyz8xiMnhBHPfnsbcE2iQR+B5JuGp1eGZLMMBQ=="/>
-        </item>
-        <item>
-            <title>1.1.33</title>
-            <pubDate>Wed, 16 Dec 2026 12:00:38 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.33</link>
-            <sparkle:version>117</sparkle:version>
-            <sparkle:shortVersionString>1.1.33</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Made both the Personal Photos Pro Loupe and the Private Library Image Lightbox freely resizable (drag-to-resize corner handle + 1-click Expand/Shrink) and surfaced complete metadata views for both photos and generated images
-- Added **Personal Photos & External SSD Vault** inside Private Library with zero-copy Apple Photos & local folder browsing, on-device AI search & OCR, Smart Events, sharpest-shot burst culling, incremental open-file SSD backups, and multi-library support for combining backed-up Apple Photos libraries from external drives
-- Added direct access to the **Model Tuning Lab** from Models Hub and restored full inspection and reset controls in **Settings → Memory & AI** so you can review or clear everything OHM learns locally
-- Added in-folder **sorting and filtering** inside Private Library folders (Favorites, Unstarred, Tagged, mixed-media type filtering, plus Newest, Oldest, Favorites First, A–Z, Z–A, Type, and Color Label sorting) across both Full-Page Library and the quick Library Drawer
-- Added a subtle periodic **gravitational-wave ripple** across the animated 3D studio backdrop so the grid and energy pulses gently warp as an invisible wave sweeps past
-- Added one-click **Clear** and per-item dismiss controls for the recent shortcuts strip under Chat ideas (without deleting anything from Private Library), and refined the Private Browser Page Actions menu so every option fits cleanly without clipping
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.33/OHM-1.1.33-macOS-arm64.dmg" length="112099819" type="application/octet-stream" sparkle:edSignature="0LzNAswd/rOoGfMT3t3oMqFM31F+fh8A1NpX04qbJrnE4jL7op2R1SWn6co67hn4CH+6jo6qhG4+2ufVWpN4Dw=="/>
         </item>
     </channel>
 </rss>
