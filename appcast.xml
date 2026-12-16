@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.26</title>
+            <pubDate>Wed, 16 Dec 2026 00:50:40 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.26</link>
+            <sparkle:version>110</sparkle:version>
+            <sparkle:shortVersionString>1.1.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Launched the on-device Model Tuning Lab with Visual Hyperparameter controls, Multi-LoRA Mixer, interactive 2D Style & Creativity Pad, private Local Taste Graph, LoRA Studio, Auto-Tune & adapter blending, and offline pipeline scripting
+- Added a guided "Create My Model" wizard and local Data Factory inside Models Hub for preparing private datasets and building custom Text, Visual, and Hybrid Merged models tailored to your Mac
+- Added a direct Tuning Lab button in the Models Hub toolbar and restored one-click access to inspect or clear learned memories and taste signals directly inside Settings → Memory & AI
+- Upgraded the native macOS menu bar with complete studio, view, browser, and tool navigation plus live checkmarks for active workspaces, Zen Mode, Appearance, and Accent Color
+- Streamlined Storyboards with a compact single-row toolbar, restored the one-click Animatic button, unified frosted glass styling across all panels and dialogs, and matched rounded artwork preview styling across Image Studio and Private Library
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.26/OHM-1.1.26-macOS-arm64.dmg" length="111879864" type="application/octet-stream" sparkle:edSignature="qtn0YdNMHRYNkqucq1dfOnyXE18t6l+9avddYpJ+ub/C4S4bCShSaMHpnkuxXV7LcEr2w2RQy02gVZeHDi4dDw=="/>
+        </item>
+        <item>
             <title>1.1.25</title>
             <pubDate>Wed, 16 Dec 2026 00:41:54 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.25</link>
@@ -26,23 +42,6 @@
 - Launched the power-user Model Tuning Lab (accessible from Models Hub, macOS Tools menu, ⌘K Command Palette, and every Studio settings drawer) featuring a private on-device Taste Graph, 1-click Library dataset curation, local LoRA job builder, Auto-Tune & adapter blending, and offline pipeline scripting
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.24/OHM-1.1.24-macOS-arm64.dmg" length="111835348" type="application/octet-stream" sparkle:edSignature="81CqFlDQxaV0Oe0llUIiL7ZKrgpR/Z9ojyLbTdJzpvoVkDy9WEP/dp3TtJGpHHQJD74YL7fohEyZ8PCuNoYBCw=="/>
-        </item>
-        <item>
-            <title>1.1.23</title>
-            <pubDate>Wed, 16 Dec 2026 00:05:54 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.23</link>
-            <sparkle:version>107</sparkle:version>
-            <sparkle:shortVersionString>1.1.23</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Image Studio's live batch filmstrip now automatically updates its source paths when photos are moved between Library folders during an active multi-image render, and cleanly drops any files moved or removed outside the app
-- Added a live macOS-style Settings Search bar, External SSD Models Folder picker, and Battery & Thermal Guard toggle inside Settings, plus expanded the ⌘K Command Palette with Zen Mode and Open Storyboard actions
-- Added drag-to-reorder panels and 1-click Match Style Bible sync in Storyboards, offline local dictation buttons in Notebook and Storyboard panel editors, 1-click Subject Cutout PNG export in Library Lightbox, silky Zen Mode transitions, and a subtle "Continue Where You Left Off" recent creations strip on idle Studio screens
-
-- Streamlined the Storyboards workspace with a compact single-row toolbar, a unified Export & Send menu, instant click-and-drag panel reordering, and rounded live image rendering previews
-- Added a full native macOS menu bar across OHM, File, Studios, View, Browser, Tools, and Help with live checkmarks for the active section, active studio, Zen Mode, Appearance, and Accent Color
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.23/OHM-1.1.23-macOS-arm64.dmg" length="111781198" type="application/octet-stream" sparkle:edSignature="V4iFP5Wv/wzZXEHe0fRLWgl4sh0ZB3rkWfqPQC3WUHfCgLiwJ+4bzBYW+grjrLZUix7F1sGPFMbUqBECLPLkDA=="/>
         </item>
     </channel>
 </rss>
