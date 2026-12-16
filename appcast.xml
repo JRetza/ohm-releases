@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.12</title>
+            <pubDate>Tue, 15 Dec 2026 18:31:08 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.12</link>
+            <sparkle:version>96</sparkle:version>
+            <sparkle:shortVersionString>1.1.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added native macOS Light Mode, live System Accent Color syncing, and translucent glass toolbars, modals, floating drawers, and prompt overlays that adapt live to macOS appearance preferences
+- Unified Hardware Monitor, LAN Mesh, Preferences, and About into a single macOS Settings window, hid idle LAN Mesh chrome from the top bar, and added a 1-click Local Vault Backup & Restore workflow
+- Upgraded Storyboard Studio with Movie & Video defaults, a dedicated Settings drawer, panel-to-panel Scene Consistency Lock (shared style bible & master seed), sequential multi-frame render queueing, 1-click Render All, per-panel Regenerate, and Lightbox previewing
+- Upgraded Image Studio with a Prompt Enforcement section in Settings (must-include & must-avoid phrases with auto-quoted text protection), edge-to-edge artwork framing, and a smooth animated 3D perspective backdrop across studios (auto-hiding in 3D Studio, active Chat, and while typing in Notebook)
+- Upgraded Private Library with Finder-style 1-click color labels, customizable color label names, and translucent glass Lightbox & Asset Inspector controls
+- Upgraded Video, Music, Voice, Notebook, Private Browser, and Chat studios with translucent workspaces, faster quick-pick controls, native macOS video editing, and expanded native macOS menus
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.12/OHM-1.1.12-macOS-arm64.dmg" length="111750935" type="application/octet-stream" sparkle:edSignature="IxWVJomkbjkSGhAKEX4mdrTTh090JI2ojRa5xMXQu/hzgOP1PIcgLCHjeKDli0QzvLUy1IVxv21a3IeCmgWABQ=="/>
+        </item>
+        <item>
             <title>1.1.11</title>
             <pubDate>Tue, 15 Dec 2026 18:16:22 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.11</link>
@@ -25,18 +42,6 @@
             <description sparkle:format="markdown"><![CDATA[- Upgraded Storyboard Studio with a new Settings drawer, Movie/Video defaults, panel-to-panel Scene Consistency Lock (shared style bible & master seed), sequential multi-frame render queueing, 1-click Render All, and Lightbox previewing
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.10/OHM-1.1.10-macOS-arm64.dmg" length="111751186" type="application/octet-stream" sparkle:edSignature="xF62LVQ6M64Xd7PEl1lp8q6hcemA8R3OQ0R7NmGbdYrelLLXv2MTqdESUybqsxejT1GQfVYs8I0C8pYoZCWlBg=="/>
-        </item>
-        <item>
-            <title>1.1.9</title>
-            <pubDate>Tue, 15 Dec 2026 17:20:40 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.9</link>
-            <sparkle:version>93</sparkle:version>
-            <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[OHM v1.1.9 release.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.9/OHM-1.1.9-macOS-arm64.dmg" length="111699743" type="application/octet-stream" sparkle:edSignature="joSr7NG1osekuoIC11DTJWJiwl9bti+NpbdQKc+rvMJUconYteeY6vMwdgxDmxbXYIuTHvElDj/ZhxTGz++eDg=="/>
         </item>
     </channel>
 </rss>
