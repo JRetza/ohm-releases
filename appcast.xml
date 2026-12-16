@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.11</title>
+            <pubDate>Tue, 15 Dec 2026 18:16:22 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.11</link>
+            <sparkle:version>95</sparkle:version>
+            <sparkle:shortVersionString>1.1.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[OHM v1.1.11 release.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.11/OHM-1.1.11-macOS-arm64.dmg" length="111750943" type="application/octet-stream" sparkle:edSignature="0wsS20eWaWjst7kqOUeZCgt2q0g7ZabLJUr9EI4y3nI3DTwKgbAZ3QVo4XGTRAomiMTr+5IjQx7ST+p3ElX4Ag=="/>
+        </item>
+        <item>
             <title>1.1.10</title>
             <pubDate>Tue, 15 Dec 2026 18:12:10 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.10</link>
@@ -25,22 +37,6 @@
             <description sparkle:format="markdown"><![CDATA[OHM v1.1.9 release.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.9/OHM-1.1.9-macOS-arm64.dmg" length="111699743" type="application/octet-stream" sparkle:edSignature="joSr7NG1osekuoIC11DTJWJiwl9bti+NpbdQKc+rvMJUconYteeY6vMwdgxDmxbXYIuTHvElDj/ZhxTGz++eDg=="/>
-        </item>
-        <item>
-            <title>1.1.8</title>
-            <pubDate>Tue, 15 Dec 2026 17:11:02 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.8</link>
-            <sparkle:version>92</sparkle:version>
-            <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added native macOS Light Mode & live System Accent Color support alongside translucent glass toolbars, modals, floating drawers, and prompt overlays that adapt to macOS appearance preferences
-- Expanded the subtle animated 3D perspective backdrop across studios, Library, Models, and idle Chat while keeping 3D Studio viewports focused and distraction-free
-- Unified Hardware Monitor, LAN Mesh, Preferences, and About into a single streamlined macOS Settings window and hid idle LAN Mesh chrome from the top bar
-- Simplified Image Studio framing for edge-to-edge artwork previews and refreshed the Library Lightbox & Asset Inspector with translucent glass controls
-- Added Finder-style 1-click color labels & customizable color label names in Private Library, plus a Prompt Enforcement section in Image Settings for strictly enforcing must-include and must-avoid phrases
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.8/OHM-1.1.8-macOS-arm64.dmg" length="111698940" type="application/octet-stream" sparkle:edSignature="H4zexLU/oAs7VQxAHVpcu5thfuICUIFqQZP1s5KoRdICTlrPi5eCBoqc7TlcmKF0+914B0eSctSLRtjk6+iPDw=="/>
         </item>
     </channel>
 </rss>
