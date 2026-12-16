@@ -3,6 +3,21 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.17</title>
+            <pubDate>Tue, 15 Dec 2026 21:53:38 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.17</link>
+            <sparkle:version>101</sparkle:version>
+            <sparkle:shortVersionString>1.1.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Set Graphite Dark Mode as the default appearance for new installs (while keeping System Accent and Light Mode selectable in Settings)
+- Enabled automatic updates on launch to the latest release, plus a dismissable in-app update modal whenever a new release becomes available mid-session that tucks cleanly into the top bar as "Restart to Update"
+- Upgraded the animated background grid to stretch seamlessly to the horizon across the full width and height of every workspace, with independent multi-directional energy pulses traveling at varying speeds along the grid lines and a single unified translucent backdrop shared across both the Private Browser start page and AI Sidebar
+- Added an Open button directly inside Storyboards to browse, search, and open saved Storyboards straight from your Private Library
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.17/OHM-1.1.17-macOS-arm64.dmg" length="111767989" type="application/octet-stream" sparkle:edSignature="v2pyz7SMtqWkiocCubV9XglrHcppqgl56C2wj3PX4/s/4GmaYRlnlyDHPxLuq1qqNaThU6K9YB242sajRWE0DA=="/>
+        </item>
+        <item>
             <title>1.1.16</title>
             <pubDate>Tue, 15 Dec 2026 20:48:52 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.16</link>
@@ -30,21 +45,6 @@
 - Fixed Spacebar Quick-Look in Private Library so pressing Spacebar only opens the selected item without triggering top-bar modals
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.15/OHM-1.1.15-macOS-arm64.dmg" length="111766033" type="application/octet-stream" sparkle:edSignature="nCPkKQ949XG9z1axCG6BNLrmNvuofsll06syfY1gfMfRU4u6kzbPVMFIggkcKOEs7h5n8rbHhi8bDsgRYiX3Dw=="/>
-        </item>
-        <item>
-            <title>1.1.14</title>
-            <pubDate>Tue, 15 Dec 2026 19:50:49 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.14</link>
-            <sparkle:version>98</sparkle:version>
-            <sparkle:shortVersionString>1.1.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Upgraded Storyboards with Movie-first defaults, sequential multi-frame rendering with Render All & Stop Queue, per-panel Regenerate & Swap from Library, Scene Consistency Lock, and a dedicated Storyboard Settings drawer
-- Extended translucent glass styling and subtle animated perspective backdrops across Video, Music, Voice, Notebook, Browser, AI Sidebar, and idle Chat — automatically pausing and fading out while typing, writing, or generating so focus stays on your work
-- Fixed Light Mode contrast across the entire Code Editor, including top bar controls, welcome templates, inputs, terminal tabs, diffs, and Xcode-inspired Light Mode syntax highlighting
-- Added a subtle animated perspective backdrop to the Private Browser start page with automatic Dark & Light Mode adaptation
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.14/OHM-1.1.14-macOS-arm64.dmg" length="111761570" type="application/octet-stream" sparkle:edSignature="ORVctGt9H2uiLGmwonUY1gPTZtb1JG4YgqxbiPH2tagvbGnqWmbb77BNQjP1k3yACUIfHwchf+jl8iXMGeBwDA=="/>
         </item>
     </channel>
 </rss>
