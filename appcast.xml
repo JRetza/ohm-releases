@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.34</title>
+            <pubDate>Wed, 16 Dec 2026 12:12:05 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.34</link>
+            <sparkle:version>118</sparkle:version>
+            <sparkle:shortVersionString>1.1.34</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Made both the Personal Photos Pro Loupe and the Private Library Image Lightbox freely resizable (drag-to-resize corner handle + 1-click Expand/Shrink) and surfaced complete metadata views for both photos and generated images
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.34/OHM-1.1.34-macOS-arm64.dmg" length="112105656" type="application/octet-stream" sparkle:edSignature="7LSMkOsCZQ0Pzs3DfZunZmkDfkZ0EhkaInmsgMGZvdb2I4RJvyz8xiMnhBHPfnsbcE2iQR+B5JuGp1eGZLMMBQ=="/>
+        </item>
+        <item>
             <title>1.1.33</title>
             <pubDate>Wed, 16 Dec 2026 12:00:38 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.33</link>
@@ -31,24 +43,6 @@
 - Added a "From URL" downloader in Models Hub so you can paste any HTTPS model weight link or Hugging Face repository URL, browse compatible quantizations with RAM-fit guidance, verify optional SHA-256 checksums, and add models directly to your local library
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.32/OHM-1.1.32-macOS-arm64.dmg" length="112100417" type="application/octet-stream" sparkle:edSignature="wmANSkDOdXzUfJosMhPwYhsBnlq7wnWSPRnKaRuBJJGvUZIzlgM9Hj4uUbMTlA3HPe7fu6sRlH+5l82arsnPCA=="/>
-        </item>
-        <item>
-            <title>1.1.31</title>
-            <pubDate>Wed, 16 Dec 2026 10:34:50 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.31</link>
-            <sparkle:version>115</sparkle:version>
-            <sparkle:shortVersionString>1.1.31</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Here are the public-safe release notes covering the last 5 releases (**v1.1.25 – v1.1.29**):
-
-- Added **Personal Photos & External SSD Vault** inside Private Library with zero-copy Apple Photos & local folder browsing, on-device AI search & OCR, Smart Events, sharpest-shot burst culling, incremental open-file SSD backups, and multi-library support for combining backed-up Apple Photos libraries from external drives
-- Added direct access to the **Model Tuning Lab** from Models Hub and restored full inspection and reset controls in **Settings → Memory & AI** so you can review or clear everything OHM learns locally
-- Added in-folder **sorting and filtering** inside Private Library folders (Favorites, Unstarred, Tagged, mixed-media type filtering, plus Newest, Oldest, Favorites First, A–Z, Z–A, Type, and Color Label sorting) across both Full-Page Library and the quick Library Drawer
-- Added a subtle periodic **gravitational-wave ripple** across the animated 3D studio backdrop so the grid and energy pulses gently warp as an invisible wave sweeps past
-- Added one-click **Clear** and per-item dismiss controls for the recent shortcuts strip under Chat ideas (without deleting anything from Private Library), and refined the Private Browser Page Actions menu so every option fits cleanly without clipping
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.31/OHM-1.1.31-macOS-arm64.dmg" length="111975221" type="application/octet-stream" sparkle:edSignature="NJfioKxMfgBrU5C3mjfXsXEPlB0rv5FfgqW7YgaQVhzHNc1bRiteWrkj4sGJ6ie3sefSWv5mYIbglB249pv8Cw=="/>
         </item>
     </channel>
 </rss>
