@@ -3,6 +3,19 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.28</title>
+            <pubDate>Wed, 16 Dec 2026 01:11:48 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.28</link>
+            <sparkle:version>112</sparkle:version>
+            <sparkle:shortVersionString>1.1.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added OHM Personal Photos & External SSD Vault inside Private Library: zero-copy Apple Photos Library and local folder browsing, on-device Apple Neural Engine Vision OCR & semantic AI search, automatic spatiotemporal Smart Events, burst sharpest-shot culling, 1-click incremental SHA-256 verified open-file External SSD backups, and direct handoff to Image Studio
+- Added multi-library support in Personal Photos so you can open multiple backed-up Apple Photos Library packages from external hard drives at once, save them as a unified new OHM Photo Library, and automatically index every photo with on-device Vision AI
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.28/OHM-1.1.28-macOS-arm64.dmg" length="111962728" type="application/octet-stream" sparkle:edSignature="SPOhtQh4AEWg5qqExHtxlbanoGAmMydmrhGWPNqgfWVxm9FO2MY99JHwHu0JifefD/PcvJAamkP7AL27fqZxAQ=="/>
+        </item>
+        <item>
             <title>1.1.27</title>
             <pubDate>Wed, 16 Dec 2026 01:07:38 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.27</link>
@@ -29,18 +42,6 @@
 - Streamlined Storyboards with a compact single-row toolbar, restored the one-click Animatic button, unified frosted glass styling across all panels and dialogs, and matched rounded artwork preview styling across Image Studio and Private Library
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.26/OHM-1.1.26-macOS-arm64.dmg" length="111879864" type="application/octet-stream" sparkle:edSignature="qtn0YdNMHRYNkqucq1dfOnyXE18t6l+9avddYpJ+ub/C4S4bCShSaMHpnkuxXV7LcEr2w2RQy02gVZeHDi4dDw=="/>
-        </item>
-        <item>
-            <title>1.1.25</title>
-            <pubDate>Wed, 16 Dec 2026 00:41:54 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.25</link>
-            <sparkle:version>109</sparkle:version>
-            <sparkle:shortVersionString>1.1.25</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added a guided "Create My Model" wizard and local Data Factory inside Models Hub and Model Tuning Lab for preparing private datasets and building custom on-device Text, Visual, and Hybrid Merged models tailored to your Mac
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.25/OHM-1.1.25-macOS-arm64.dmg" length="111874317" type="application/octet-stream" sparkle:edSignature="0ViDmgxUjGTuTi15FUjCXh9FgewhDXsW5jv3hem97Jr4C5qq5A7ZgBCqNWKCUmTd6JRKUpjvXvKypTXmQnoxDg=="/>
         </item>
     </channel>
 </rss>
