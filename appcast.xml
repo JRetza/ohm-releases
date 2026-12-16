@@ -3,6 +3,24 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.31</title>
+            <pubDate>Wed, 16 Dec 2026 10:34:50 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.31</link>
+            <sparkle:version>115</sparkle:version>
+            <sparkle:shortVersionString>1.1.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Here are the public-safe release notes covering the last 5 releases (**v1.1.25 – v1.1.29**):
+
+- Added **Personal Photos & External SSD Vault** inside Private Library with zero-copy Apple Photos & local folder browsing, on-device AI search & OCR, Smart Events, sharpest-shot burst culling, incremental open-file SSD backups, and multi-library support for combining backed-up Apple Photos libraries from external drives
+- Added direct access to the **Model Tuning Lab** from Models Hub and restored full inspection and reset controls in **Settings → Memory & AI** so you can review or clear everything OHM learns locally
+- Added in-folder **sorting and filtering** inside Private Library folders (Favorites, Unstarred, Tagged, mixed-media type filtering, plus Newest, Oldest, Favorites First, A–Z, Z–A, Type, and Color Label sorting) across both Full-Page Library and the quick Library Drawer
+- Added a subtle periodic **gravitational-wave ripple** across the animated 3D studio backdrop so the grid and energy pulses gently warp as an invisible wave sweeps past
+- Added one-click **Clear** and per-item dismiss controls for the recent shortcuts strip under Chat ideas (without deleting anything from Private Library), and refined the Private Browser Page Actions menu so every option fits cleanly without clipping
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.31/OHM-1.1.31-macOS-arm64.dmg" length="111975221" type="application/octet-stream" sparkle:edSignature="NJfioKxMfgBrU5C3mjfXsXEPlB0rv5FfgqW7YgaQVhzHNc1bRiteWrkj4sGJ6ie3sefSWv5mYIbglB249pv8Cw=="/>
+        </item>
+        <item>
             <title>1.1.30</title>
             <pubDate>Wed, 16 Dec 2026 10:14:45 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.30</link>
@@ -31,19 +49,6 @@
 - Added a full native macOS Menu Bar with live synced checkmarks, unified Settings window, automatic updates on launch with an in-app update prompt, and wide-ranging studio & small-screen polish
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.29/OHM-1.1.29-macOS-arm64.dmg" length="111956748" type="application/octet-stream" sparkle:edSignature="mc6fimLCud+DuS3RA4i63vfuSTDA/cNRe4awKtEcyMosBEzz4o+DpEFNVbFBwOnF83dLtJJ56TXgfIyF2JB4CA=="/>
-        </item>
-        <item>
-            <title>1.1.28</title>
-            <pubDate>Wed, 16 Dec 2026 01:11:48 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.28</link>
-            <sparkle:version>112</sparkle:version>
-            <sparkle:shortVersionString>1.1.28</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added OHM Personal Photos & External SSD Vault inside Private Library: zero-copy Apple Photos Library and local folder browsing, on-device Apple Neural Engine Vision OCR & semantic AI search, automatic spatiotemporal Smart Events, burst sharpest-shot culling, 1-click incremental SHA-256 verified open-file External SSD backups, and direct handoff to Image Studio
-- Added multi-library support in Personal Photos so you can open multiple backed-up Apple Photos Library packages from external hard drives at once, save them as a unified new OHM Photo Library, and automatically index every photo with on-device Vision AI
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.28/OHM-1.1.28-macOS-arm64.dmg" length="111962728" type="application/octet-stream" sparkle:edSignature="SPOhtQh4AEWg5qqExHtxlbanoGAmMydmrhGWPNqgfWVxm9FO2MY99JHwHu0JifefD/PcvJAamkP7AL27fqZxAQ=="/>
         </item>
     </channel>
 </rss>
