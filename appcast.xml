@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.52</title>
+            <pubDate>Thu, 17 Dec 2026 08:07:51 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.52</link>
+            <sparkle:version>136</sparkle:version>
+            <sparkle:shortVersionString>1.1.52</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added ⌘Z Undo in Private Library to revert folder renames, accidental deletes, duplicate cleanups, and closed folders
+- Added a Duplicate Cleanup tool for both Private Library creative assets and Personal Photos to detect and safely remove duplicate copies while keeping the best version
+- Added Open Local Folder in Private Library so you can bring folders of local images, videos, audio, 3D models, notes, and code directly into OHM for use across all studios
+- Added deduplicated prompt manifests to Library and folder exports so each exported folder includes a clean list of its unique prompt variants
+- Improved the Help menu with direct access to OHM Feedback & Support
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.52/OHM-1.1.52-macOS-arm64.dmg" length="112302506" type="application/octet-stream" sparkle:edSignature="VoNkZ5cqJDEzV3qbSSQ0DEYUd2k7eAYqF7jntgIMDIyGg/YZ9GedG6pNtcweMFgy2SOgg6t5vBsjVdkgzaUZCg=="/>
+        </item>
+        <item>
             <title>1.1.51</title>
             <pubDate>Thu, 17 Dec 2026 07:27:08 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.51</link>
@@ -120,22 +136,6 @@
 - Upgraded OHM Settings with an expanded Help Us Improve OHM feedback panel, direct Help menu access, live startup update progress, and overall stability and memory polish
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.43/OHM-1.1.43-macOS-arm64.dmg" length="112245502" type="application/octet-stream" sparkle:edSignature="ItNopJUPsF4CngvsDBYcEp/kiofOZa7lu1ncyAdW2H0i81CxdCbQ+pU67Bc7YctKLNsqpEMWQDPV9/aZxbnLDw=="/>
-        </item>
-        <item>
-            <title>1.1.42</title>
-            <pubDate>Wed, 16 Dec 2026 16:39:02 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.42</link>
-            <sparkle:version>126</sparkle:version>
-            <sparkle:shortVersionString>1.1.42</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added a Unified Memory budget bar in Models Hub, a multi-prompt queue bar in Image Studio, "Find Visually Similar" in Creations Library, and "On This Day" local memories plus 1-click Merge People in Personal Photos.
-- Added an optical magnifying glass tool and smooth zoom controls to Image and Personal Photos preview modals, along with improved macOS corner resize cursors and keyboard shortcuts.
-- Added a "Help Us Improve OHM" feedback form inside OHM Settings and the macOS Help menu so you can send feature requests, bug reports, and model suggestions straight from the app.
-- Added right-click context menus across Creations and Personal Photos thumbnails, nested photo folders and subfolders with drag-and-drop folder combining in the main grid view, and safe native photo deletion.
-- Added full-canvas image previews in both standard and Zen Mode, a live-updating startup update modal, Enter-to-confirm keyboard support across delete dialogs, and improved Background Removal, Duplicate & Edit, and memory hygiene.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.42/OHM-1.1.42-macOS-arm64.dmg" length="112243001" type="application/octet-stream" sparkle:edSignature="c40z6osgr6N0HeFEvNaw0wnGer5mVFVnMveRT9q74VWyIxe78l5OW22adLAV7VfyEeJFErkYglVAu9zzu+HHBQ=="/>
         </item>
     </channel>
 </rss>
