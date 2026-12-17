@@ -3,6 +3,20 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.51</title>
+            <pubDate>Thu, 17 Dec 2026 07:27:08 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.51</link>
+            <sparkle:version>135</sparkle:version>
+            <sparkle:shortVersionString>1.1.51</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added Open Local Folder in Private Library so you can bring folders of local images, videos, audio, 3D models, notes, and code directly into OHM for use across all studios
+- Added deduplicated prompt manifests to Library and folder exports so each exported folder includes a clean list of its unique prompt variants
+- Improved the Help menu with direct access to OHM Feedback & Support
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.51/OHM-1.1.51-macOS-arm64.dmg" length="112271191" type="application/octet-stream" sparkle:edSignature="fEn2nPz4wEmViIhswhQ0YIUMpycFQMQjT1WtRxYfnE+xgmrOcHc8AD0aGu7gGkpZPekKIpx5nk9iDaZHsOKnAw=="/>
+        </item>
+        <item>
             <title>1.1.50</title>
             <pubDate>Thu, 17 Dec 2026 07:13:23 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.50</link>
@@ -122,22 +136,6 @@
 - Added full-canvas image previews in both standard and Zen Mode, a live-updating startup update modal, Enter-to-confirm keyboard support across delete dialogs, and improved Background Removal, Duplicate & Edit, and memory hygiene.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.42/OHM-1.1.42-macOS-arm64.dmg" length="112243001" type="application/octet-stream" sparkle:edSignature="c40z6osgr6N0HeFEvNaw0wnGer5mVFVnMveRT9q74VWyIxe78l5OW22adLAV7VfyEeJFErkYglVAu9zzu+HHBQ=="/>
-        </item>
-        <item>
-            <title>1.1.41</title>
-            <pubDate>Wed, 16 Dec 2026 16:13:54 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.41</link>
-            <sparkle:version>125</sparkle:version>
-            <sparkle:shortVersionString>1.1.41</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added an optical magnifying glass tool and smooth zoom controls to Image and Personal Photos preview modals, along with improved macOS corner resize cursors.
-- Added a "Help Us Improve OHM" feedback form inside OHM Settings and the macOS Help menu so you can send feature requests, bug reports, and model suggestions straight from the app.
-- Added right-click context menus across Creations and Personal Photos thumbnails, plus drag-and-drop folder combining directly in the main grid view.
-- Added nested folders and subfolders with drag-and-drop organization, multi-select management, and safe native photo deletion in Personal Photos.
-- Added full-canvas image previews in both standard and Zen Mode, a startup updating modal for automatic updates, reliable Enter-to-confirm keyboard support across delete dialogs, and refined Background Removal and Duplicate & Edit workflows.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.41/OHM-1.1.41-macOS-arm64.dmg" length="112211847" type="application/octet-stream" sparkle:edSignature="e1ygfhkQ78/9fH1aF4zffUhtyPXU9PZpZqMJOuIM5G2wk1uWPKSLX5DZcGgFup7+W/R5zSOsH9MMFQ9phhU+Bw=="/>
         </item>
     </channel>
 </rss>
