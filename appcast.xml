@@ -3,6 +3,20 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.59</title>
+            <pubDate>Thu, 17 Dec 2026 13:59:35 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.59</link>
+            <sparkle:version>143</sparkle:version>
+            <sparkle:shortVersionString>1.1.59</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added a clean, edge-to-edge fullscreen viewer for Library images, Personal Photos, and videos with auto-hiding overlay controls, zoom & optical magnifier, Fit/Fill toggle, and auto-playing carousel slideshows
+- Added a full Obsidian Spatial Glass Audio & Music Media Player for Library music and voice tracks with live audio-reactive visualizer, interactive waveform scrubbing, playlist queue, shuffle/repeat, volume, and playback speed controls
+- Fixed Image Studio Prompt Queue so queued prompts reliably continue rendering through both single-image and multi-image batches, even when switching tabs, with a 1-click Run Next control when paused
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.59/OHM-1.1.59-macOS-arm64.dmg" length="112425342" type="application/octet-stream" sparkle:edSignature="8GMhP3tiYeHUJOlcktTpLaYOhdL60Hxl2IjELoimGjHzk5G2xXEyvFxWCm5Fc7ZjnhplCVAGYj2BDkd+IkBuDg=="/>
+        </item>
+        <item>
             <title>1.1.58</title>
             <pubDate>Thu, 17 Dec 2026 12:56:30 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.58</link>
@@ -141,18 +155,6 @@
 - Added predictive local Chat model pre-warming as soon as you start typing so responses start faster when you press Return
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.49/OHM-1.1.49-macOS-arm64.dmg" length="112245314" type="application/octet-stream" sparkle:edSignature="Q/l0pwGLAVGTpoIRFtd1ZpTb5cvOt8voYBLNd5KGwRCFyzclz/tC3WaqT3O82+FWtw6PIVwiBRo6HEq/qY+rAA=="/>
-        </item>
-        <item>
-            <title>1.1.48</title>
-            <pubDate>Wed, 16 Dec 2026 22:59:23 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.48</link>
-            <sparkle:version>132</sparkle:version>
-            <sparkle:shortVersionString>1.1.48</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added smooth Tab, Shift+Tab, and Return keyboard navigation across the Feedback form, Notebook Title-to-Page editor, and Community Post composer
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.48/OHM-1.1.48-macOS-arm64.dmg" length="112235779" type="application/octet-stream" sparkle:edSignature="XIS51yPewjTy2aEaSoKeSPr62lO07qYJESM/zo6fCEKQ2a28wCrPKUohcX9YqCx+0TJxCATdSA2KubOodr5kBg=="/>
         </item>
     </channel>
 </rss>
