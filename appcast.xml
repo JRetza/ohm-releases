@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.43</title>
+            <pubDate>Wed, 16 Dec 2026 21:33:02 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.43</link>
+            <sparkle:version>127</sparkle:version>
+            <sparkle:shortVersionString>1.1.43</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Refined Image Studio render cancellation and skip transitions with a multi-point grid dissolve effect and cleaner frame handoff
+- Streamlined the Video Studio rendering layout with a centered progress stage and simplified playback controls
+- Added a Multi-Prompt Queue in Image Studio, Find Visually Similar search in the Creations Library, and On This Day memories plus People merging in Personal Photos
+- Added a Unified Memory budget bar, local speed benchmarks, and faster keyboard navigation in the Models Hub
+- Added an interactive optical magnifier lens, zoom controls, and smoother window resizing across image and photo previews
+- Upgraded OHM Settings with an expanded Help Us Improve OHM feedback panel, direct Help menu access, live startup update progress, and overall stability and memory polish
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.43/OHM-1.1.43-macOS-arm64.dmg" length="112245502" type="application/octet-stream" sparkle:edSignature="ItNopJUPsF4CngvsDBYcEp/kiofOZa7lu1ncyAdW2H0i81CxdCbQ+pU67Bc7YctKLNsqpEMWQDPV9/aZxbnLDw=="/>
+        </item>
+        <item>
             <title>1.1.42</title>
             <pubDate>Wed, 16 Dec 2026 16:39:02 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.42</link>
@@ -33,18 +50,6 @@
 - Added full-canvas image previews in both standard and Zen Mode, a startup updating modal for automatic updates, reliable Enter-to-confirm keyboard support across delete dialogs, and refined Background Removal and Duplicate & Edit workflows.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.41/OHM-1.1.41-macOS-arm64.dmg" length="112211847" type="application/octet-stream" sparkle:edSignature="e1ygfhkQ78/9fH1aF4zffUhtyPXU9PZpZqMJOuIM5G2wk1uWPKSLX5DZcGgFup7+W/R5zSOsH9MMFQ9phhU+Bw=="/>
-        </item>
-        <item>
-            <title>1.1.40</title>
-            <pubDate>Wed, 16 Dec 2026 16:09:18 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.40</link>
-            <sparkle:version>124</sparkle:version>
-            <sparkle:shortVersionString>1.1.40</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- support form fixes
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.40/OHM-1.1.40-macOS-arm64.dmg" length="112210923" type="application/octet-stream" sparkle:edSignature="iQP92jlK9d44YwXCzBL/y6oJWOlIdqnVzzPAPY7dLsEN6c0DZZGCf2H7owP1XBcilYhYmy4/UvqJuew9m5q1BQ=="/>
         </item>
     </channel>
 </rss>
