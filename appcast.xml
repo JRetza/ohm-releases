@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.45</title>
+            <pubDate>Wed, 16 Dec 2026 22:14:52 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.45</link>
+            <sparkle:version>129</sparkle:version>
+            <sparkle:shortVersionString>1.1.45</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Redesigned the Community workspace with a cleaner editorial layout, a standout elevated Post composer, an airy creator ribbon, and calmer post cards
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.45/OHM-1.1.45-macOS-arm64.dmg" length="112251631" type="application/octet-stream" sparkle:edSignature="PGV0fN9LM96GCydz/Vv6iXwJ8O9GbzGM8gGKQQ6eT9GzwL00F3bhjKFJIReW4xp5nGsbsm+161jj95+3vEWqCg=="/>
+        </item>
+        <item>
             <title>1.1.44</title>
             <pubDate>Wed, 16 Dec 2026 21:58:58 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.44</link>
