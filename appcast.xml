@@ -3,6 +3,26 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.57</title>
+            <pubDate>Thu, 17 Dec 2026 12:47:27 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.57</link>
+            <sparkle:version>141</sparkle:version>
+            <sparkle:shortVersionString>1.1.57</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Expanded Private Library power tools with Rescan Folder sync, clickable subfolder filters, synchronized zoom/pan in Side-by-Side Compare, Contact Sheet PDF export, Batch Convert/Resize export, AI Auto-Tag & Smart Organize, quick aspect/size/untagged filters, and direct Model Tuning handoff
+- Upgraded Ask Library AI into a floating frosted prompt bar directly inside Private Library that automatically scopes to your selected files (or all Library/folder files) with live responses
+- Added Finder-style multi-selection and keyboard shortcuts across Private Library and Personal Photos (Shift+Arrow, ⌘+Click, ⌘+A, ⌘+C, ⌘+Backspace, click-and-drag marquee box, Batch Rename, and ⌘Z / ⌘⇧Z Undo & Redo)
+- Added ⌘V clipboard image paste into Chat, Image Studio, Video Studio, and Storyboard, plus a Before/After split-slider Compare view in Image Studio and ⌘P Save Page as PDF in Private Browser
+- Added a Duplicate Cleanup tool for both Private Library creative assets and Personal Photos to detect and safely remove duplicate copies while keeping the best version
+- Added Open Local Folder in Private Library so you can bring folders of local images, videos, audio, 3D models, notes, and code directly into OHM for use across all studios
+- Added deduplicated prompt manifests to Library and folder exports so each exported folder includes a clean list of its unique prompt variants
+- Added an interactive still-pond ripple effect when clicking on the ambient 3D background grid
+- Improved the Help menu with direct access to OHM Feedback & Support
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.57/OHM-1.1.57-macOS-arm64.dmg" length="112354069" type="application/octet-stream" sparkle:edSignature="a3csCi9rQa8hNnJBi806OFUESHQcFuoNcd4IS3iPeOiAkTRfIoLTwHqu5B+uV9UBRzQoGDEUqfysg1sMyKKEBQ=="/>
+        </item>
+        <item>
             <title>1.1.56</title>
             <pubDate>Thu, 17 Dec 2026 12:26:10 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.56</link>
@@ -139,18 +159,6 @@
             <description sparkle:format="markdown"><![CDATA[- Added smooth Tab, Shift+Tab, and Return keyboard navigation across the Feedback form, Notebook Title-to-Page editor, and Community Post composer
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.48/OHM-1.1.48-macOS-arm64.dmg" length="112235779" type="application/octet-stream" sparkle:edSignature="XIS51yPewjTy2aEaSoKeSPr62lO07qYJESM/zo6fCEKQ2a28wCrPKUohcX9YqCx+0TJxCATdSA2KubOodr5kBg=="/>
-        </item>
-        <item>
-            <title>1.1.47</title>
-            <pubDate>Wed, 16 Dec 2026 22:52:47 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.47</link>
-            <sparkle:version>131</sparkle:version>
-            <sparkle:shortVersionString>1.1.47</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Balanced Light Mode contrast and opacity across OHM Settings modals and Community cards so surfaces stay crisp and legible without harsh white glare or dark card bleed-through
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.47/OHM-1.1.47-macOS-arm64.dmg" length="112246675" type="application/octet-stream" sparkle:edSignature="emr1gGXVyC3I3akJU8JA7VqeiTLfCyfb96lXngdSxZGGJASwE3oOjiBbMcD9MA4uhGQHbzIAzZRfyht3ZjU5Aw=="/>
         </item>
     </channel>
 </rss>
