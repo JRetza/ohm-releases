@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.56</title>
+            <pubDate>Thu, 17 Dec 2026 12:26:10 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.56</link>
+            <sparkle:version>140</sparkle:version>
+            <sparkle:shortVersionString>1.1.56</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Expanded Private Library power tools with Rescan Folder sync, clickable subfolder filters, synchronized zoom/pan in Side-by-Side Compare, Contact Sheet PDF export, Batch Convert/Resize export, AI Auto-Tag & Smart Organize, quick aspect/size/untagged filters, and direct Model Tuning handoff
+- Upgraded Ask Library AI into a floating frosted prompt bar directly inside Private Library that automatically scopes to your selected files (or all Library/folder files) with live responses
+- Added Finder-style multi-selection and keyboard shortcuts across Private Library and Personal Photos (Shift+Arrow, ⌘+Click, ⌘+A, ⌘+C, ⌘+Backspace, click-and-drag marquee box, Batch Rename, and ⌘Z / ⌘⇧Z Undo & Redo)
+- Added ⌘V clipboard image paste into Chat, Image Studio, Video Studio, and Storyboard, plus a Before/After split-slider Compare view in Image Studio and ⌘P Save Page as PDF in Private Browser
+- Added a Duplicate Cleanup tool for both Private Library creative assets and Personal Photos to detect and safely remove duplicate copies while keeping the best version
+- Added Open Local Folder in Private Library so you can bring folders of local images, videos, audio, 3D models, notes, and code directly into OHM for use across all studios
+- Added deduplicated prompt manifests to Library and folder exports so each exported folder includes a clean list of its unique prompt variants
+- Improved the Help menu with direct access to OHM Feedback & Support
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.56/OHM-1.1.56-macOS-arm64.dmg" length="112352436" type="application/octet-stream" sparkle:edSignature="N5k4K0qZg/WMAAm2a0pDRNmrRfL/5yf3iwNhhZU1EcaHk2AWcsI1BapS6vr2oOPJawBCJisyC96ysgVnF5MEDQ=="/>
+        </item>
+        <item>
             <title>1.1.55</title>
             <pubDate>Thu, 17 Dec 2026 11:03:14 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.55</link>
@@ -132,20 +151,6 @@
             <description sparkle:format="markdown"><![CDATA[- Balanced Light Mode contrast and opacity across OHM Settings modals and Community cards so surfaces stay crisp and legible without harsh white glare or dark card bleed-through
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.47/OHM-1.1.47-macOS-arm64.dmg" length="112246675" type="application/octet-stream" sparkle:edSignature="emr1gGXVyC3I3akJU8JA7VqeiTLfCyfb96lXngdSxZGGJASwE3oOjiBbMcD9MA4uhGQHbzIAzZRfyht3ZjU5Aw=="/>
-        </item>
-        <item>
-            <title>1.1.46</title>
-            <pubDate>Wed, 16 Dec 2026 22:38:43 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.46</link>
-            <sparkle:version>130</sparkle:version>
-            <sparkle:shortVersionString>1.1.46</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Refined the Community color palette to pure Obsidian Spatial Glass and Apple Porcelain, removing tinted background washes for cleaner contrast
-- Expanded the Community feed layout for wider screens, removed redundant header banners, and elevated the Post composer and media cards
-- Improved responsive Community toolbar behavior on compact MacBook screens and Split View windows
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.46/OHM-1.1.46-macOS-arm64.dmg" length="112252813" type="application/octet-stream" sparkle:edSignature="Q/7J0M4ZJdXrskkYXZP6pfiZO93V05KiTov/Sj8sTttnGbpV56oHC4NQJvFSXxBU1LmICwmLhW5J95ih9TblBA=="/>
         </item>
     </channel>
 </rss>
