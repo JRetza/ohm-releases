@@ -7,12 +7,13 @@
             <pubDate>Thu, 17 Dec 2026 15:03:55 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.0</link>
             <sparkle:version>145</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[OHM v1.2.0 release.
+            <description sparkle:format="markdown"><![CDATA[- Unified the top headers across Models Hub, Personal Photos, Creator Store, and Storyboard with Private Library's clean borderless layout over the ambient 3D grid and crisp hairline control borders
+- Moved Zen Mode, Command Palette (⌘K), Keyboard Shortcuts, and Settings to the global top bar next to the hardware monitor so they are accessible from Studio, Library, Photos, Models, Community, and Store
 ]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.0/OHM-1.2.0-macOS-arm64.dmg" length="112458792" type="application/octet-stream" sparkle:edSignature="h+N993wWx98JNFi8zpDhXEE+p20JV0wX001Rq3RrUoZsPc/XdoT4/QpqsPptifMZcFOpm9bzOlRvibnr7PKfAg=="/>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.1/OHM-1.2.1-macOS-arm64.dmg" length="112462521" type="application/octet-stream" sparkle:edSignature="9GSCIsGsLf0BRZhXkmlj6SaQWraUaOYnfMBG3IhoYKg5LFdUKgAU3A2Gi8wrQ8uqQKg+XudA4iAS4GIxPdhkDw=="/>
         </item>
         <item>
             <title>1.1.59</title>
