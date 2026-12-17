@@ -3,6 +3,19 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.3</title>
+            <pubDate>Thu, 17 Dec 2026 16:35:10 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.3</link>
+            <sparkle:version>147</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Unified the top headers across Models Hub, Personal Photos, Creator Store, and Storyboard with Private Library's clean borderless layout over the ambient 3D grid and crisp hairline control borders
+- Moved Zen Mode, Command Palette (⌘K), Keyboard Shortcuts, and Settings to the global top bar next to the hardware monitor so they are accessible from Studio, Library, Photos, Models, Community, and Store
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.3/OHM-1.2.3-macOS-arm64.dmg" length="112479481" type="application/octet-stream" sparkle:edSignature="m054rkbscqGyGDDPaZNAICZBp8bdlAoer2y3gYDttMwdd8qR7FazNbZ13W6vzUVhXhFUR3LUKw1p/IbXplKsBw=="/>
+        </item>
+        <item>
             <title>1.2.2</title>
             <pubDate>Thu, 17 Dec 2026 15:49:53 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.2</link>
@@ -142,20 +155,6 @@
 - Improved the Help menu with direct access to OHM Feedback & Support
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.52/OHM-1.1.52-macOS-arm64.dmg" length="112302506" type="application/octet-stream" sparkle:edSignature="VoNkZ5cqJDEzV3qbSSQ0DEYUd2k7eAYqF7jntgIMDIyGg/YZ9GedG6pNtcweMFgy2SOgg6t5vBsjVdkgzaUZCg=="/>
-        </item>
-        <item>
-            <title>1.1.51</title>
-            <pubDate>Thu, 17 Dec 2026 07:27:08 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.51</link>
-            <sparkle:version>135</sparkle:version>
-            <sparkle:shortVersionString>1.1.51</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added Open Local Folder in Private Library so you can bring folders of local images, videos, audio, 3D models, notes, and code directly into OHM for use across all studios
-- Added deduplicated prompt manifests to Library and folder exports so each exported folder includes a clean list of its unique prompt variants
-- Improved the Help menu with direct access to OHM Feedback & Support
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.51/OHM-1.1.51-macOS-arm64.dmg" length="112271191" type="application/octet-stream" sparkle:edSignature="fEn2nPz4wEmViIhswhQ0YIUMpycFQMQjT1WtRxYfnE+xgmrOcHc8AD0aGu7gGkpZPekKIpx5nk9iDaZHsOKnAw=="/>
         </item>
     </channel>
 </rss>
