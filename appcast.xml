@@ -10,10 +10,7 @@
             <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added a clean, edge-to-edge Fullscreen Media Viewer for Library images, Personal Photos, and videos with auto-hiding overlay controls, zoom & optical magnifier, Fit/Fill toggle, and auto-playing carousel slideshows
-- Added a full OHM Audio & Music Media Player with live audio-reactive spectrum visualizer, interactive waveform scrubbing, playlist queue, shuffle/repeat, volume, playback speed, and 5-preset EQ
-- Expanded studio-wide power tools: Local Folder RAG citations & 1-click To Notebook/Narrate in Chat, Web Clipper in Private Browser, ⌘⇧P Split Preview in Notebook, 1-click Style Lock in Storyboard, Canvas Outpaint & toggleable Prompt Queue in Image Studio, inline Fullscreen & Beat-Sync planning in Video Studio, 3D Print Readiness inspection in 3D Studio, global ⌘K Library search, and 1-click privacy-safe System Diagnostics in Settings
-- Fixed Image Studio Prompt Queue reliability across single-image and multi-image batches, fixed Library folder arrow-key preview navigation to stay strictly inside the open folder, and refined contrast, borders, and compact-screen layouts across the app
+            <description sparkle:format="markdown"><![CDATA[OHM v1.2.0 release.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.0/OHM-1.2.0-macOS-arm64.dmg" length="112458792" type="application/octet-stream" sparkle:edSignature="h+N993wWx98JNFi8zpDhXEE+p20JV0wX001Rq3RrUoZsPc/XdoT4/QpqsPptifMZcFOpm9bzOlRvibnr7PKfAg=="/>
         </item>
