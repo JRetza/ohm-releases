@@ -3,6 +3,19 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.49</title>
+            <pubDate>Wed, 16 Dec 2026 23:50:39 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.49</link>
+            <sparkle:version>133</sparkle:version>
+            <sparkle:shortVersionString>1.1.49</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added a priority Chat image queue that pauses Image Studio multi-image batches cleanly after the current frame, shows live queue status in Chat, renders and inserts the Chat image, and automatically resumes the remaining batch
+- Added predictive local Chat model pre-warming as soon as you start typing so responses start faster when you press Return
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.49/OHM-1.1.49-macOS-arm64.dmg" length="112245314" type="application/octet-stream" sparkle:edSignature="Q/l0pwGLAVGTpoIRFtd1ZpTb5cvOt8voYBLNd5KGwRCFyzclz/tC3WaqT3O82+FWtw6PIVwiBRo6HEq/qY+rAA=="/>
+        </item>
+        <item>
             <title>1.1.48</title>
             <pubDate>Wed, 16 Dec 2026 22:59:23 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.48</link>
