@@ -3,6 +3,20 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.2</title>
+            <pubDate>Thu, 17 Dec 2026 15:49:53 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.2</link>
+            <sparkle:version>146</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Unified the top headers across Models Hub, Personal Photos, Creator Store, and Storyboard with Private Library's clean borderless layout over the ambient 3D grid and crisp hairline control borders
+- Moved Zen Mode, Command Palette (⌘K), Keyboard Shortcuts, and Settings to the global top bar next to the hardware monitor so they are accessible from Studio, Library, Photos, Models, Community, and Store
+- Improved release build numbering so Sparkle updates always detect and jump straight to the newest version cleanly
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.2/OHM-1.2.2-macOS-arm64.dmg" length="112462578" type="application/octet-stream" sparkle:edSignature="KLli+ft990bvkibl205gUMd+/G9ZCV4eFALsgKxrfIzg4edKbgRthN6XfsCb6DjQUtVMgMRHRWxUjSdwbTAZBA=="/>
+        </item>
+        <item>
             <title>1.2.1</title>
             <pubDate>Thu, 17 Dec 2026 15:03:55 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.1</link>
@@ -142,19 +156,6 @@
 - Improved the Help menu with direct access to OHM Feedback & Support
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.51/OHM-1.1.51-macOS-arm64.dmg" length="112271191" type="application/octet-stream" sparkle:edSignature="fEn2nPz4wEmViIhswhQ0YIUMpycFQMQjT1WtRxYfnE+xgmrOcHc8AD0aGu7gGkpZPekKIpx5nk9iDaZHsOKnAw=="/>
-        </item>
-        <item>
-            <title>1.1.50</title>
-            <pubDate>Thu, 17 Dec 2026 07:13:23 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.50</link>
-            <sparkle:version>134</sparkle:version>
-            <sparkle:shortVersionString>1.1.50</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added deduplicated prompt manifests to Library and folder exports so each exported folder includes a clean list of its unique prompt variants
-- Improved the Help menu with direct access to OHM Feedback & Support
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.50/OHM-1.1.50-macOS-arm64.dmg" length="112270258" type="application/octet-stream" sparkle:edSignature="P6BiL7t7+Sg6Qx/j0AZ3Yfg/LeUp3afO71Rg9FLsZk+cg2ziEV/l6XRGYonFEXdHFqMEz9wrTW3PHdmdWA+7CA=="/>
         </item>
     </channel>
 </rss>
