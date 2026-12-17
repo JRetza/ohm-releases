@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.54</title>
+            <pubDate>Thu, 17 Dec 2026 08:52:20 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.54</link>
+            <sparkle:version>138</sparkle:version>
+            <sparkle:shortVersionString>1.1.54</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added Finder-style multi-selection and keyboard shortcuts across Private Library and Personal Photos (Shift+Arrow, ⌘+Click, ⌘+A, ⌘+C, ⌘+Backspace, click-and-drag marquee box, Batch Rename, and ⌘Z / ⌘⇧Z Undo & Redo)
+- Added ⌘V clipboard image paste into Chat, Image Studio, Video Studio, and Storyboard, plus a Before/After split-slider Compare view in Image Studio and ⌘P Save Page as PDF in Private Browser
+- Added a Duplicate Cleanup tool for both Private Library creative assets and Personal Photos to detect and safely remove duplicate copies while keeping the best version
+- Added Open Local Folder in Private Library so you can bring folders of local images, videos, audio, 3D models, notes, and code directly into OHM for use across all studios
+- Added deduplicated prompt manifests to Library and folder exports so each exported folder includes a clean list of its unique prompt variants
+- Improved the Help menu with direct access to OHM Feedback & Support
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.54/OHM-1.1.54-macOS-arm64.dmg" length="112315445" type="application/octet-stream" sparkle:edSignature="Yl3KcP955XGL3r8SwzixYMeZUcFgH6HJI1KE9TycmBWdHOEqp6MVZ4jGPvLq9zwzIWU571tAmxAhQEsepe6GBA=="/>
+        </item>
+        <item>
             <title>1.1.53</title>
             <pubDate>Thu, 17 Dec 2026 08:35:19 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.53</link>
@@ -124,18 +141,6 @@
             <description sparkle:format="markdown"><![CDATA[- Redesigned the Community workspace with a cleaner editorial layout, a standout elevated Post composer, an airy creator ribbon, and calmer post cards
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.45/OHM-1.1.45-macOS-arm64.dmg" length="112251631" type="application/octet-stream" sparkle:edSignature="PGV0fN9LM96GCydz/Vv6iXwJ8O9GbzGM8gGKQQ6eT9GzwL00F3bhjKFJIReW4xp5nGsbsm+161jj95+3vEWqCg=="/>
-        </item>
-        <item>
-            <title>1.1.44</title>
-            <pubDate>Wed, 16 Dec 2026 21:58:58 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.44</link>
-            <sparkle:version>128</sparkle:version>
-            <sparkle:shortVersionString>1.1.44</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Refined Image Studio cancel and skip shatter transitions with randomized multi-point vanishing points across the 3D background grid
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.44/OHM-1.1.44-macOS-arm64.dmg" length="112246786" type="application/octet-stream" sparkle:edSignature="X60JUmU9LN25ENVPaRTsFUxikeTezS82tgVb6IKTPNus3jn05NfResyfLUixtWqvmN021/yDSbEfwFeXo8zPCw=="/>
         </item>
     </channel>
 </rss>
