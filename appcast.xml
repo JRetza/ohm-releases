@@ -3,6 +3,21 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Thu, 17 Dec 2026 15:03:55 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.0</link>
+            <sparkle:version>145</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added a clean, edge-to-edge Fullscreen Media Viewer for Library images, Personal Photos, and videos with auto-hiding overlay controls, zoom & optical magnifier, Fit/Fill toggle, and auto-playing carousel slideshows
+- Added a full OHM Audio & Music Media Player with live audio-reactive spectrum visualizer, interactive waveform scrubbing, playlist queue, shuffle/repeat, volume, playback speed, and 5-preset EQ
+- Expanded studio-wide power tools: Local Folder RAG citations & 1-click To Notebook/Narrate in Chat, Web Clipper in Private Browser, ⌘⇧P Split Preview in Notebook, 1-click Style Lock in Storyboard, Canvas Outpaint & toggleable Prompt Queue in Image Studio, inline Fullscreen & Beat-Sync planning in Video Studio, 3D Print Readiness inspection in 3D Studio, global ⌘K Library search, and 1-click privacy-safe System Diagnostics in Settings
+- Fixed Image Studio Prompt Queue reliability across single-image and multi-image batches, fixed Library folder arrow-key preview navigation to stay strictly inside the open folder, and refined contrast, borders, and compact-screen layouts across the app
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.0/OHM-1.2.0-macOS-arm64.dmg" length="112458792" type="application/octet-stream" sparkle:edSignature="h+N993wWx98JNFi8zpDhXEE+p20JV0wX001Rq3RrUoZsPc/XdoT4/QpqsPptifMZcFOpm9bzOlRvibnr7PKfAg=="/>
+        </item>
+        <item>
             <title>1.1.59</title>
             <pubDate>Thu, 17 Dec 2026 13:59:35 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.59</link>
@@ -142,19 +157,6 @@
 - Improved the Help menu with direct access to OHM Feedback & Support
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.50/OHM-1.1.50-macOS-arm64.dmg" length="112270258" type="application/octet-stream" sparkle:edSignature="P6BiL7t7+Sg6Qx/j0AZ3Yfg/LeUp3afO71Rg9FLsZk+cg2ziEV/l6XRGYonFEXdHFqMEz9wrTW3PHdmdWA+7CA=="/>
-        </item>
-        <item>
-            <title>1.1.49</title>
-            <pubDate>Wed, 16 Dec 2026 23:50:39 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.49</link>
-            <sparkle:version>133</sparkle:version>
-            <sparkle:shortVersionString>1.1.49</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added a priority Chat image queue that pauses Image Studio multi-image batches cleanly after the current frame, shows live queue status in Chat, renders and inserts the Chat image, and automatically resumes the remaining batch
-- Added predictive local Chat model pre-warming as soon as you start typing so responses start faster when you press Return
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.49/OHM-1.1.49-macOS-arm64.dmg" length="112245314" type="application/octet-stream" sparkle:edSignature="Q/l0pwGLAVGTpoIRFtd1ZpTb5cvOt8voYBLNd5KGwRCFyzclz/tC3WaqT3O82+FWtw6PIVwiBRo6HEq/qY+rAA=="/>
         </item>
     </channel>
 </rss>
