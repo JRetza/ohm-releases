@@ -3,6 +3,20 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.1.46</title>
+            <pubDate>Wed, 16 Dec 2026 22:38:43 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.46</link>
+            <sparkle:version>130</sparkle:version>
+            <sparkle:shortVersionString>1.1.46</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Refined the Community color palette to pure Obsidian Spatial Glass and Apple Porcelain, removing tinted background washes for cleaner contrast
+- Expanded the Community feed layout for wider screens, removed redundant header banners, and elevated the Post composer and media cards
+- Improved responsive Community toolbar behavior on compact MacBook screens and Split View windows
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.46/OHM-1.1.46-macOS-arm64.dmg" length="112252813" type="application/octet-stream" sparkle:edSignature="Q/7J0M4ZJdXrskkYXZP6pfiZO93V05KiTov/Sj8sTttnGbpV56oHC4NQJvFSXxBU1LmICwmLhW5J95ih9TblBA=="/>
+        </item>
+        <item>
             <title>1.1.45</title>
             <pubDate>Wed, 16 Dec 2026 22:14:52 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.45</link>
