@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.10</title>
+            <pubDate>Thu, 17 Dec 2026 20:21:45 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.10</link>
+            <sparkle:version>154</sparkle:version>
+            <sparkle:shortVersionString>1.2.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Automatic Custom Model Registration:** Custom models you create are now automatically added to your local Models library and appear directly inside the Create My Custom Model modal for quick switching and management.
+- **Local Photo Intelligence & Ask Photos AI:** Added deeper on-device photo recognition with a local searchable photo database, letting you ask natural-language questions about your photo library and filter straight to matching shots.
+- **Native Interactive World Map & Photo Culling:** Upgraded the Personal Photos World Map to native interactive maps with clustered photo pins, enabled direct video playback, and refined cleanup views for blurry shots, receipts, and rejected photos.
+- **Upgraded Library Previews & Optical Loupe:** Image previews now expand cleanly to fill the viewer with quick tagging right inside the preview and a brighter optical magnifying loupe with selectable zoom levels.
+- **Portable Prompt & Settings Metadata:** Original prompts and generation settings are now preserved inside exported and saved images so they automatically restore even after moving files to and from backup drives.
+- **Cleaner Image Studio Filmstrip:** Removed distracting status overlays when browsing completed renders from the filmstrip while new images generate in the background.
+- **Global Top Bar & Unified Workspace Headers:** Moved Zen Mode, Command Palette, Keyboard Shortcuts, and Settings to the global top bar for instant access anywhere, and unified workspace headers with a cleaner borderless layout.
+- **Visual Polish, Performance & Responsiveness:** Standardized Light and Dark Mode panels and text darkness controls, improved thumbnail and preview sharpness, reduced background memory usage, and refined layouts for smaller screens.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.10/OHM-1.2.10-macOS-arm64.dmg" length="112570131" type="application/octet-stream" sparkle:edSignature="QJN9rGM9Y1aHdhFiyk6OVf16q1GnI2uWWmJ7QdQg7Io251X2JsOK+UbSBgn4YNGnFW8/MO0dyP905VS58HslBg=="/>
+        </item>
+        <item>
             <title>1.2.9</title>
             <pubDate>Thu, 17 Dec 2026 19:47:04 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.9</link>
@@ -127,20 +146,6 @@
 - Moved Zen Mode, Command Palette (⌘K), Keyboard Shortcuts, and Settings to the global top bar next to the hardware monitor so they are accessible from Studio, Library, Photos, Models, Community, and Store
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.1/OHM-1.2.1-macOS-arm64.dmg" length="112462521" type="application/octet-stream" sparkle:edSignature="9GSCIsGsLf0BRZhXkmlj6SaQWraUaOYnfMBG3IhoYKg5LFdUKgAU3A2Gi8wrQ8uqQKg+XudA4iAS4GIxPdhkDw=="/>
-        </item>
-        <item>
-            <title>1.1.59</title>
-            <pubDate>Thu, 17 Dec 2026 13:59:35 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.59</link>
-            <sparkle:version>143</sparkle:version>
-            <sparkle:shortVersionString>1.1.59</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added a clean, edge-to-edge fullscreen viewer for Library images, Personal Photos, and videos with auto-hiding overlay controls, zoom & optical magnifier, Fit/Fill toggle, and auto-playing carousel slideshows
-- Added a full Obsidian Spatial Glass Audio & Music Media Player for Library music and voice tracks with live audio-reactive visualizer, interactive waveform scrubbing, playlist queue, shuffle/repeat, volume, and playback speed controls
-- Fixed Image Studio Prompt Queue so queued prompts reliably continue rendering through both single-image and multi-image batches, even when switching tabs, with a 1-click Run Next control when paused
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.59/OHM-1.1.59-macOS-arm64.dmg" length="112425342" type="application/octet-stream" sparkle:edSignature="8GMhP3tiYeHUJOlcktTpLaYOhdL60Hxl2IjELoimGjHzk5G2xXEyvFxWCm5Fc7ZjnhplCVAGYj2BDkd+IkBuDg=="/>
         </item>
     </channel>
 </rss>
