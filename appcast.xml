@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.11</title>
+            <pubDate>Thu, 17 Dec 2026 21:36:20 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.11</link>
+            <sparkle:version>155</sparkle:version>
+            <sparkle:shortVersionString>1.2.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Hardware Resource Limits (CPU · GPU · RAM):** Added maximum CPU, Metal GPU, and Unified RAM usage sliders with Eco/Quiet, Balanced, and Full Power presets in Settings → Hardware to keep local AI workloads cool and responsive alongside other apps.
+- **Automatic Custom Model Registration:** Custom models you create are now automatically added to your local Models library and appear directly inside the Create My Custom Model modal for quick switching and management.
+- **Local Photo Intelligence & Ask Photos AI:** Added deeper on-device photo recognition with a local searchable photo database, letting you ask natural-language questions about your photo library and filter straight to matching shots.
+- **Native Interactive World Map & Photo Culling:** Upgraded the Personal Photos World Map to native interactive maps with clustered photo pins, enabled direct video playback, and refined cleanup views for blurry shots, receipts, and rejected photos.
+- **Upgraded Library Previews & Optical Loupe:** Image previews now expand cleanly to fill the viewer with quick tagging right inside the preview and a brighter optical magnifying loupe with selectable zoom levels.
+- **Portable Prompt & Settings Metadata:** Original prompts and generation settings are now preserved inside exported and saved images so they automatically restore even after moving files to and from backup drives.
+- **Cleaner Image Studio Filmstrip:** Removed distracting status overlays when browsing completed renders from the filmstrip while new images generate in the background.
+- **Visual Polish, Performance & Responsiveness:** Standardized Light and Dark Mode panels and text darkness controls, unified workspace headers and global top-bar shortcuts, improved preview sharpness, reduced background memory usage, and refined small-screen layouts.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.11/OHM-1.2.11-macOS-arm64.dmg" length="112579886" type="application/octet-stream" sparkle:edSignature="sXmugCLr33exHgcmV+iKAcZYQJOiw11bq15PcOKLDIOBUsBukSx9mR7aIvymIHUrBTfvd5LNVMhQuwNOe9u2Dw=="/>
+        </item>
+        <item>
             <title>1.2.10</title>
             <pubDate>Thu, 17 Dec 2026 20:21:45 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.10</link>
@@ -133,19 +152,6 @@
 - Improved release build numbering so Sparkle updates always detect and jump straight to the newest version cleanly
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.2/OHM-1.2.2-macOS-arm64.dmg" length="112462578" type="application/octet-stream" sparkle:edSignature="KLli+ft990bvkibl205gUMd+/G9ZCV4eFALsgKxrfIzg4edKbgRthN6XfsCb6DjQUtVMgMRHRWxUjSdwbTAZBA=="/>
-        </item>
-        <item>
-            <title>1.2.1</title>
-            <pubDate>Thu, 17 Dec 2026 15:03:55 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.1</link>
-            <sparkle:version>145</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Unified the top headers across Models Hub, Personal Photos, Creator Store, and Storyboard with Private Library's clean borderless layout over the ambient 3D grid and crisp hairline control borders
-- Moved Zen Mode, Command Palette (⌘K), Keyboard Shortcuts, and Settings to the global top bar next to the hardware monitor so they are accessible from Studio, Library, Photos, Models, Community, and Store
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.1/OHM-1.2.1-macOS-arm64.dmg" length="112462521" type="application/octet-stream" sparkle:edSignature="9GSCIsGsLf0BRZhXkmlj6SaQWraUaOYnfMBG3IhoYKg5LFdUKgAU3A2Gi8wrQ8uqQKg+XudA4iAS4GIxPdhkDw=="/>
         </item>
     </channel>
 </rss>
