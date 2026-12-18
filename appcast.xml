@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.9</title>
+            <pubDate>Thu, 17 Dec 2026 19:47:04 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.9</link>
+            <sparkle:version>153</sparkle:version>
+            <sparkle:shortVersionString>1.2.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Local Photo Intelligence & Ask Photos AI:** Added deeper on-device photo recognition with a local searchable photo database, letting you ask natural-language questions about your photo library and jump straight to matching shots.
+- **Native Interactive World Map & Photo Culling:** Upgraded the Photos World Map with native map styles and clustered photo pins, improved direct video playback in Personal Photos, and refined cleanup and deletion workflows.
+- **Upgraded Library Previews & Optical Loupe:** Image previews now expand to fill the viewer cleanly with quick tagging right inside the preview, a brighter optical magnifying loupe with selectable zoom levels, and portable prompt metadata preserved across backups and exports.
+- **Cleaner Image Studio Filmstrip:** Removed distracting status overlays when browsing completed renders from the filmstrip while new images generate in the background.
+- **Visual Polish, Performance & Responsiveness:** Unified light and dark mode surfaces and typography contrast, improved thumbnail and preview sharpness, reduced background memory usage, and refined layouts for smaller screens.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.9/OHM-1.2.9-macOS-arm64.dmg" length="112535924" type="application/octet-stream" sparkle:edSignature="vVC/RQzJBYrBHkOfxvDGXRIIpt/uU6XxVksJSYn+fIvIGd365inVGysFejaHJ4C78N+jxMcwfTx3FXmnVfK7Dw=="/>
+        </item>
+        <item>
             <title>1.2.8</title>
             <pubDate>Thu, 17 Dec 2026 19:16:20 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.8</link>
@@ -125,20 +141,6 @@
 - Fixed Image Studio Prompt Queue so queued prompts reliably continue rendering through both single-image and multi-image batches, even when switching tabs, with a 1-click Run Next control when paused
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.59/OHM-1.1.59-macOS-arm64.dmg" length="112425342" type="application/octet-stream" sparkle:edSignature="8GMhP3tiYeHUJOlcktTpLaYOhdL60Hxl2IjELoimGjHzk5G2xXEyvFxWCm5Fc7ZjnhplCVAGYj2BDkd+IkBuDg=="/>
-        </item>
-        <item>
-            <title>1.1.58</title>
-            <pubDate>Thu, 17 Dec 2026 12:56:30 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.58</link>
-            <sparkle:version>142</sparkle:version>
-            <sparkle:shortVersionString>1.1.58</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Improved automatic update checking so OHM always jumps straight to the newest available release instead of stepping through intermediate versions
-- Added an interactive still-pond ripple effect when clicking on the ambient 3D background grid across workspaces
-- Refined dialog framing, compact-screen layouts, and overall app stability
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.58/OHM-1.1.58-macOS-arm64.dmg" length="112353766" type="application/octet-stream" sparkle:edSignature="oxcrtd97rnz8Zz7WKRnXVVWRcY9nt8LWiOT1BrxvM/R/QhFlajqrvC2+RzBRttEP3IG2Et0Ht+OR05sLdzO8CQ=="/>
         </item>
     </channel>
 </rss>
