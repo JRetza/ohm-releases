@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.12</title>
+            <pubDate>Thu, 17 Dec 2026 21:57:01 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.12</link>
+            <sparkle:version>156</sparkle:version>
+            <sparkle:shortVersionString>1.2.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Unified Creations & Photos Library Headers:** Aligned the Personal Photos and Private Library headers with identical frosted controls, `S | M | L` density selectors, date and color-label filters, and 1-click smart filter chips across both views.
+- **Hardware Resource Limits (CPU · GPU · RAM):** Added maximum CPU, Metal GPU, and Unified RAM usage sliders with Eco/Quiet, Balanced, and Full Power presets in Settings → Hardware to keep local AI workloads cool and responsive alongside other apps.
+- **Automatic Custom Model Registration:** Custom models you create are now automatically added to your local Models library and appear directly inside the Create My Custom Model modal for quick switching and management.
+- **Local Photo Intelligence & Ask Photos AI:** Added deeper on-device photo recognition with a local searchable photo database, letting you ask natural-language questions about your photo library and filter straight to matching shots.
+- **Native Interactive World Map & Photo Culling:** Upgraded the Personal Photos World Map to native interactive maps with clustered photo pins, enabled direct video playback, and refined cleanup views for blurry shots, receipts, and rejected photos.
+- **Upgraded Library Previews & Optical Loupe:** Image previews now expand cleanly to fill the viewer with quick tagging right inside the preview and a brighter optical magnifying loupe with selectable zoom levels.
+- **Portable Prompt & Settings Metadata:** Original prompts and generation settings are now preserved inside exported and saved images so they automatically restore even after moving files to and from backup drives.
+- **Visual Polish, Performance & Responsiveness:** Standardized Light and Dark Mode panels and text darkness controls, cleaned up Image Studio filmstrip previews, unified workspace headers and global top-bar shortcuts, and refined small-screen layouts.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.12/OHM-1.2.12-macOS-arm64.dmg" length="112582155" type="application/octet-stream" sparkle:edSignature="Bm3eSmEzxzP/fq9ND3m3oONE6SaxFOLmAR/nfNvJrKCe6IevYxFQNo+D4j67Zrs0UpUVWaiAPtkmY/gnhJ3CAA=="/>
+        </item>
+        <item>
             <title>1.2.11</title>
             <pubDate>Thu, 17 Dec 2026 21:36:20 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.11</link>
@@ -138,20 +157,6 @@
 - Moved Zen Mode, Command Palette (⌘K), Keyboard Shortcuts, and Settings to the global top bar next to the hardware monitor so they are accessible from Studio, Library, Photos, Models, Community, and Store
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.3/OHM-1.2.3-macOS-arm64.dmg" length="112479481" type="application/octet-stream" sparkle:edSignature="m054rkbscqGyGDDPaZNAICZBp8bdlAoer2y3gYDttMwdd8qR7FazNbZ13W6vzUVhXhFUR3LUKw1p/IbXplKsBw=="/>
-        </item>
-        <item>
-            <title>1.2.2</title>
-            <pubDate>Thu, 17 Dec 2026 15:49:53 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.2</link>
-            <sparkle:version>146</sparkle:version>
-            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Unified the top headers across Models Hub, Personal Photos, Creator Store, and Storyboard with Private Library's clean borderless layout over the ambient 3D grid and crisp hairline control borders
-- Moved Zen Mode, Command Palette (⌘K), Keyboard Shortcuts, and Settings to the global top bar next to the hardware monitor so they are accessible from Studio, Library, Photos, Models, Community, and Store
-- Improved release build numbering so Sparkle updates always detect and jump straight to the newest version cleanly
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.2/OHM-1.2.2-macOS-arm64.dmg" length="112462578" type="application/octet-stream" sparkle:edSignature="KLli+ft990bvkibl205gUMd+/G9ZCV4eFALsgKxrfIzg4edKbgRthN6XfsCb6DjQUtVMgMRHRWxUjSdwbTAZBA=="/>
         </item>
     </channel>
 </rss>
