@@ -3,6 +3,18 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.6</title>
+            <pubDate>Thu, 17 Dec 2026 18:13:15 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.6</link>
+            <sparkle:version>150</sparkle:version>
+            <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Upgraded the Personal Photos World Map to native Apple Maps (MapKit) with Map, Satellite, and Hybrid views, automatic photo thumbnail clustering, and a side-by-side Locations panel
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.6/OHM-1.2.6-macOS-arm64.dmg" length="112499013" type="application/octet-stream" sparkle:edSignature="LZfpmyv9CxcOuE2Ija9jyMuhxTnh69OS1TTkVw8d9X75rkEBSpy7VWZx8ZCV648wh38Fkz5jrQ3xIE9E14H/Cg=="/>
+        </item>
+        <item>
             <title>1.2.5</title>
             <pubDate>Thu, 17 Dec 2026 17:18:37 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.5</link>
@@ -135,23 +147,6 @@
 - Improved the Help menu with direct access to OHM Feedback & Support
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.55/OHM-1.1.55-macOS-arm64.dmg" length="112318218" type="application/octet-stream" sparkle:edSignature="+J0b9uMQWuZL7lWRTMZ4BCk0HLNuENCWBRTmCSmMmTZw8v518MSoAcJG4ryAgiu8cLd8C6NBhgNOAFjM4v3hAg=="/>
-        </item>
-        <item>
-            <title>1.1.54</title>
-            <pubDate>Thu, 17 Dec 2026 08:52:20 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.1.54</link>
-            <sparkle:version>138</sparkle:version>
-            <sparkle:shortVersionString>1.1.54</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added Finder-style multi-selection and keyboard shortcuts across Private Library and Personal Photos (Shift+Arrow, ⌘+Click, ⌘+A, ⌘+C, ⌘+Backspace, click-and-drag marquee box, Batch Rename, and ⌘Z / ⌘⇧Z Undo & Redo)
-- Added ⌘V clipboard image paste into Chat, Image Studio, Video Studio, and Storyboard, plus a Before/After split-slider Compare view in Image Studio and ⌘P Save Page as PDF in Private Browser
-- Added a Duplicate Cleanup tool for both Private Library creative assets and Personal Photos to detect and safely remove duplicate copies while keeping the best version
-- Added Open Local Folder in Private Library so you can bring folders of local images, videos, audio, 3D models, notes, and code directly into OHM for use across all studios
-- Added deduplicated prompt manifests to Library and folder exports so each exported folder includes a clean list of its unique prompt variants
-- Improved the Help menu with direct access to OHM Feedback & Support
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.1.54/OHM-1.1.54-macOS-arm64.dmg" length="112315445" type="application/octet-stream" sparkle:edSignature="Yl3KcP955XGL3r8SwzixYMeZUcFgH6HJI1KE9TycmBWdHOEqp6MVZ4jGPvLq9zwzIWU571tAmxAhQEsepe6GBA=="/>
         </item>
     </channel>
 </rss>
