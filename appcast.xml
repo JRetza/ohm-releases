@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.18</title>
+            <pubDate>Fri, 18 Dec 2026 14:10:19 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.18</link>
+            <sparkle:version>162</sparkle:version>
+            <sparkle:shortVersionString>1.2.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Built-In OHM Help Docs & Tips, Private Library Hide/Unhide, Fast Storyboards & Performance Boost:** Chat now answers OHM how-to questions with built-in internal docs paired with subtle cycling FAQ tips on every tool, Library supports hiding any folder or item with a single master toggle, Storyboards render fast compact panels with live Metal previews, and Library saves and idle GPU usage are significantly leaner.
+- **Unified Library Sidebars & Cleaner Creations Toolbar:** Matched the Creations and Photos sidebars in geometry, typography, icon styling, and accent highlights, and moved Clear All to the bottom of the Creations sidebar for a calmer top toolbar.
+- **Living Personal Models:** Custom models you create now act as an active Personal Model Layer that runs alongside any major local model to shape responses to your voice, preferences, and taste — and continuously grows from your chats, style selections, and favorites.
+- **Cleaner 4-Pillar Studio & Optional Developer Tools:** Streamlined the default Studio bar to focus on Chat, Browse, Write, and Create; Code and Automate are now tucked behind an opt-in toggle in Settings → General (*Show Developer & Lab Tools*).
+- **Unified Creations & Photos Library Headers:** Aligned the Personal Photos and Private Library headers with identical frosted controls, `S | M | L` density selectors, top-right Select placement, date and color-label filters, and 1-click smart filter chips across both views.
+- **Hardware Resource Limits (CPU · GPU · RAM):** Added maximum CPU, Metal GPU, and Unified RAM usage sliders with Eco/Quiet, Balanced, and Full Power presets in Settings → Hardware to keep local AI workloads cool and responsive alongside other apps.
+- **Local Photo Intelligence & Ask Photos AI:** Added deeper on-device photo recognition with a local searchable photo database, letting you ask natural-language questions about your photo library and filter straight to matching shots.
+- **Native Interactive World Map, Previews & Optical Loupe:** Upgraded the Personal Photos World Map to native interactive maps with clustered pins, expanded Library image previews with quick tagging, brighter optical loupe zoom presets, and portable embedded prompt metadata.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.18/OHM-1.2.18-macOS-arm64.dmg" length="112691079" type="application/octet-stream" sparkle:edSignature="FJ17Itvvht11ui8WcaHwwV2adhm3jKWRjSDcuYiTnN++IbTS9aviWj3yUcoy9tb+8kTYSGOmYw2SFykzddqICw=="/>
+        </item>
+        <item>
             <title>1.2.17</title>
             <pubDate>Fri, 18 Dec 2026 12:11:04 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.17</link>
