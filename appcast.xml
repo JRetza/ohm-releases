@@ -3,6 +3,24 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.15</title>
+            <pubDate>Fri, 18 Dec 2026 09:33:02 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.15</link>
+            <sparkle:version>159</sparkle:version>
+            <sparkle:shortVersionString>1.2.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Unified Library Sidebars & Cleaner Creations Toolbar:** Matched the Creations and Photos sidebars in geometry, typography, icon styling, and accent highlights, and moved Clear All to the bottom of the Creations sidebar for a calmer top toolbar.
+- **Living Personal Models:** Custom models you create now act as an active Personal Model Layer that runs alongside any major local model to shape responses to your voice, preferences, and taste — and continuously grows from your chats, style selections, and favorites.
+- **Cleaner 4-Pillar Studio & Optional Developer Tools:** Streamlined the default Studio bar to focus on Chat, Browse, Write, and Create; Code and Automate are now tucked behind an opt-in toggle in Settings → General (*Show Developer & Lab Tools*).
+- **Unified Creations & Photos Library Headers:** Aligned the Personal Photos and Private Library headers with identical frosted controls, `S | M | L` density selectors, top-right Select placement, date and color-label filters, and 1-click smart filter chips across both views.
+- **Hardware Resource Limits (CPU · GPU · RAM):** Added maximum CPU, Metal GPU, and Unified RAM usage sliders with Eco/Quiet, Balanced, and Full Power presets in Settings → Hardware to keep local AI workloads cool and responsive alongside other apps.
+- **Local Photo Intelligence & Ask Photos AI:** Added deeper on-device photo recognition with a local searchable photo database, letting you ask natural-language questions about your photo library and filter straight to matching shots.
+- **Native Interactive World Map, Previews & Optical Loupe:** Upgraded the Personal Photos World Map to native interactive maps with clustered pins, expanded Library image previews with quick tagging, brighter optical loupe zoom presets, and portable embedded prompt metadata.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.15/OHM-1.2.15-macOS-arm64.dmg" length="112638278" type="application/octet-stream" sparkle:edSignature="VzOZoFkz7a/TtVRyBjNGNTm99U23MbBLYpLyt/3Cx723WAMSEAVvlWXkRRbHxjfFpbMWc88HzMcIjkLRQLiKCw=="/>
+        </item>
+        <item>
             <title>1.2.14</title>
             <pubDate>Thu, 17 Dec 2026 22:30:13 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.14</link>
@@ -152,18 +170,6 @@
             <description sparkle:format="markdown"><![CDATA[- Upgraded the Personal Photos World Map to native Apple Maps (MapKit) with Map, Satellite, and Hybrid views, automatic photo thumbnail clustering, and a side-by-side Locations panel
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.6/OHM-1.2.6-macOS-arm64.dmg" length="112499013" type="application/octet-stream" sparkle:edSignature="LZfpmyv9CxcOuE2Ija9jyMuhxTnh69OS1TTkVw8d9X75rkEBSpy7VWZx8ZCV648wh38Fkz5jrQ3xIE9E14H/Cg=="/>
-        </item>
-        <item>
-            <title>1.2.5</title>
-            <pubDate>Thu, 17 Dec 2026 17:18:37 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.5</link>
-            <sparkle:version>149</sparkle:version>
-            <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Collapsed the Browser bookmarks bar by default and embedded original OHM prompts and generation settings directly inside PNG and JPEG files so they are automatically restored after moving to and from backup drives
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.5/OHM-1.2.5-macOS-arm64.dmg" length="112491269" type="application/octet-stream" sparkle:edSignature="Wi6AqYd20XNysH8kF1Si0BRX+r5IeG3Kv5YfIHX5aUI4Kvg05fBk427M7dPpd7mdNKtiPiBApjO6H64lZC0LBQ=="/>
         </item>
     </channel>
 </rss>
