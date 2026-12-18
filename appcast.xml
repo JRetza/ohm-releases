@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.2.14</title>
+            <pubDate>Thu, 17 Dec 2026 22:30:13 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.14</link>
+            <sparkle:version>158</sparkle:version>
+            <sparkle:shortVersionString>1.2.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Unified Library Sidebars & Cleaner Creations Toolbar:** Matched the Creations and Photos sidebars in geometry, typography, icon styling, and accent highlights, and moved Clear All to the bottom of the Creations sidebar for a calmer top toolbar.
+- **Living Personal Models:** Custom models you create now act as an active Personal Model Layer that runs alongside any major local model to shape responses to your voice, preferences, and taste — and continuously grows from your chats, style selections, and favorites.
+- **Cleaner 4-Pillar Studio & Optional Developer Tools:** Streamlined the default Studio bar to focus on Chat, Browse, Write, and Create; Code and Automate are now tucked behind an opt-in toggle in Settings → General (*Show Developer & Lab Tools*).
+- **Unified Creations & Photos Library Headers:** Aligned the Personal Photos and Private Library headers with identical frosted controls, `S | M | L` density selectors, top-right Select placement, date and color-label filters, and 1-click smart filter chips across both views.
+- **Hardware Resource Limits (CPU · GPU · RAM):** Added maximum CPU, Metal GPU, and Unified RAM usage sliders with Eco/Quiet, Balanced, and Full Power presets in Settings → Hardware to keep local AI workloads cool and responsive alongside other apps.
+- **Local Photo Intelligence & Ask Photos AI:** Added deeper on-device photo recognition with a local searchable photo database, letting you ask natural-language questions about your photo library and filter straight to matching shots.
+- **Native Interactive World Map & Photo Culling:** Upgraded the Personal Photos World Map to native interactive maps with clustered photo pins, enabled direct video playback, and refined cleanup views for blurry shots, receipts, and rejected photos.
+- **Upgraded Library Previews, Optical Loupe & Portable Metadata:** Image previews now expand cleanly to fill the viewer with quick tagging right inside the preview, a brighter optical magnifying loupe with selectable zoom levels, and portable prompt metadata preserved across backups.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.14/OHM-1.2.14-macOS-arm64.dmg" length="112603611" type="application/octet-stream" sparkle:edSignature="AwPSTN09FhyGF9gxUBMenxEZVR6CDrhb2A8uWwP6WN+GsVRh7r79/t6lospAzFBCLueOhmqQmvRD9qNHZ4XCCg=="/>
+        </item>
+        <item>
             <title>1.2.13</title>
             <pubDate>Thu, 17 Dec 2026 22:18:20 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.13</link>
@@ -145,24 +164,6 @@
             <description sparkle:format="markdown"><![CDATA[- Collapsed the Browser bookmarks bar by default and embedded original OHM prompts and generation settings directly inside PNG and JPEG files so they are automatically restored after moving to and from backup drives
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.5/OHM-1.2.5-macOS-arm64.dmg" length="112491269" type="application/octet-stream" sparkle:edSignature="Wi6AqYd20XNysH8kF1Si0BRX+r5IeG3Kv5YfIHX5aUI4Kvg05fBk427M7dPpd7mdNKtiPiBApjO6H64lZC0LBQ=="/>
-        </item>
-        <item>
-            <title>1.2.4</title>
-            <pubDate>Thu, 17 Dec 2026 16:57:50 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.4</link>
-            <sparkle:version>148</sparkle:version>
-            <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Refined top bar controls in Models Hub and Private Library to use consistent borderless frosted pills
-
-- Updated Light Mode typography settings to adjust and label Text Darkness live across the app
-- Improved Light Mode readability on Library image, folder, audio, and video thumbnails
-- Rebuilt the Personal Photos World Map with an offline vector world atlas, clustered photo pins, zoom and pan controls, and a side-by-side Locations panel
-- Enabled direct native video playback in Personal Photos and improved Blurry Shots, Receipts, and Rejected cleanup views with full grid deletion and keyboard delete support
-- Standardized Light and Dark Mode grouped panels across Settings and all modals to follow Apple macOS HIG surface hierarchy
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.4/OHM-1.2.4-macOS-arm64.dmg" length="112488961" type="application/octet-stream" sparkle:edSignature="ItahaOAWrqQB2Ne/ANVV/rzHZyt2PjyvoSgSkp9Barn3FOicnQJBin467ifV8pUaq3m4rzYYj5cP+L7Pi4W8Bg=="/>
         </item>
     </channel>
 </rss>
