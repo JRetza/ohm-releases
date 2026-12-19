@@ -1,1 +1,1 @@
-6e73e2e9a416bf8c57eef5a0d689dfc29a05557f31276c8d599ba23e079c5c53  OHM-1.3.4-macOS-arm64.dmg
+64f334026a1d7ecec4e4c31096bfd8a33dbe317a6feab524da930cce1341ee30  OHM-1.3.5-macOS-arm64.dmg
