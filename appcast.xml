@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.3.6</title>
+            <pubDate>Sat, 19 Dec 2026 12:37:02 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.3.6</link>
+            <sparkle:version>175</sparkle:version>
+            <sparkle:shortVersionString>1.3.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Fast Chat Images, Custom Model Storage Protection & Reliable Notebook Autocomplete:** Inline images generated in Chat now automatically use fast, compact render settings tuned to your active model; Manage Storage no longer recommends deleting your custom or personal models; and Notebook inline autocomplete now works smoothly alongside background image, video, music, and 3D renders.
+- **Cleaner Chat Action Bar, Library Sorting & Stricter Chat Image Gating:** Reorganized Chat message actions into clean icon groups with right-aligned generation stats and a unified `Send to` menu; Private Library A–Z sorting orders named folders alphabetically across both the grid and sidebar; Chat only generates inline images when explicitly requested; and Swipe-to-Delete Undo restores items cleanly across every sidebar.
+- **Resizable Persistent Sidebars, Global Hidden Toggle & Drag-Out to Finder:** Every tool sidebar can be smoothly resized and remembers its layout across restarts, uses a consistent collapse/expand control across Chat, Notebook, Music, Voice, 3D, and Library, and supports swipe-to-delete with Undo; press ⌘⇧H anywhere to show or hide hidden items app-wide; added native Drag-Out chips to drop creations straight into Finder or creative apps, an Active Project quick-switcher in the Studio bar, and 1-click Model File Integrity verification in Manage Storage.
+- **Welcome Onboarding, Live Chat Canvas, Offline Audio Transcription, Reader Listen & Broadcast Mic:** Added a welcoming first-launch setup experience with Basic Starter vs. Best-for-Your-Mac picks and a built-in Chat Manual callout, an editable Split-Pane Canvas with AI revisions and pin-preserving context compaction in Chat, offline mic & audio file transcription with Summary & Action Items in Notebook, 1-click Smart Reader & local "Listen to Page" in Private Browser, live mic recording with Broadcast Studio audio cleanup in Voice Studio, and focus-aware ambient glow across Studio tools.
+- **Built-In OHM Studio Manual, Fullscreen Toolbar Fix & Refined Branding:** Added a comprehensive **OHM Studio Manual** as a default Notebook (always retained internally by Chat even if deleted), fixed macOS fullscreen keeping the top navigation bar visible, refreshed OHM branding with the official bolt mark, synced Image Studio seed lock controls, and added toggleable tool FAQ tips.
+- **Multi-Track Video Editor, 36-Genre Music Palette & 2D Creative XY Pads:** Added a native multi-track Video Editor with filmstrip clips, transitions, color looks, Ken Burns zoom, music auto-ducking, burn-in captions, and saved projects; expanded Music Studio to 36 categorized genres with a modular Sound Palette builder and song templates; and brought interactive 2D XY tuning pads to Image, Video, and Storyboard settings.
+- **Music Stem Splitter, Multi-Track DAW, Chord Detection & Turntable Deck:** Split generated tracks into Vocals, Drums, Bass, and Other stems right inside Music Studio with per-stem mixing, EQ, reverb, pitch, clip editing, A–B looping, automatic on-device key & chord detection, configurable vinyl spin-up/spin-down, turntable pitch & time-shifting, and live waveform scratching.
+- **3D Studio Performance, Multi-View, Remesh & Studio Lighting:** Added 3DSMax, Maya, and Blender navigation presets, smoother viewport performance with idle GPU sleep, 3D Print Pre-Flight with a live overhang heatmap, rotatable studio lighting & material swatches, Multi-View 4-angle 3D reconstruction, Auto-Remesh & Resin Hollow, and a 4-Angle Hero Product Shot Studio.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.3.6/OHM-1.3.6-macOS-arm64.dmg" length="121415835" type="application/octet-stream" sparkle:edSignature="iJBRJbLMOYzWNvEndq1NiKHtQG0pZGIoUMTwYsNkfZdDGNoRrdpxEGHfVJXfdZ5Q4TU9CK9Cr5E4vbKTMWLQCA=="/>
+        </item>
+        <item>
             <title>1.3.5</title>
             <pubDate>Sat, 19 Dec 2026 11:13:54 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.3.5</link>
@@ -175,22 +194,6 @@
 - **Hardware Resource Limits & Local Photo Intelligence:** Added CPU, GPU, and RAM usage limits in Settings → Hardware, plus on-device photo recognition with `Ask Photos AI`, native interactive World Map, expanded Library previews with tagging, brighter optical loupe presets, and portable embedded prompt metadata.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.21/OHM-1.2.21-macOS-arm64.dmg" length="121219505" type="application/octet-stream" sparkle:edSignature="QmUTb6y4AXH20cSa6gaSre2YA0DKtSHk7fSd83Zn0B3QjgJH731TZ1bk66TkAF/eYfkIZagXiSd35K9EuDTpDA=="/>
-        </item>
-        <item>
-            <title>1.2.20</title>
-            <pubDate>Fri, 18 Dec 2026 18:34:23 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.20</link>
-            <sparkle:version>164</sparkle:version>
-            <sparkle:shortVersionString>1.2.20</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Living Personal Models:** Custom models you create now act as an active Personal Model Layer that runs alongside any major local model to shape responses to your voice, preferences, and taste — and continuously grows from your chats, style selections, and favorites.
-- **Cleaner 4-Pillar Studio & Optional Developer Tools:** Streamlined the default Studio bar to focus on Chat, Browse, Write, and Create; Code and Automate are now tucked behind an opt-in toggle in Settings → General (*Show Developer & Lab Tools*).
-- **Unified Creations & Photos Library Headers:** Aligned the Personal Photos and Private Library headers with identical frosted controls, `S | M | L` density selectors, top-right Select placement, date and color-label filters, and 1-click smart filter chips across both views.
-- **Hardware Resource Limits (CPU · GPU · RAM):** Added maximum CPU, Metal GPU, and Unified RAM usage sliders with Eco/Quiet, Balanced, and Full Power presets in Settings → Hardware to keep local AI workloads cool and responsive alongside other apps.
-- **Local Photo Intelligence, Native World Map & Optical Loupe:** Added on-device photo recognition with `Ask Photos AI`, native interactive World Map with clustered pins, expanded Library previews with quick tagging, brighter optical loupe zoom presets, and portable embedded prompt metadata.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.20/OHM-1.2.20-macOS-arm64.dmg" length="112694138" type="application/octet-stream" sparkle:edSignature="F0Z723ri+G5X4xdRmPkIXhakZk8tW0OCyH0aHmJv2JJeUdidFo10vzEyOcTVxVCAtccU0//Q0tlT21Iq1ELMBA=="/>
         </item>
     </channel>
 </rss>
