@@ -3,6 +3,20 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.3.8</title>
+            <pubDate>Sat, 19 Dec 2026 13:34:03 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.3.8</link>
+            <sparkle:version>177</sparkle:version>
+            <sparkle:shortVersionString>1.3.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Streamlined Studio Bar (`Chat · Create · Notebook · Browse`), Live Update Countdown, Auto-Discovered AI Smart Albums & Zero-Trace Browser:** Reorganized the Studio bar into **Chat · Create · Notebook · Browse** with **Storyboards** now inside **Create** (`Images · Video · Storyboards · Music · Voice · 3D`) and **Notebook** as a 1-click pillar, with matching `⌘1–⌘9` shortcuts across the app and macOS menu bar; the launch update modal now shows live MB remaining and percentage progress as updates download; running **AI Index** on Photos auto-creates local **AI Discovered** Smart Albums in the sidebar; Private Browser drops the recent-sites dropdown, clears ephemeral session data on tab close or relaunch, and blocks automatic script pop-ups; inline Chat images automatically use fast render settings; Manage Storage protects your custom models; and Notebook autocomplete works smoothly alongside background renders.
+- **Cleaner Chat Action Bar, Library Sorting & Stricter Chat Image Gating:** Reorganized Chat message actions into clean icon groups with right-aligned generation stats and a unified `Send to` menu; Private Library A–Z sorting orders named folders alphabetically across both the grid and sidebar; Chat only generates inline images when explicitly requested; and Swipe-to-Delete Undo restores items cleanly across every sidebar.
+- **Resizable Persistent Sidebars, Global Hidden Toggle & Drag-Out to Finder:** Every tool sidebar can be smoothly resized and remembers its layout across restarts, uses a consistent collapse/expand control across Chat, Notebook, Music, Voice, 3D, and Library, and supports swipe-to-delete with Undo; press ⌘⇧H anywhere to show or hide hidden items app-wide; added native Drag-Out chips to drop creations straight into Finder or creative apps, an Active Project quick-switcher in the Studio bar, and 1-click Model File Integrity verification in Manage Storage.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.3.8/OHM-1.3.8-macOS-arm64.dmg" length="121441846" type="application/octet-stream" sparkle:edSignature="qB5PxkOf/tfTuzXxwOF9hJokXf/2gmztuJRhW61K15rZVokkUbpFIhZo8ZKVztpolMdrmbcWYm5Clca10Z9uBQ=="/>
+        </item>
+        <item>
             <title>1.3.7</title>
             <pubDate>Sat, 19 Dec 2026 13:09:12 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.3.7</link>
@@ -173,24 +187,6 @@
 - **Hardware Resource Limits & Local Photo Intelligence:** Added CPU, GPU, and RAM usage limits in Settings → Hardware, plus on-device photo recognition with `Ask Photos AI`, native interactive World Map, expanded Library previews with tagging, brighter optical loupe presets, and portable embedded prompt metadata.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.23/OHM-1.2.23-macOS-arm64.dmg" length="121264226" type="application/octet-stream" sparkle:edSignature="zB14ard+aExgTWtN4kfmQxerrgcpSU01FeGCcCwZK6RlqqhVu8SxNlJ0CGfwuu9Fg/qMrEkF/6w7mfvNQ8/rAw=="/>
-        </item>
-        <item>
-            <title>1.2.22</title>
-            <pubDate>Fri, 18 Dec 2026 20:26:48 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.2.22</link>
-            <sparkle:version>166</sparkle:version>
-            <sparkle:shortVersionString>1.2.22</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Music Stem Splitter, Multi-Track DAW, Chord Detection & Turntable Playback:** Split generated tracks into Vocals, Drums, Bass, and Other stems right inside Music Studio with per-stem mixing, 3-band EQ, reverb, pitch, clip editing, A–B looping, offline mix bounce, automatic on-device key & chord detection, vinyl spin-down on pause, 2-second turntable spin-up on resume, and live forward/reverse waveform scratching.
-- **3D Studio Performance & Pro Upgrades:** Added real 3DSMax, Maya, and Blender mouse & hotkey navigation presets, dynamic MSAA and idle GPU sleep for quieter rendering, 3D Print Pre-Flight inspection with a live overhang heatmap, rotatable Studio HDRI lighting & exposure controls with 1-click PBR material swatches, and Auto-PBR texture projection.
-- **Unified Library Sidebars & Cleaner Creations Toolbar:** Matched the Creations and Photos sidebars in geometry, typography, icon styling, and accent highlights, and moved Clear All to the bottom of the Creations sidebar for a calmer top toolbar.
-- **Living Personal Models:** Custom models you create now act as an active Personal Model Layer that runs alongside any major local model to shape responses to your voice, preferences, and taste — and continuously grows from your chats, style selections, and favorites.
-- **Cleaner 4-Pillar Studio & Optional Developer Tools:** Streamlined the default Studio bar to focus on Chat, Browse, Write, and Create; Code and Automate are now tucked behind an opt-in toggle in Settings → General (*Show Developer & Lab Tools*).
-- **Unified Creations & Photos Library Headers:** Aligned the Personal Photos and Private Library headers with identical frosted controls, `S | M | L` density selectors, top-right Select placement, date and color-label filters, and 1-click smart filter chips across both views.
-- **Hardware Resource Limits & Local Photo Intelligence:** Added CPU, GPU, and RAM usage limits in Settings → Hardware, plus on-device photo recognition with `Ask Photos AI`, native interactive World Map, expanded Library previews with tagging, brighter optical loupe presets, and portable embedded prompt metadata.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.2.22/OHM-1.2.22-macOS-arm64.dmg" length="121249554" type="application/octet-stream" sparkle:edSignature="ZwJdIF3lZ5vNYLLFM9T7a2jsqMYILONspj57FrgaBkTvY3QLQQy6sbAgeRg0BI4Vl/Y0VxNxaVEWzbG8WEXoCQ=="/>
         </item>
     </channel>
 </rss>
