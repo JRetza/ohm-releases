@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.4.18</title>
+            <pubDate>Sun, 20 Dec 2026 11:17:08 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.4.18</link>
+            <sparkle:version>198</sparkle:version>
+            <sparkle:shortVersionString>1.4.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Formal Grammar Presets, Bounded Fixed-Point Refiner, Gödel Prompt-Injection Guard & Bidirectional Isomorphisms:** Expanded the **Theorem Lab** inside **OHM Frontier Mind Hub** with strict **Formal Grammar Presets** (for zero-syntax-error structured output), a depth-capped **Bounded Fixed-Point Recursive Refiner**, a **Gödel Meta-Boundary Guard** that quarantines prompt-injection attempts inside untrusted web pages, PDFs, and capsules, and **Bidirectional Parametric ↔ Prompt Isomorphisms** — joining Shannon Entropy compute routing, Johnson–Lindenstrauss binary search, Split Conformal grounding, Optimal Transport ($W_2$) blending, and UCB1 bandit routing.
+- **Built-In Hugging Face GGUF Search, 1-Click Local Model Benchmarks, Per-Message Speed Telemetry, Cross-Space `⌥Space` Quick Ask & macOS Rewrite Service:** Added built-in **Hugging Face GGUF Search** directly inside **Models Hub** with live Apple Silicon Unified Memory fit badges (blocked under Air-Gap Lock); added a 1-click **Benchmark** runner with shareable Mac Score Cards; added per-message speed telemetry; upgraded `⌥Space` Quick Ask across Desktop Spaces and fullscreen apps; and added **"Rewrite Privately with OHM"** to macOS Services.
+- **Faster Speculative Decoding & High-RAM Video, Live Top-Bar Thermal Autopilot, Persistent Menu Bar Companion, Zero-Wait Onboarding & Real `.ohmcapsule` Saves:** Accelerated **Auto Speculative Decoding** with lockstep draft synchronization; unlocked faster **Wan 2.1/2.2 Video** on high-memory Apple Silicon Macs; added a live **Thermal Autopilot** pill (`Turbo / Balanced / Whisper`) in the top bar; added `⌘K` Frontier Mind Hub access and disk-saved `.ohmcapsule` bundles; kept the Menu Bar Companion alive on window close; added Zero-Wait Onboarding; and stamped exported OHM Stage HTML5 apps with local provenance.
+- **OHM Frontier Mind Hub, OHM Director, Shared World Bible `@Cast` & Local Geometric Reasoning:** Introduced **OHM Frontier Mind Hub** (Poincaré Hyperbolic Mind Map, Dream Mode Morning Briefs, 3-Agent Local Council, Activation Steering, Synesthesia, Visual Critic, 1-Drop Visual DNA, Multiverse Branching), **OHM Director**, deterministic **Geometric Reasoning**, **Air-Gap Lock**, **Local MCP**, **Live Sketch Canvas**, and **Multi-Mac LAN Mesh**.
+- **Drag-and-Drop Image-to-Video, Multi-Track Video Editor, App-Wide macOS HIG Polish & 92-Model Catalog:** Added drag-and-drop Image-to-Video, Multi-Track Video Editor, 5 image-cancel animations, seamless in-app Update & Reload, grouped macOS Settings, and 92 verified local models alongside **OHM Stage**.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.4.18/OHM-1.4.18-macOS-arm64.dmg" length="121910592" type="application/octet-stream" sparkle:edSignature="UqBkMBpu14Ip8HuAng/i5CNxfQ0QMg2hQJ4+etK6f/VrAD+ahuDx08vilaLsXWzlGAWztwPBaqq/cc8Fw8ZACA=="/>
+        </item>
+        <item>
             <title>1.4.17</title>
             <pubDate>Sun, 20 Dec 2026 02:05:13 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.4.17</link>
@@ -159,23 +175,6 @@
 - **Cleaner Chat Action Bar, Library Sorting & Stricter Chat Image Gating:** Reorganized Chat message actions into clean icon groups with right-aligned stats and a unified `Send to` menu; Private Library A–Z sorting orders named folders alphabetically across both the grid and sidebar; Chat only generates inline images when explicitly requested; and Swipe-to-Delete Undo restores items cleanly across every sidebar.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.4.9/OHM-1.4.9-macOS-arm64.dmg" length="121667366" type="application/octet-stream" sparkle:edSignature="/xgC9bPK7kpNmOsbh/YCw/8hoA+gZmk5UQaBUprz4LNZKCQCchpBW25hd4ZJisP8xJ672mU1+xHTIATgRsf9Bw=="/>
-        </item>
-        <item>
-            <title>1.4.8</title>
-            <pubDate>Sat, 19 Dec 2026 18:56:32 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.4.8</link>
-            <sparkle:version>188</sparkle:version>
-            <sparkle:shortVersionString>1.4.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Streamlined OHM Stage Workspace Layout:** Refined **OHM Stage** with a single full-width unified top toolbar, an edge-to-edge Timeline header, and a clean bottom canvas status & alignment bar — eliminating redundant header bars and giving your creative canvas more breathing room.
-- **Expanded 92-Model Local AI Catalog, macOS HIG Polish for OHM Stage & Native Share Prompt:** Added 33 new verified local models across Images, Video, 3D, Chat, and StageScript (bringing the catalog to 92 models); redesigned **OHM Stage** to follow macOS HIG with collapsible Inspector disclosures, crisp inline property rows, a segmented scene switcher, borderless Cast source-list rows, grouped tool rail dividers, and wider readable Timeline layers; aligned the **Models** and **Community** sidebars with the streamlined Studio Bar (`Chat & Notebook`, `Stage & Scripting`); and added a simple milestone thank-you modal with native macOS sharing.
-- **OHM Stage Upgrades (Examples Gallery, Multi-Select, Drag-and-Drop, Pen/Bucket Tools & AI Builders) + Formatted What's New:** Expanded **OHM Stage** with a curated 10-project playable Examples Gallery, multi-select marquee & group editing, drag-and-drop from Cast and Private Library straight onto the Stage, Pen/Paint Bucket/Eyedropper drawing tools, native right-click menus across the Stage, Timeline, and Cast, full Delete/Copy/Paste/`⌘N`/`⌘A` shortcuts, Timeline keyframe copy/paste and quick easing menus, a resizable right Inspector sidebar, 1-click AI Sprite & AI Scene Builder tools, and PNG frame sequence export for Video Editor; What's New release notes now render clean formatted text.
-- **New OHM Stage Studio, Streamlined Studio Bar & Photo AI Fixes:** Introduced **OHM Stage** for building zero-plugin interactive HTML5 apps, animations, and games with a visual drawing rail, nested symbols, masks, motion guides, 2D camera, timeline Graph Editor, visual behaviors with built-in arcade sound effects, local AI scripting, automatic voice lip-sync, and standalone HTML5 export; reorganized the Studio bar into **Chat · Notebook · Create · Stage · Browse** (`⌘1–⌘0`); deleting an open Chat or Notebook resets cleanly to a fresh session; fixed typing spaces inside Ask Photos AI; and updated the built-in OHM Studio Manual.
-- **Live Update Progress, Auto-Discovered Photo Smart Albums & Zero-Trace Browser:** Launch updates show live remaining download size and progress; running AI Index on Personal Photos automatically discovers smart albums in the sidebar; Private Browser keeps browsing zero-trace by default with automatic pop-up blocking; inline Chat images automatically use fast render settings; Manage Storage protects custom models; and Notebook inline autocomplete works smoothly alongside background renders.
-- **Cleaner Chat Action Bar, Library Sorting & Stricter Chat Image Gating:** Reorganized Chat message actions into clean icon groups with right-aligned stats and a unified `Send to` menu; Private Library A–Z sorting orders named folders alphabetically across both the grid and sidebar; Chat only generates inline images when explicitly requested; and Swipe-to-Delete Undo restores items cleanly across every sidebar.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.4.8/OHM-1.4.8-macOS-arm64.dmg" length="121667890" type="application/octet-stream" sparkle:edSignature="Lo0HXvquz70x3hdDuby9vApnoZT67XUpzUcLK8g7Q01GdR3MaNUFwpadubbt7Pg2DS1YdMmnMBXypHj2qQ1OAg=="/>
         </item>
     </channel>
 </rss>
