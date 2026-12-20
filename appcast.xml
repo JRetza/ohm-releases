@@ -3,6 +3,21 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.4.10</title>
+            <pubDate>Sat, 19 Dec 2026 19:42:34 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.4.10</link>
+            <sparkle:version>190</sparkle:version>
+            <sparkle:shortVersionString>1.4.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **OHM Stage Upgrades (Examples Gallery, Multi-Select, Drag-and-Drop, Pen/Bucket Tools & AI Builders) + Formatted What's New:** Expanded **OHM Stage** with a curated 10-project playable Examples Gallery, multi-select marquee & group editing, drag-and-drop from Cast and Private Library straight onto the Stage, Pen/Paint Bucket/Eyedropper drawing tools, native right-click menus across the Stage, Timeline, and Cast, full Delete/Copy/Paste/`⌘N`/`⌘A` shortcuts, Timeline keyframe copy/paste and quick easing menus, a resizable right Inspector sidebar, 1-click AI Sprite & AI Scene Builder tools, and PNG frame sequence export for Video Editor; What's New release notes now render clean formatted text.
+- **New OHM Stage Studio, Streamlined Studio Bar & Photo AI Fixes:** Introduced **OHM Stage** for building zero-plugin interactive HTML5 apps, animations, and games with a visual drawing rail, nested symbols, masks, motion guides, 2D camera, timeline Graph Editor, visual behaviors with built-in arcade sound effects, local AI scripting, automatic voice lip-sync, and standalone HTML5 export; reorganized the Studio bar into **Chat · Notebook · Create · Stage · Browse** (`⌘1–⌘0`); deleting an open Chat or Notebook resets cleanly to a fresh session; fixed typing spaces inside Ask Photos AI; and updated the built-in OHM Studio Manual.
+- **Live Update Progress, Auto-Discovered Photo Smart Albums & Zero-Trace Browser:** Launch updates show live remaining download size and progress; running AI Index on Personal Photos automatically discovers smart albums in the sidebar; Private Browser keeps browsing zero-trace by default with automatic pop-up blocking; inline Chat images automatically use fast render settings; Manage Storage protects custom models; and Notebook inline autocomplete works smoothly alongside background renders.
+- **Cleaner Chat Action Bar, Library Sorting & Stricter Chat Image Gating:** Reorganized Chat message actions into clean icon groups with right-aligned stats and a unified `Send to` menu; Private Library A–Z sorting orders named folders alphabetically across both the grid and sidebar; Chat only generates inline images when explicitly requested; and Swipe-to-Delete Undo restores items cleanly across every sidebar.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.4.10/OHM-1.4.10-macOS-arm64.dmg" length="121668554" type="application/octet-stream" sparkle:edSignature="GYpyuXBf1l/Qx3sBJIA1D1Dn8EoQH+bFyDqmoFPfeTUonDkDZbZpSoa8QmihJMEeAMwVZvzcKI3D8mwa3QbMAQ=="/>
+        </item>
+        <item>
             <title>1.4.9</title>
             <pubDate>Sat, 19 Dec 2026 19:15:51 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.4.9</link>
@@ -161,18 +176,6 @@
 - **Music Stem Splitter, Multi-Track DAW, Chord Detection & Turntable Deck:** Split generated tracks into Vocals, Drums, Bass, and Other stems right inside Music Studio with per-stem mixing, EQ, reverb, pitch, clip editing, A–B looping, automatic on-device key & chord detection, configurable vinyl spin-up/spin-down, turntable pitch & time-shifting, and live waveform scratching.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.4.1/OHM-1.4.1-macOS-arm64.dmg" length="121580940" type="application/octet-stream" sparkle:edSignature="tt/WSHzoNrT4cFfvom/Yb/A9W3NFq7UcD8eVFoMxOyKiKz0qf/+5NwClDqa+KhSObI/2PXKAfcxHASA4RVT4DQ=="/>
-        </item>
-        <item>
-            <title>1.4.0</title>
-            <pubDate>Sat, 19 Dec 2026 14:45:24 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.4.0</link>
-            <sparkle:version>180</sparkle:version>
-            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **OHM Stage (Interactive HTML5 Apps & Games), Streamlined Studio Bar & Photo AI Fixes:** Introducing **OHM Stage** — a visual Flash- and Director-inspired studio with a vector drawing & shape tool rail, pivot free transform, nested MovieClip & 4-state Button symbols, linked symbol instancing, live Library artwork and sprite sheets, mask layers, motion guide paths, a 2D virtual camera, drag-to-retime keyframes and a Cubic-Bézier Graph Editor, 17 visual behaviors with inline controls and built-in arcade sound effects, persistent global variables, StageScript with local AI assistance, automatic voice lip-sync, live Test Movie debugging, and 1-click standalone HTML5 export with automatic mobile touch controls; reorganized the Studio bar into **Chat · Notebook · Create · Stage · Browse** (`⌘1–⌘0`) with **Images · Storyboards · 3D · Video · Voice · Music** under **Create**; deleting an open Chat or Notebook now resets cleanly to a fresh session; fixed typing spaces inside Ask Photos AI; and updated the built-in OHM Studio Manual and tool tips.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.4.0/OHM-1.4.0-macOS-arm64.dmg" length="121598431" type="application/octet-stream" sparkle:edSignature="uYbbGcySWzRMcB2cCdGSjjibzUlBXe/dpG/Dl1+TRM/PwWy08b1M/HAuTMgafc1v8xlgfCvHkl/Jr41ctJMqDQ=="/>
         </item>
     </channel>
 </rss>
