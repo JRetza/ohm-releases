@@ -3,6 +3,24 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.4.7</title>
+            <pubDate>Sat, 19 Dec 2026 18:20:24 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.4.7</link>
+            <sparkle:version>187</sparkle:version>
+            <sparkle:shortVersionString>1.4.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Streamlined OHM Stage Workspace Layout:** Refined **OHM Stage** with a single full-width unified top toolbar, an edge-to-edge Timeline header, and a clean bottom canvas status & alignment bar — eliminating redundant header bars and giving your creative canvas more breathing room.
+- **Expanded 92-Model Local AI Catalog, macOS HIG Polish for OHM Stage & Native Share Prompt:** Added 33 new verified local models across Images, Video, 3D, Chat, and StageScript (bringing the catalog to 92 models); redesigned **OHM Stage** to follow macOS HIG with collapsible Inspector disclosures, crisp inline property rows, a segmented scene switcher, borderless Cast source-list rows, grouped tool rail dividers, and wider readable Timeline layers; aligned the **Models** and **Community** sidebars with the streamlined Studio Bar (`Chat & Notebook`, `Stage & Scripting`); and added a simple milestone thank-you modal with native macOS sharing.
+- **OHM Stage Upgrades (Examples Gallery, Multi-Select, Drag-and-Drop, Pen/Bucket Tools & AI Builders) + Formatted What's New:** Expanded **OHM Stage** with a curated 10-project playable Examples Gallery, multi-select marquee & group editing, drag-and-drop from Cast and Private Library straight onto the Stage, Pen/Paint Bucket/Eyedropper drawing tools, native right-click menus across the Stage, Timeline, and Cast, full Delete/Copy/Paste/`⌘N`/`⌘A` shortcuts, Timeline keyframe copy/paste and quick easing menus, a resizable right Inspector sidebar, 1-click AI Sprite & AI Scene Builder tools, and PNG frame sequence export for Video Editor; What's New release notes now render clean formatted text.
+- **New OHM Stage Studio, Streamlined Studio Bar & Photo AI Fixes:** Introduced **OHM Stage** for building zero-plugin interactive HTML5 apps, animations, and games with a visual drawing rail, nested symbols, masks, motion guides, 2D camera, timeline Graph Editor, visual behaviors with built-in arcade sound effects, local AI scripting, automatic voice lip-sync, and standalone HTML5 export; reorganized the Studio bar into **Chat · Notebook · Create · Stage · Browse** (`⌘1–⌘0`); deleting an open Chat or Notebook resets cleanly to a fresh session; fixed typing spaces inside Ask Photos AI; and updated the built-in OHM Studio Manual.
+- **Live Update Progress, Auto-Discovered Photo Smart Albums & Zero-Trace Browser:** Launch updates show live remaining download size and progress; running AI Index on Personal Photos automatically discovers smart albums in the sidebar; Private Browser keeps browsing zero-trace by default with automatic pop-up blocking; inline Chat images automatically use fast render settings; Manage Storage protects custom models; and Notebook inline autocomplete works smoothly alongside background renders.
+- **Cleaner Chat Action Bar, Library Sorting & Stricter Chat Image Gating:** Reorganized Chat message actions into clean icon groups with right-aligned stats and a unified `Send to` menu; Private Library A–Z sorting orders named folders alphabetically across both the grid and sidebar; Chat only generates inline images when explicitly requested; and Swipe-to-Delete Undo restores items cleanly across every sidebar.
+- **Resizable Persistent Sidebars, Global Hidden Toggle & Drag-Out to Finder:** Every tool sidebar can be smoothly resized and remembers its layout across restarts, uses a consistent collapse/expand control, and supports swipe-to-delete with Undo; press `⌘⇧H` anywhere to show or hide hidden items app-wide; added native Drag-Out chips to drop creations straight into Finder or creative apps, an Active Project quick-switcher, and 1-click Model File Integrity verification in Manage Storage.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.4.7/OHM-1.4.7-macOS-arm64.dmg" length="121670001" type="application/octet-stream" sparkle:edSignature="lHrV44Y6G9IbVpPZVP+MEP1eurawHED0CC04UH23QGX5YbMOSfM5Vz2MmztWoGzgiw4211SKXeNqTCSNYhahDA=="/>
+        </item>
+        <item>
             <title>1.4.6</title>
             <pubDate>Sat, 19 Dec 2026 17:36:17 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.4.6</link>
@@ -147,20 +165,6 @@
 - **Resizable Persistent Sidebars, Global Hidden Toggle & Drag-Out to Finder:** Every tool sidebar can be smoothly resized and remembers its layout across restarts, uses a consistent collapse/expand control across Chat, Notebook, Music, Voice, 3D, and Library, and supports swipe-to-delete with Undo; press ⌘⇧H anywhere to show or hide hidden items app-wide; added native Drag-Out chips to drop creations straight into Finder or creative apps, an Active Project quick-switcher in the Studio bar, and 1-click Model File Integrity verification in Manage Storage.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.3.8/OHM-1.3.8-macOS-arm64.dmg" length="121441846" type="application/octet-stream" sparkle:edSignature="qB5PxkOf/tfTuzXxwOF9hJokXf/2gmztuJRhW61K15rZVokkUbpFIhZo8ZKVztpolMdrmbcWYm5Clca10Z9uBQ=="/>
-        </item>
-        <item>
-            <title>1.3.7</title>
-            <pubDate>Sat, 19 Dec 2026 13:09:12 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.3.7</link>
-            <sparkle:version>176</sparkle:version>
-            <sparkle:shortVersionString>1.3.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Cleaner Chat Action Bar, Library Sorting & Stricter Chat Image Gating:** Reorganized Chat message actions into clean icon groups with right-aligned generation stats and a unified `Send to` menu; Private Library A–Z sorting orders named folders alphabetically across both the grid and sidebar; Chat only generates inline images when explicitly requested; and Swipe-to-Delete Undo restores items cleanly across every sidebar.
-- **Resizable Persistent Sidebars, Global Hidden Toggle & Drag-Out to Finder:** Every tool sidebar can be smoothly resized and remembers its layout across restarts, uses a consistent collapse/expand control across Chat, Notebook, Music, Voice, 3D, and Library, and supports swipe-to-delete with Undo; press ⌘⇧H anywhere to show or hide hidden items app-wide; added native Drag-Out chips to drop creations straight into Finder or creative apps, an Active Project quick-switcher in the Studio bar, and 1-click Model File Integrity verification in Manage Storage.
-- **Built-In OHM Studio Manual, Fullscreen Toolbar Fix & Refined Branding:** Added a comprehensive - **Music Stem Splitter, Multi-Track DAW, Chord Detection & Turntable Deck:** Split generated tracks into Vocals, Drums, Bass, and Other stems right inside Music Studio with per-stem mixing, EQ, reverb, pitch, clip editing, A–B looping, automatic on-device key & chord detection, configurable vinyl spin-up/spin-down, turntable pitch & time-shifting, and live waveform scratching.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.3.7/OHM-1.3.7-macOS-arm64.dmg" length="121444397" type="application/octet-stream" sparkle:edSignature="q9oz6jBm6gO/EK6HHTnvqq4/nm3bGUQkGdTl54CE6S0rBFiC06AxpBANz2ee0lCIi5erL3JASE+a6hR2DVXTAA=="/>
         </item>
     </channel>
 </rss>
