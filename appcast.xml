@@ -3,6 +3,32 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.6</title>
+            <pubDate>Mon, 21 Dec 2026 12:23:18 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.6</link>
+            <sparkle:version>212</sparkle:version>
+            <sparkle:shortVersionString>1.5.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Multi-Angle 3D Concepts & Dream Mode Morning Brief Modal:** Text-to-3D now generates fast `512×512` studio turnaround concepts across 1, 2 (Front + Back), or 4 (360°) locked-seed angles for richer neural 3D reconstruction, and **OHM Dream Mode** automatically saves daily `Morning Brief` notes into **Notebook** with a calm summary modal and 1-click jump to the full brief.
+- **Chat Live Artifacts, `@Folder` Local RAG & Transparent Memory Pills:** Run generated HTML and SVG artifacts live in 1 click directly from Chat replies, send replies straight to **OHM Stage**, pin any local `@Folder` for 100% offline multi-file RAG with `[file:L#]` citations, and inspect or edit active memories via transparent `"Used N mem"` pills under assistant messages.
+- **Image Studio 1-Click Apple Vision Cutout, Auto-Mask & Reference Modes:** Remove backgrounds in 1 click straight from the Image Studio hero dock on Apple Neural Engine, auto-mask foreground subjects or backgrounds for instant Inpainting, and switch dropped references between **Edit**, **Style DNA**, and **Subject Lock** modes.
+- **NotebookLM-Style Audio Overview, Live `/` Slash Commands & Instant PDF Importer:** Type `/` on any line in **Notebook** for instant blocks & local AI actions (`/summarize`, `/table`, `/diagram`, `/checklist`, `/image`, `/transcribe`, `/audio-overview`, `/import-pdf`), import PDFs/DOCX/Markdown with automatic `[[Wiki-Links]]`, and launch 2-host **Audio Overview** podcasts in 1 click.
+- **Private Browser Multi-Tab Research Mode & Page-to-Studio Actions:** Synthesize all open browser tabs locally into a cited Perplexity-style Research Brief in 1 click, clip any webpage straight to **Notebook** from the toolbar, and extract structured page tables directly to CSV.
+- **Universal `@` Mentions Across All Creative Studios:** Type `@` in Chat, Images, Video, Storyboards, Music, Voice, or 3D to pull in local Notes, recent Images, open Browser Tabs, Local Files, or pinned `@Folders` as live context.
+- **Expanded 15-Project OHM Stage Arcade & Examples Gallery:** Expanded **OHM Stage** with 60 FPS playable arcade games and interactive toys — including **Hyper Breakout**, **Cyber Pong Championship**, **Flappy Neon Drone**, **Asteroid Belt Survival**, **Orbital Laser Defense**, and **Neon Synth Pad** — alongside **Arcade Starfighter** and **Platformer Quest**.
+- **Expanded 115-Model Verified Local Catalog (Music, Voice, Speech Input & 3D):** Expanded OHM's built-in verified catalog to 115 local models — adding 3 new studio and mastering ACE-Step 1.5 Music tiers, 6 new neural Voice engines (Kokoro v1.1 with 103 voices, KittenTTS Mini, Supertonic 3, and broadcast-grade Piper narrators), 5 new Apple Metal Whisper Speech Input models, and 3 next-gen Apple Depth Pro 2 CoreML 3D relief models.
+- **Interactive Theorem Lab, Formal Systems & Visual Critic Controls:** Added live controls and 1-click Reset Defaults inside **OHM Frontier Mind Hub** for Shannon Entropy confidence, Conformal grounding guarantees, UCB1 model routing, Formal Grammar presets, Gödel prompt-injection fencing, and **OHM Visual Critic** studio auditing.
+- **OHM Spatial Lens (Live Interactive Image Warp & Optical FX):** Drop an interactive optical lens directly over any image in Image Studio or Private Library — drag to glide, resize the aperture, and adjust strength and angle in real time across 8 modes (Glass Lens, Vortex, Liquid Goo, Kaleido, Slit-Scan, Magnetic Dipole, Focus Bokeh, and Prism Optic), stack stamped warps, invert masks, save full-resolution copies, or send straight to Video Studio to animate.
+- **OHM 3D Cinema, Terrain & Sky Lab (Bryce, LightWave & 3ds Max Inspired):** Generate procedural fractal terrains, shape physical sky domes, volumetric fog, sun elevation, and infinite reflective water planes, direct shots with real-time depth-of-field bokeh, HDR bloom, filmic color grades, and Look-At target tracking, add GPU particle systems, and render multi-camera keyframed `.mp4` movies straight to Private Library or Video Studio.
+- **Pro-Tier OHM 3D Modeling, Shading, Caliper & Slicer Export:** Run positioned Boolean CSG (`Union`, `Subtract`, `Intersect`) across scene objects, extrude 3D text and beveled plaques directly into the scene, sculpt meshes in the viewport, inspect surfaces with Matcap and UV Checker shading, measure exact millimeter clearances with the 3D Caliper tool, export standards-compliant `.3MF` slicer assemblies, and render transparent 3D sprites straight into **OHM Stage**.
+- **Pro-Tier OHM Stage Authoring, Scene Manager & Audio:** Author with live canvas previews for glow, shadows, blur, blend modes, skew, mask clipping, and motion guide paths, transform with 8-point handles and magnetic sibling snapping, group layers into folders, manage multi-scene timelines and sky gradients, audition imported audio tracks live on the timeline, and export standalone HTML5 apps with native macOS saving.
+- **Hardware-Backed Local Provenance, Local Blind Arena & OHM Flow:** Sign creations on-device with Apple Silicon hardware provenance receipts, verify receipts offline anytime, compare installed local models head-to-head in **Local Blind Model Arena**, build visual cross-studio workflows in **OHM Flow**, and run 100% offline Watch-Folder Daemons.
+- **Persistent Air-Gap Lock, Live Benchmarks, 1-Click Local MLX QLoRA & Day-0 Hugging Face Search:** Lock OHM into strict offline mode from Settings, Command Palette, or the top bar, run live Apple Silicon benchmarks with shareable score cards, launch on-device Apple MLX QLoRA training from **Model Tuning Lab**, and browse day-0 Hugging Face models inside **Models Hub** with live memory-fit badges.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.6/OHM-1.5.6-macOS-arm64.dmg" length="121927083" type="application/octet-stream" sparkle:edSignature="zjO+FM3ualA2/MW+OMkFr1FaJH5WBW6nXSqmA4NZi9jXZFdAIccznSC7lto4rNP92SzFxKlwwcXx6BetpNQnDg=="/>
+        </item>
+        <item>
             <title>1.5.5</title>
             <pubDate>Sun, 20 Dec 2026 23:42:58 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.5</link>
@@ -236,25 +262,6 @@
 - **New OHM Stage Studio, Streamlined Studio Bar & Live Update Progress:** Introduced **OHM Stage** for building zero-plugin interactive HTML5 apps, animations, and games, streamlined the Studio bar, added live download progress for updates, added auto-discovered Photo AI Smart Albums, and strengthened zero-trace Private Browsing.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.4.22/OHM-1.4.22-macOS-arm64.dmg" length="121926591" type="application/octet-stream" sparkle:edSignature="2qaAnJhwf08qcomfwEghsCbLxt3iCyfOlr6J94SO2U5wmVAUGteiTsNLs5e14fbM+tBOFyGAvRA4z2MvidsKDA=="/>
-        </item>
-        <item>
-            <title>1.4.21</title>
-            <pubDate>Sun, 20 Dec 2026 13:13:28 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.4.21</link>
-            <sparkle:version>201</sparkle:version>
-            <sparkle:shortVersionString>1.4.21</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Stability, Memory Lifecycle & macOS HIG Polish:** Improved memory cleanup and shutdown reliability during local text generation, hardened Quick Ask and macOS Services window handling across Desktop Spaces, reorganized **OHM Frontier Mind Hub** into a cleaner macOS split-view, and refined toolbar consistency, Light Mode legibility, and small-screen layouts across **Models Hub**, **Model Tuning Lab**, and onboarding dialogs.
-- **Expanded 110-Model Verified Catalog, Apple MLX QLoRA & Native Full-Duplex Omni:** Expanded OHM's built-in verified catalog to 110 local models — including new multimodal Omni, reasoning, coding, and lightweight speculative draft models — alongside on-device Apple Silicon QLoRA training prep and native full-duplex voice and live-vision orchestration.
-- **OHM Theorem Lab & Formal Systems Suite:** Expanded **OHM Frontier Mind Hub** with applied reasoning and safety engines including entropy-guided compute, ultra-fast binary semantic search, calibrated grounding checks, smooth palette blending, adaptive model routing, strict structured-output grammars, bounded recursive refinement, prompt-injection quarantine, and bidirectional style controls.
-- **Built-In Hugging Face Search, 1-Click Local Benchmarks, Cross-Space Quick Ask & macOS Rewrite Service:** Browse day-0 Hugging Face models directly inside **Models Hub** with live Apple Silicon memory-fit badges (automatically disabled under Air-Gap Lock), run 1-click local benchmarks with shareable Mac Score Cards, view compact per-message speed telemetry, summon Quick Ask across Desktop Spaces, and right-click **"Rewrite Privately with OHM"** in any macOS app.
-- **Faster Speculative Decoding, High-Memory Video, Live Thermal Autopilot & Zero-Wait Onboarding:** Accelerated local text generation with synchronized speculative decoding, unlocked faster local video rendering on high-memory Macs, added a live **Thermal Autopilot** indicator to the top bar, enabled persistent Menu Bar Companion mode on window close, added disk-saved encrypted `.ohmcapsule` universe bundles, added Zero-Wait Onboarding while starter models download, and embedded local provenance into exported **OHM Stage** projects.
-- **OHM Frontier Mind Hub, OHM Director, Shared World Bible & Geometric Reasoning:** Introduced **OHM Frontier Mind Hub** (Hyperbolic Mind Map, Dream Mode Morning Briefs, Local Council debate, Activation Steering, Cross-Modal Synesthesia, Visual Critic, Visual DNA, and Multiverse Branching), **OHM Director** multi-studio creative briefs, **Shared World Bible `@Cast`**, deterministic on-device **Geometric Reasoning**, **Air-Gap Lock**, **Local MCP**, **Live Sketch Canvas**, and **Multi-Mac LAN Mesh**.
-- **Seamless Auto-Restart Updates & Unified Collapsible Sidebars:** Fixed automatic in-app update relaunch for smoother upgrades and unified collapsible left sidebars across every studio tool so collapsing a sidebar cleanly reclaims full workspace width.
-- **Drag-and-Drop Image-to-Video, Multi-Track Video Editor & Reorganized macOS Settings:** Drag and drop images straight onto **Video Studio** for Image-to-Video generation, assemble shots in the built-in **Multi-Track Video Editor**, enjoy varied image-cancel breakup animations, and navigate reorganized macOS grouped Settings across every screen size.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.4.21/OHM-1.4.21-macOS-arm64.dmg" length="121924301" type="application/octet-stream" sparkle:edSignature="sCg+nzuzIz8pdbbpk0JDO8kO7HJbhAC/5M07q8MMevx7kL2EV+GHLG5c9HVoqYswR4lhG2lJhlHjEdlCj/slDw=="/>
         </item>
     </channel>
 </rss>
