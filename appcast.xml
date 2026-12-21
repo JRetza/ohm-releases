@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.10</title>
+            <pubDate>Mon, 21 Dec 2026 17:03:47 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.10</link>
+            <sparkle:version>216</sparkle:version>
+            <sparkle:shortVersionString>1.5.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Meta Muse Glimmer 1.5 (30B · 1M Context · Vision) Support:** Added Meta's Apache 2.0 **Muse Glimmer 1.5 30B** (both 24 GB+ and 16 GB-ready tiers, now **117 verified local models**) with upgraded Apple Metal inference and multimodal tokenizer support.
+- **Pro-Tier Chat Superpowers (Cross-Model Verify, Redline Diff, Highlight-to-Ask, Client PDF Briefs & Polish Prompt):** Audit any Chat reply in 1 click with a second local model (**Verify**), inspect word-level contract and rewrite changes in the built-in **Redline Diff** viewer, highlight any sentence to **Explain Deeper** or **Fact-Check**, export single answers or full conversations as client-ready **PDF Briefs** with local provenance, polish rough drafts with 1-click **Polish Prompt**, and switch effortlessly between conversation branches.
+- **Instant Screenshot & Scanned-PDF Vision OCR, Multi-File Drop & Use-Case Model Advisor:** Dramatically accelerated local Apple Vision scanning for screenshots and scanned image-only PDFs with reading-order layout preservation, added multi-file Finder drag-and-drop (images, PDFs, Word docs, and code), persisted attachment memory across saved chat reloads, added large-document context expansion prompts, introduced a 100% local **Use-Case Model Advisor** in Chat, and expanded **Models Hub** to **12 role-based Starter Packs** (including **Legal & Document Pro**, **Software Engineer & Architect**, **Filmmaker & 3D Director**, **Music Producer**, **Medical & HIPAA-Safe Notes**, **Student & Exam Prep**, and **3D Printing & Maker Lab**).
+- **Reliable Notebook Inline Suggestions & Duplicate-Free Autosave:** Upgraded Notebook's inline AI ghost-text suggestions to work smoothly with reasoning models and mid-document editing, and tightened autosave coordination so switching studios never creates duplicate notes.
+- **Expanded macOS 12–14 Apple Silicon Launch Compatibility:** Strengthened native Apple Silicon startup reliability across macOS Monterey, Ventura, and Sonoma alongside macOS Sequoia and Tahoe.
+- **Multi-Angle 3D Concepts & Dream Mode Morning Brief Modal:** Text-to-3D generates fast studio turnaround concepts across 1, 2, or 4 locked-seed angles with smart per-example defaults, and **OHM Dream Mode** automatically saves daily `Morning Brief` notes into **Notebook** with a summary modal and 1-click jump to the full brief.
+- **Chat Live Artifacts, `@Folder` Local RAG & Image Studio 1-Click Cutout:** Run generated HTML and SVG artifacts live in 1 click from Chat replies, pin any local `@Folder` for 100% offline RAG with citations, remove image backgrounds in 1 click on Apple Neural Engine, and switch dropped references between **Edit**, **Style DNA**, and **Subject Lock** modes.
+- **NotebookLM-Style Audio Overview, Live `/` Slash Commands & Private Browser Multi-Tab Research:** Type `/` in **Notebook** for instant blocks & local AI actions, launch 2-host **Audio Overview** podcasts in 1 click, synthesize all open browser tabs into a cited Research Brief, and play 15 built-in 60 FPS projects in **OHM Stage**.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.10/OHM-1.5.10-macOS-arm64.dmg" length="122707107" type="application/octet-stream" sparkle:edSignature="L9KWZ0FWVnL2v+urMRfUkihk6DbVs56bGSZRXKCX/BJUjjVS0b+E0Rd76jWnfc7uApaYvLq5f1nnq0rEKIYXAg=="/>
+        </item>
+        <item>
             <title>1.5.9</title>
             <pubDate>Mon, 21 Dec 2026 16:05:56 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.9</link>
@@ -233,32 +252,6 @@
 - **Live Chat Canvas, Offline Audio Transcription, Broadcast Mic, Music Stem DAW & Finder Drag-Out:** Added an editable Split-Pane Canvas in Chat, offline mic and audio transcription in Notebook, live mic recording with Broadcast Studio cleanup in Voice Studio, a 36-genre Music Studio with 4-stem splitting, multi-track DAW mixing, chord detection, and a vinyl turntable deck, plus resizable persistent sidebars and native Drag-Out chips to Finder.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.1/OHM-1.5.1-macOS-arm64.dmg" length="121864276" type="application/octet-stream" sparkle:edSignature="Mj0SURag1PTX+h9CCM2fOM6ibLWSFqgrXa/gw4ivj7tg1IR0HRJlGSfwI3XBkKMFSGS+eyBtirqaPJ9j83QBBA=="/>
-        </item>
-        <item>
-            <title>1.5.0</title>
-            <pubDate>Sun, 20 Dec 2026 18:06:58 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.0</link>
-            <sparkle:version>206</sparkle:version>
-            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Hardware-Backed Local Provenance & Offline Receipt Verifier:** Sign creations on-device with Apple Silicon hardware provenance receipts, copy verifiable receipts directly from your Private Library, and verify receipts offline anytime.
-- **Local Blind Model Arena & Smart Auto-Routing:** Compare installed local models head-to-head in blind side-by-side matchups so OHM learns your preferences and automatically routes future prompts to your best local model.
-- **OHM Flow Visual Pipelines & Offline Background Daemons:** Build cross-studio creative workflows in **OHM Flow** (connecting Chat, Images, Video, Voice, Music, 3D, and Stage visually) and run 100% offline Watch-Folder Daemons and scheduled nightly **Dream Mode** sessions.
-- **Persistent Air-Gap Lock, Live Benchmarks & 1-Click Local Training:** Lock OHM into strict offline mode from Settings, the Command Palette, or the top bar, run live Apple Silicon benchmark passes with shareable score cards, import encrypted `.ohmcapsule` universe bundles in one click, and launch on-device Apple MLX QLoRA fine-tuning straight from **Model Tuning Lab**.
-- **Expanded 110-Model Verified Catalog & Native Full-Duplex Omni:** Expanded the built-in verified catalog to 110 local models — adding multimodal Omni, reasoning, coding, and lightweight speculative draft accelerators — alongside native full-duplex voice and live-vision orchestration.
-- **OHM Theorem Lab & Formal Systems Suite:** Expanded **OHM Frontier Mind Hub** with entropy-guided compute, ultra-fast binary semantic search, calibrated grounding checks, smooth palette blending, adaptive model routing, strict structured-output grammars, bounded recursive refinement, prompt-injection quarantine, and bidirectional style controls.
-- **Built-In Hugging Face Search, Cross-Space Quick Ask & macOS Rewrite Service:** Browse day-0 open models directly inside **Models Hub** with live Apple Silicon memory-fit badges, summon Quick Ask across Desktop Spaces and fullscreen apps, and right-click **"Rewrite Privately with OHM"** in any macOS app.
-- **Accelerated Speculative Decoding, High-Memory Video & Thermal Autopilot:** Sped up local text generation with synchronized speculative decoding, unlocked faster local video rendering on high-memory Macs, added a live **Thermal Autopilot** mode selector (`Turbo / Balanced / Whisper`) with built-in mode explanations, added persistent Menu Bar Companion mode, and added Zero-Wait Onboarding while starter models download.
-- **OHM Frontier Mind Hub, OHM Director, Shared World Bible & Geometric Reasoning:** Introduced **OHM Frontier Mind Hub** (Hyperbolic Mind Map, Dream Mode Morning Briefs, 3-Agent Local Council debate, Activation Steering, Cross-Modal Synesthesia, Visual Critic, 1-Drop Visual DNA, and Multiverse Branching), **OHM Director** multi-studio creative briefs, **Shared World Bible `@Cast`**, deterministic on-device **Geometric Reasoning**, **Local MCP**, **Live Sketch Canvas**, and **Multi-Mac LAN Mesh**.
-- **Drag-and-Drop Image-to-Video & Multi-Track Video Editor:** Drag and drop images straight onto **Video Studio** for Image-to-Video generation and assemble finished shots in the built-in **Multi-Track Video Editor** with clip trimming, splits, color looks, transitions, auto-ducked music, and captions.
-- **OHM Stage Creative Expansion & Examples Gallery:** Expanded **OHM Stage** with a 10-project playable Examples Gallery, multi-select marquee and group editing, drag-and-drop from Cast and Private Library, Pen/Bucket/Eyedropper drawing tools, 1-click AI Sprite & Scene Builders, PNG frame sequence export, and a dedicated **OHM Stage & Interactive** starter pack.
-- **OHM Stage Studio for Interactive HTML5 Apps & Games:** Introduced **OHM Stage** for building zero-plugin interactive HTML5 apps, animations, and games with a visual drawing rail, nested symbols, masks, motion guides, 2D camera, timeline Graph Editor, visual behaviors with arcade sound effects, local AI scripting, automatic voice lip-sync, and standalone HTML5 export.
-- **Auto-Discovered Photo Smart Albums, Live Update Progress & Zero-Trace Browser:** Added automatic AI Smart Album discovery in Personal Photos, live download progress for in-app updates, and zero-trace Private Browsing with automatic pop-up blocking and local "Listen to Page" reader mode.
-- **Resizable Persistent Sidebars, Drag-Out to Finder & Global Hidden Toggle:** Added resizable sidebars that remember your layout across tools, native Drag-Out chips to drop creations straight into Finder or creative apps, an Active Project quick-switcher, global `⌘⇧H` hidden-item toggling, and 1-click Model File Integrity verification.
-- **Live Chat Canvas, Offline Audio Transcription, Broadcast Mic & Music Stem DAW:** Added an editable Split-Pane Canvas in Chat, offline mic and audio transcription in Notebook, live mic recording with Broadcast Studio cleanup in Voice Studio, and a 36-genre Music Studio with 4-stem splitting, multi-track DAW mixing, chord detection, and a vinyl turntable deck.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.0/OHM-1.5.0-macOS-arm64.dmg" length="121732095" type="application/octet-stream" sparkle:edSignature="toRrVSX5TDgVrqrhT4DfsYMXZba7qmLqPmAkhVAe1c/9LipDKG22Xwtbku4buYNl2Xv7Iv+rVf8wlKttFginDw=="/>
         </item>
     </channel>
 </rss>
