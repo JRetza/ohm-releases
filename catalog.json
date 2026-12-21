@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T19:02:06Z",
+  "generated_at": "2026-12-21T04:00:48Z",
   "models": [
     {
       "id": "qwen2.5-3b-instruct-q4km",
@@ -15,6 +15,8 @@
       "min_ram_gb": 4.0,
       "direct_download": true,
       "released_at": "2024-09-19",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
     },
     {
@@ -30,6 +32,8 @@
       "min_ram_gb": 6.0,
       "direct_download": true,
       "released_at": "2025-03-12",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19"
     },
     {
@@ -45,6 +49,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-09-19",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423"
     },
     {
@@ -60,6 +66,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-07-23",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c"
     },
     {
@@ -75,6 +83,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-07-25",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "c4735f9efaba8eb2c30113291652e3ffe13bf940b675ed61f6be749608b4f266"
     },
     {
@@ -90,6 +100,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2025-04-29",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "120307ba529eb2439d6c430d94104dabd578497bc7bfe7e322b5d9933b449bd4"
     },
     {
@@ -106,6 +118,7 @@
       "direct_download": true,
       "released_at": "2026-03-01",
       "replaces_id": "qwen2.5-7b-instruct-q4km",
+      "min_app_version": null,
       "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
     },
     {
@@ -121,6 +134,8 @@
       "min_ram_gb": 14.0,
       "direct_download": true,
       "released_at": "2025-03-12",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "15b8fd9d8672cd4240c178c217ca781409291f34e353d2e913b29c7602ceb3ff"
     },
     {
@@ -136,6 +151,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2024-07-18",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "7c1a10d202d8788dbe5628dc962254d10654c853cae6aaeca0618f05490d4a46"
     },
     {
@@ -151,6 +168,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2024-09-19",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "e47ad95dad6ff848b431053b375adb5d39321290ea2c638682577dafca87c008"
     },
     {
@@ -167,6 +186,7 @@
       "direct_download": true,
       "released_at": "2025-04-29",
       "replaces_id": "qwen2.5-14b-instruct-q4km",
+      "min_app_version": null,
       "sha256": "5eaa0870bd81ed3b58a630a271234cfa604e43ffb3a19cd68e54a80dd9d52a66"
     },
     {
@@ -182,6 +202,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2025-01-20",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c"
     },
     {
@@ -197,6 +219,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2025-01-08",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "01e1f25b3e6931054c6c2227b06f4969828434eebc299e8e171f55dab6814485"
     },
     {
@@ -212,6 +236,8 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2025-03-17",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "6d670773c3908584349d41a5048d1472226b593c881fd394e8ac196c802e81e2"
     },
     {
@@ -228,6 +254,7 @@
       "direct_download": true,
       "released_at": "2025-06-20",
       "replaces_id": "mistral-small-3.1-24b-q4km",
+      "min_app_version": null,
       "sha256": "a3cc56310807ed0d145eaf9f018ccda9ae7ad8edb41ec870aa2454b0d4700b3c"
     },
     {
@@ -243,6 +270,8 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2025-03-12",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "f1b699659942c777bd3ec0bcb527d6ebf34ae14ca76e3af103d58d0c9cbdadee"
     },
     {
@@ -258,6 +287,8 @@
       "min_ram_gb": 28.0,
       "direct_download": true,
       "released_at": "2025-04-29",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "9f1a24700a339b09c06009b729b5c809e0b64c213b8af5b711b3dbdfd0c5ba48"
     },
     {
@@ -273,6 +304,8 @@
       "min_ram_gb": 32.0,
       "direct_download": true,
       "released_at": "2025-04-29",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "8df67573b2c23484e02ec7af295e39bed7ee774f3771d5fda2978265b59370e7"
     },
     {
@@ -288,6 +321,8 @@
       "min_ram_gb": 32.0,
       "direct_download": true,
       "released_at": "2025-01-20",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "ca171ca03554ee20cf67ad6b540610ae7eabb95af00c0abd36bb73542e140fb5"
     },
     {
@@ -303,6 +338,8 @@
       "min_ram_gb": 64.0,
       "direct_download": true,
       "released_at": "2024-12-06",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "d7f4f209208f984fe95af82d014171f9d05427029746b1ae08297f102a6ddee4"
     },
     {
@@ -318,6 +355,8 @@
       "min_ram_gb": 4.0,
       "direct_download": true,
       "released_at": "2025-03-12",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "12bf0fff8815d5f73a3c9b586bd8fee8e7b248c935de70dec367679873d0f29d"
     },
     {
@@ -333,6 +372,8 @@
       "min_ram_gb": 6.0,
       "direct_download": true,
       "released_at": "2025-04-29",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "72c5c3cb38fa32d5256e2fe30d03e7a64c6c79e668ad84057e3bd66e250b24fb"
     },
     {
@@ -348,6 +389,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-09-25",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff"
     },
     {
@@ -363,6 +406,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2025-04-29",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5"
     },
     {
@@ -378,6 +423,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2025-01-20",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "731ece8d06dc7eda6f6572997feb9ee1258db0784827e642909d9b565641937b"
     },
     {
@@ -393,6 +440,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2025-04-29",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c"
     },
     {
@@ -408,6 +457,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-09-25",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "432f310a77f4650a88d0fd59ecdd7cebed8d684bafea53cbff0473542964f0c3"
     },
     {
@@ -423,6 +474,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2025-06-26",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "43b489bb77a81bda85180e7c490d40ad7f1d5c2ce654c9b05e15e104bd3c777e"
     },
     {
@@ -438,6 +491,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2025-03-27",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "2fdcb8b6952eeb79beeaf2294651d46ae039d579c88cf7e702a0ef05f766f6a4"
     },
     {
@@ -453,6 +508,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2025-04-30",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "faf720745e20df40f52ee218be14c72b33070f7aacc508b3fbc61d47f32b4ffe"
     },
     {
@@ -468,6 +525,8 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2025-05-21",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "d98d8300f6907baf284ac8d81c190bf9390cd9e55a0d8dee93693da1cd4e656b"
     },
     {
@@ -483,6 +542,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2025-01-20",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "87bcba20b4846d8dadf753d3ff48f9285d131fc95e3e0e7e934d4f20bc896f5d"
     },
     {
@@ -498,6 +559,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-12-30",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "268390e07edd407ad93ea21a868b7ae995b5950e01cad0db9e1802ae5049d405"
     },
     {
@@ -513,6 +576,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2023-07-28",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "879db523c30d3b9017143d56705015e15a2cb5628762c11d086fed9538abd7fd"
     },
     {
@@ -528,7 +593,9 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2025-11-26",
-      "replaces_id": "sdxl-turbo-fp16"
+      "replaces_id": "sdxl-turbo-fp16",
+      "min_app_version": null,
+      "sha256": null
     },
     {
       "id": "sdxl-turbo-fp16",
@@ -543,6 +610,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2023-11-28",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "e869ac7d6942cb327d68d5ed83a40447aadf20e0c3358d98b2cc9e270db0da26"
     },
     {
@@ -558,6 +627,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2025-01-27",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "1d5b43ff75b6ab598502d4c779d2fbfa3dceca51c60c3b609640a60772333916"
     },
     {
@@ -573,6 +644,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2025-02-15",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "fd5e870b5bbce4bddeb64f4bb8e49c57f84ab793c0262a503f0123be435e667d"
     },
     {
@@ -588,6 +661,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2024-08-19",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "fabcadd9330dcc4f9702063428d40b9d4d07168d8acefc819b8d1d9db466b3ec"
     },
     {
@@ -603,6 +678,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2024-08-19",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "6a35a7855770ae9820a3c931d4964c3817b6d9e3c6f9c4dabb5b3a94e5643b80"
     },
     {
@@ -618,6 +695,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2024-02-01",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "4496b36d48bfd7cfe4e5dbce3485db567bcefa2bef7238d290dbd45612125083"
     },
     {
@@ -633,6 +712,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2024-02-23",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "c9e3e68f89b8e38689e1097d4be4573cf308de4e3fd044c64ca697bdb4aa8bca"
     },
     {
@@ -649,6 +730,7 @@
       "direct_download": true,
       "released_at": "2024-09-12",
       "replaces_id": "juggernaut-xl-v9",
+      "min_app_version": null,
       "sha256": "33e58e86686f6b386c526682b5da9228ead4f91d994abd4b053442dc5b42719e"
     },
     {
@@ -664,6 +746,7 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2026-04-01",
+      "replaces_id": null,
       "min_app_version": "1.0.19",
       "sha256": "9e91b24cd8727abee258d43ae256c2f374215e02ae73c2b066be07c813e86b77"
     },
@@ -680,6 +763,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2025-05-07",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "9ece21c3526a6985f564e589df99a1452ed8c3c10068a1d14553a8a2877e6d0b"
     },
     {
@@ -695,6 +780,8 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2024-08-10",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "34caf7f4fccf4456545d9628248a6f833b7c4f5ac4778edf3f4b912fb25da329"
     },
     {
@@ -709,7 +796,10 @@
       "size_gb": 9.3,
       "min_ram_gb": 16.0,
       "direct_download": true,
-      "released_at": "2026-02-15"
+      "released_at": "2026-02-15",
+      "replaces_id": null,
+      "min_app_version": null,
+      "sha256": null
     },
     {
       "id": "flux-schnell-bundle",
@@ -723,7 +813,10 @@
       "size_gb": 12.4,
       "min_ram_gb": 24.0,
       "direct_download": true,
-      "released_at": "2024-08-01"
+      "released_at": "2024-08-01",
+      "replaces_id": null,
+      "min_app_version": null,
+      "sha256": null
     },
     {
       "id": "flux-dev-bundle",
@@ -738,7 +831,9 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2024-08-01",
-      "min_app_version": "1.0.6"
+      "replaces_id": null,
+      "min_app_version": "1.0.6",
+      "sha256": null
     },
     {
       "id": "realistic-vision-6-sd15",
@@ -753,6 +848,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-01-15",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "c48bfd159cd7a6507b128685e963c398fa72399cefafaf603781df50ce836cc7"
     },
     {
@@ -768,6 +865,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2023-08-18",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "463d6a9fe8a4b56a4d69ef3692074c0617428dfd8e8f12f9efe3b1e9a71717ce"
     },
     {
@@ -783,6 +882,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2023-05-01",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "a54c944e4c04e9d9ca43468ef5b90ea0408bb6264829a4980de79a768df7179f"
     },
     {
@@ -798,6 +899,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2023-10-24",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "0bf1ce6b065a6b969ab02dc8e8fa21eb20ee189b10935c49ce68c77a7e432c1c"
     },
     {
@@ -813,6 +916,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2023-11-28",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "3f067a1b943cf162f2b8f8588f6cf5824bd5b4c7d1d88d87164b9ca123616549"
     },
     {
@@ -828,6 +933,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2023-07-26",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b"
     },
     {
@@ -843,6 +950,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2024-02-20",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "e0d996ee0013e79d9d3561f50fcafb9a17e3ff07b780358e3b66d67932c4d490"
     },
     {
@@ -858,6 +967,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2024-02-20",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "bcaa7dd6780974f000b17b5a6c63e6f867a75c51ffa85c67d6b196882c69b992"
     },
     {
@@ -873,6 +984,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2024-07-02",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "8f511b9fa98a98d20c745025633c638759f61e276d5cb33cc49fec500d5c3396"
     },
     {
@@ -888,6 +1001,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2024-06-10",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "c2e61f56f95c32768a2877d6f213f1f55cfb970e70968fe7ac007fe395afae4b"
     },
     {
@@ -903,6 +1018,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2024-09-20",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "3e15ba00387db678ab4a099f75771c4f5ac67fda9e7100a01d263eaf30145aa9"
     },
     {
@@ -918,6 +1035,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2024-03-19",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "e3c47aedb06418c6c331443cd89f2b3b3b34b7ed2102a3d4c4408a8d35aad6b0"
     },
     {
@@ -933,7 +1052,9 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2024-08-01",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "flux-schnell-studio-q8",
@@ -948,7 +1069,9 @@
       "min_ram_gb": 32.0,
       "direct_download": true,
       "released_at": "2024-08-01",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "flux-dev-studio-q8",
@@ -963,7 +1086,9 @@
       "min_ram_gb": 36.0,
       "direct_download": true,
       "released_at": "2024-08-01",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "z-image-turbo-q8",
@@ -978,7 +1103,9 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2025-11-26",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "ace-step-v15-turbo",
@@ -992,7 +1119,10 @@
       "size_gb": 3.1,
       "min_ram_gb": 8.0,
       "direct_download": true,
-      "released_at": "2026-01-15"
+      "released_at": "2026-01-15",
+      "replaces_id": null,
+      "min_app_version": null,
+      "sha256": null
     },
     {
       "id": "ace-step-v15-studio",
@@ -1007,7 +1137,9 @@
       "min_ram_gb": 12.0,
       "direct_download": true,
       "released_at": "2026-02-01",
-      "min_app_version": "1.0.6"
+      "replaces_id": null,
+      "min_app_version": "1.0.6",
+      "sha256": null
     },
     {
       "id": "ace-step-v15-xl-pro",
@@ -1022,7 +1154,60 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2026-02-20",
-      "min_app_version": "1.0.6"
+      "replaces_id": null,
+      "min_app_version": "1.0.6",
+      "sha256": null
+    },
+    {
+      "id": "ace-step-v15-sft-studio",
+      "display_name": "ACE-Step 1.5 SFT Fine-Tuned (1.7B LM + SFT Q8)",
+      "model_spec": "ACE-Step 1.5 SFT Q8_0 + 1.7B Composer LM (48kHz Metal)",
+      "subtitle": "Supervised fine-tuned diffusion transformer for cleaner vocal phrasing, tighter instrument separation & higher prompt adherence on 12–16 GB+ Macs.",
+      "kind": "music",
+      "hf_repo": "Serveurperso/ACE-Step-1.5-GGUF",
+      "filename": "acestep-v15-sft-studio",
+      "download_url": "bundle:acestep-v15-sft-studio",
+      "size_gb": 5.7,
+      "min_ram_gb": 12.0,
+      "direct_download": true,
+      "released_at": "2026-02-10",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": null
+    },
+    {
+      "id": "ace-step-v15-xl-base-pro",
+      "display_name": "ACE-Step 1.5 XL Base Creative (4B LM + XL Base Q6)",
+      "model_spec": "ACE-Step 1.5 XL Base Q6_K + 4B Composer LM (48kHz Metal)",
+      "subtitle": "Un-distilled 4B XL Base foundation checkpoint for maximum genre diversity, experimental arrangements & style-cover flexibility on 16–32 GB+ Macs.",
+      "kind": "music",
+      "hf_repo": "Serveurperso/ACE-Step-1.5-GGUF",
+      "filename": "acestep-v15-xl-base-pro",
+      "download_url": "bundle:acestep-v15-xl-base-pro",
+      "size_gb": 8.7,
+      "min_ram_gb": 16.0,
+      "direct_download": true,
+      "released_at": "2026-02-24",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": null
+    },
+    {
+      "id": "ace-step-v15-xl-sft-master",
+      "display_name": "ACE-Step 1.5 XL SFT Master (4B Q8 LM + XL SFT Q8)",
+      "model_spec": "ACE-Step 1.5 XL SFT Q8_0 + 4B Q8_0 Composer LM (48kHz Metal)",
+      "subtitle": "Highest-fidelity mastering-grade 4B Q8 composer + XL SFT synthesizer for studio vocals, lush acoustics & nuanced dynamics on 24–64 GB+ Macs.",
+      "kind": "music",
+      "hf_repo": "Serveurperso/ACE-Step-1.5-GGUF",
+      "filename": "acestep-v15-xl-sft-master",
+      "download_url": "bundle:acestep-v15-xl-sft-master",
+      "size_gb": 10.9,
+      "min_ram_gb": 24.0,
+      "direct_download": true,
+      "released_at": "2026-03-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": null
     },
     {
       "id": "kokoro-82m-onnx",
@@ -1037,6 +1222,8 @@
       "min_ram_gb": 4.0,
       "direct_download": true,
       "released_at": "2025-01-01",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "60703707bc05ccd48d60e1eb723f38b07d6e474795a0b6a588d7220400e0f7a4"
     },
     {
@@ -1052,8 +1239,111 @@
       "min_ram_gb": 4.0,
       "direct_download": true,
       "released_at": "2025-01-15",
+      "replaces_id": null,
       "min_app_version": "1.0.6",
       "sha256": "72c347230107ef8a31098ec4d468a605244beef5f1ed00db97efa13518800653"
+    },
+    {
+      "id": "kokoro-v11-onnx",
+      "display_name": "Kokoro v1.1 Multi-Lang Studio (103 Voices)",
+      "model_spec": "Kokoro-82M v1.1 FP32 • 24kHz Neural TTS (103 Studio Voices)",
+      "subtitle": "Upgraded Kokoro v1.1 with 103 expressive voices, smoother prosody, and richer English & bilingual narration (~365 MB).",
+      "kind": "voice",
+      "hf_repo": "hexgrad/Kokoro-82M-v1.1 (sherpa-onnx)",
+      "filename": "kokoro-multi-lang-v1_1.tar.bz2",
+      "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_1.tar.bz2",
+      "size_gb": 0.36,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2026-02-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "b78e1ac42b852e839cceaafbe88f66806bf5860992d1d7b9a3f2ad1198427aed"
+    },
+    {
+      "id": "kokoro-v11-int8-onnx",
+      "display_name": "Kokoro v1.1 Compact Fast (INT8 • 103 Voices)",
+      "model_spec": "Kokoro-82M v1.1 INT8 • 24kHz Neural TTS (103 Studio Voices)",
+      "subtitle": "Compact INT8 edition of Kokoro v1.1 with all 103 studio voices in just ~147 MB for instant offline speech on any Mac.",
+      "kind": "voice",
+      "hf_repo": "hexgrad/Kokoro-82M-v1.1 (sherpa-onnx)",
+      "filename": "kokoro-int8-multi-lang-v1_1.tar.bz2",
+      "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2",
+      "size_gb": 0.15,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2026-02-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "259c9c8bc906d6078e4e0570421885dabb68b539c2f970fcbb890a58eeaf3e9c"
+    },
+    {
+      "id": "kitten-mini-v08-onnx",
+      "display_name": "KittenTTS Mini v0.8 (Expressive Neural English)",
+      "model_spec": "KittenTTS Mini v0.8 • 24kHz Ultra-Light Neural TTS (8 Voices)",
+      "subtitle": "Ultra-fast ~68 MB 2026 neural speech engine with 8 crisp, expressive English studio voices and near-instant generation.",
+      "kind": "voice",
+      "hf_repo": "KittenML/KittenTTS (sherpa-onnx)",
+      "filename": "kitten-mini-en-v0_8.tar.bz2",
+      "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kitten-mini-en-v0_8.tar.bz2",
+      "size_gb": 0.07,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2026-04-15",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "518f9b130320f690d5b5476df77bde4215fca67773cda16710318e5081234b9d"
+    },
+    {
+      "id": "supertonic-3-tts-int8",
+      "display_name": "Supertonic 3 Neural TTS (Flow-Matching)",
+      "model_spec": "Supertonic 3 INT8 • Flow-Matching Studio Neural TTS",
+      "subtitle": "Next-gen 2026 flow-matching speech synthesis (~129 MB) delivering crisp studio diction, natural breath & blazing Apple Silicon speed.",
+      "kind": "voice",
+      "hf_repo": "Supertone/Supertonic-3 (sherpa-onnx)",
+      "filename": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2",
+      "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2",
+      "size_gb": 0.13,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2026-05-11",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427"
+    },
+    {
+      "id": "piper-ryan-high-onnx",
+      "display_name": "Piper Ryan High (Studio US Male Narrator)",
+      "model_spec": "VITS-Piper High • 22kHz Broadcast US Male Voice",
+      "subtitle": "Warm, authoritative broadcast-grade American male voice (~116 MB) ideal for documentaries, audiobooks & technical narration.",
+      "kind": "voice",
+      "hf_repo": "rhasspy/piper-voices (sherpa-onnx)",
+      "filename": "vits-piper-en_US-ryan-high.tar.bz2",
+      "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-ryan-high.tar.bz2",
+      "size_gb": 0.12,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2025-06-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "6a71edf4d308b9cb2eaeadc8d1f3c6bf96120ecb7fe52c29a2b6e139c59760ed"
+    },
+    {
+      "id": "piper-cori-high-onnx",
+      "display_name": "Piper Cori High (Studio UK Female Narrator)",
+      "model_spec": "VITS-Piper High • 22kHz Broadcast UK Female Voice",
+      "subtitle": "Natural, articulate British female studio voice (~116 MB) tailored for storytelling, podcasts & refined voiceovers.",
+      "kind": "voice",
+      "hf_repo": "rhasspy/piper-voices (sherpa-onnx)",
+      "filename": "vits-piper-en_GB-cori-high.tar.bz2",
+      "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_GB-cori-high.tar.bz2",
+      "size_gb": 0.12,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2025-06-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "42922f07738fcde2e49eed4e959635692f73b933de35a6b7c1010162ff566292"
     },
     {
       "id": "whisper-base-en-q5",
@@ -1068,6 +1358,8 @@
       "min_ram_gb": 2.0,
       "direct_download": true,
       "released_at": "2024-06-01",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "4baf70dd0d7c4247ba2b81fafd9c01005ac77c2f9ef064e00dcf195d0e2fdd2f"
     },
     {
@@ -1083,6 +1375,8 @@
       "min_ram_gb": 4.0,
       "direct_download": true,
       "released_at": "2024-06-01",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb"
     },
     {
@@ -1098,7 +1392,94 @@
       "min_ram_gb": 4.0,
       "direct_download": true,
       "released_at": "2024-10-01",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+    },
+    {
+      "id": "whisper-tiny-en-q5",
+      "display_name": "Whisper Tiny English (Ultra-Light 32 MB)",
+      "model_spec": "Whisper Tiny.en • GGML Q5_1 (Apple Metal STT)",
+      "subtitle": "Featherweight ~32 MB English dictation engine with sub-100ms latency for instant voice commands on any Mac.",
+      "kind": "stt",
+      "hf_repo": "ggerganov/whisper.cpp",
+      "filename": "ggml-tiny.en-q5_1.bin",
+      "download_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.en-q5_1.bin",
+      "size_gb": 0.03,
+      "min_ram_gb": 2.0,
+      "direct_download": true,
+      "released_at": "2024-06-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "c77c5766f1cef09b6b7d47f21b546cbddd4157886b3b5d6d4f709e91e66c7c2b"
+    },
+    {
+      "id": "whisper-medium-en-q5",
+      "display_name": "Whisper Medium English (Pro Dictation)",
+      "model_spec": "Whisper Medium.en • 769M GGML Q5_0 (Apple Metal STT)",
+      "subtitle": "Dedicated English-only 769M model with razor-sharp technical vocabulary, acronyms, and clean punctuation (~539 MB).",
+      "kind": "stt",
+      "hf_repo": "ggerganov/whisper.cpp",
+      "filename": "ggml-medium.en-q5_0.bin",
+      "download_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-medium.en-q5_0.bin",
+      "size_gb": 0.54,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2024-06-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+    },
+    {
+      "id": "whisper-medium-q5",
+      "display_name": "Whisper Medium Multilingual (99 Languages)",
+      "model_spec": "Whisper Medium • 769M GGML Q5_0 (99 Languages • Metal STT)",
+      "subtitle": "High-accuracy multilingual transcription for interviews, lectures, and podcasts across 99 languages (~539 MB).",
+      "kind": "stt",
+      "hf_repo": "ggerganov/whisper.cpp",
+      "filename": "ggml-medium-q5_0.bin",
+      "download_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-medium-q5_0.bin",
+      "size_gb": 0.54,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2024-06-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "19fea4b380c3a618ec4723c3eef2eb785ffba0d0538cf43f8f235e7b3b34220f"
+    },
+    {
+      "id": "whisper-large-v3-turbo-q8",
+      "display_name": "Whisper Large-v3 Turbo Q8 (Studio Precision)",
+      "model_spec": "Whisper Large-v3-Turbo • GGML Q8_0 (Apple Metal STT)",
+      "subtitle": "Near-lossless 8-bit Large-v3 Turbo delivering studio-grade accuracy on fast speech, accents, and domain jargon (~874 MB).",
+      "kind": "stt",
+      "hf_repo": "ggerganov/whisper.cpp",
+      "filename": "ggml-large-v3-turbo-q8_0.bin",
+      "download_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo-q8_0.bin",
+      "size_gb": 0.87,
+      "min_ram_gb": 6.0,
+      "direct_download": true,
+      "released_at": "2024-10-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "317eb69c11673c9de1e1f0d459b253999804ec71ac4c23c17ecf5fbe24e259a1"
+    },
+    {
+      "id": "whisper-large-v3-q5",
+      "display_name": "Whisper Large-v3 Full (Maximum Accuracy)",
+      "model_spec": "Whisper Large-v3 • 1.55B Full 32-Layer GGML Q5_0 (Metal STT)",
+      "subtitle": "Full 32-layer Whisper Large-v3 for maximum transcription fidelity in noisy rooms, heavy accents, and long-form audio (~1.08 GB).",
+      "kind": "stt",
+      "hf_repo": "ggerganov/whisper.cpp",
+      "filename": "ggml-large-v3-q5_0.bin",
+      "download_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-q5_0.bin",
+      "size_gb": 1.08,
+      "min_ram_gb": 6.0,
+      "direct_download": true,
+      "released_at": "2024-06-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": "d75795ecff3f83b5faa89d1900604ad8c780abd5739fae406de19f23ecd98ad1"
     },
     {
       "id": "wan2.1-t2v-1.3b",
@@ -1112,7 +1493,10 @@
       "size_gb": 6.3,
       "min_ram_gb": 12.0,
       "direct_download": true,
-      "released_at": "2025-02-25"
+      "released_at": "2025-02-25",
+      "replaces_id": null,
+      "min_app_version": null,
+      "sha256": null
     },
     {
       "id": "wan2.2-ti2v-5b",
@@ -1127,7 +1511,9 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2025-07-28",
-      "replaces_id": "wan2.1-t2v-1.3b"
+      "replaces_id": "wan2.1-t2v-1.3b",
+      "min_app_version": null,
+      "sha256": null
     },
     {
       "id": "wan2.1-t2v-14b-q4km",
@@ -1141,7 +1527,10 @@
       "size_gb": 13.1,
       "min_ram_gb": 24.0,
       "direct_download": true,
-      "released_at": "2025-02-25"
+      "released_at": "2025-02-25",
+      "replaces_id": null,
+      "min_app_version": null,
+      "sha256": null
     },
     {
       "id": "wan2.1-i2v-14b-q4km",
@@ -1156,7 +1545,9 @@
       "min_ram_gb": 28.0,
       "direct_download": true,
       "released_at": "2025-02-25",
-      "min_app_version": "1.0.6"
+      "replaces_id": null,
+      "min_app_version": "1.0.6",
+      "sha256": null
     },
     {
       "id": "wan2.2-ti2v-5b-q6k",
@@ -1171,7 +1562,9 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2025-07-28",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "wan2.2-ti2v-5b-q8",
@@ -1186,7 +1579,9 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2025-07-28",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "wan2.1-i2v-14b-720p-q4km",
@@ -1201,7 +1596,9 @@
       "min_ram_gb": 32.0,
       "direct_download": true,
       "released_at": "2025-02-25",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "wan2.1-flf2v-14b-720p-q4km",
@@ -1216,7 +1613,9 @@
       "min_ram_gb": 32.0,
       "direct_download": true,
       "released_at": "2025-04-17",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "wan2.1-t2v-14b-q8",
@@ -1231,7 +1630,9 @@
       "min_ram_gb": 36.0,
       "direct_download": true,
       "released_at": "2025-02-25",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "wan2.1-i2v-14b-480p-q8",
@@ -1246,7 +1647,9 @@
       "min_ram_gb": 48.0,
       "direct_download": true,
       "released_at": "2025-02-25",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "triposr-3d-fast",
@@ -1260,7 +1663,10 @@
       "size_gb": 3.1,
       "min_ram_gb": 8.0,
       "direct_download": true,
-      "released_at": "2024-03-04"
+      "released_at": "2024-03-04",
+      "replaces_id": null,
+      "min_app_version": null,
+      "sha256": null
     },
     {
       "id": "hunyuan3d-2mini-turbo",
@@ -1274,7 +1680,10 @@
       "size_gb": 2.75,
       "min_ram_gb": 12.0,
       "direct_download": true,
-      "released_at": "2025-03-18"
+      "released_at": "2025-03-18",
+      "replaces_id": null,
+      "min_app_version": null,
+      "sha256": null
     },
     {
       "id": "depth-anything-v2-small",
@@ -1288,7 +1697,10 @@
       "size_gb": 0.05,
       "min_ram_gb": 4.0,
       "direct_download": true,
-      "released_at": "2024-06-14"
+      "released_at": "2024-06-14",
+      "replaces_id": null,
+      "min_app_version": null,
+      "sha256": null
     },
     {
       "id": "depth-anything-v2-small-f32",
@@ -1303,7 +1715,9 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-06-14",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "depth-anything-v2-small-int8",
@@ -1318,7 +1732,9 @@
       "min_ram_gb": 4.0,
       "direct_download": true,
       "released_at": "2024-06-14",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
     },
     {
       "id": "depth-anything-v1-small",
@@ -1333,7 +1749,60 @@
       "min_ram_gb": 4.0,
       "direct_download": true,
       "released_at": "2024-01-22",
-      "min_app_version": "1.4.3"
+      "replaces_id": null,
+      "min_app_version": "1.4.3",
+      "sha256": null
+    },
+    {
+      "id": "apple-depth-pro2-small",
+      "display_name": "Apple Depth Pro 2 Small (ANE Metric 3D)",
+      "model_spec": "Apple DepthPro2-S • CoreML W4 (Apple Neural Engine)",
+      "subtitle": "Next-gen Apple metric depth model with razor-sharp edge boundaries for hair, fabric & crisp photo-to-3D relief (~53 MB).",
+      "kind": "3d",
+      "hf_repo": "apple/DepthPro2-coreml",
+      "filename": "apple-depth-pro2-small-bundle",
+      "download_url": "bundle:apple-depth-pro2-small",
+      "size_gb": 0.05,
+      "min_ram_gb": 4.0,
+      "direct_download": true,
+      "released_at": "2026-04-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": null
+    },
+    {
+      "id": "apple-depth-pro2-base",
+      "display_name": "Apple Depth Pro 2 Base (Studio Sculpt)",
+      "model_spec": "Apple DepthPro2-B • CoreML W4 (Apple Neural Engine)",
+      "subtitle": "Studio-tier Apple Depth Pro 2 Base for deep architectural relief, portraits, and product 3D sculpting (~197 MB).",
+      "kind": "3d",
+      "hf_repo": "apple/DepthPro2-coreml",
+      "filename": "apple-depth-pro2-base-bundle",
+      "download_url": "bundle:apple-depth-pro2-base",
+      "size_gb": 0.2,
+      "min_ram_gb": 8.0,
+      "direct_download": true,
+      "released_at": "2026-04-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": null
+    },
+    {
+      "id": "apple-depth-pro2-large",
+      "display_name": "Apple Depth Pro 2 Large (Cinema Flagship)",
+      "model_spec": "Apple DepthPro2-L • CoreML W4 (Apple Neural Engine)",
+      "subtitle": "Flagship high-resolution Apple metric depth model for ultra-detailed multi-layer 3D relief and film-grade depth maps (~933 MB).",
+      "kind": "3d",
+      "hf_repo": "apple/DepthPro2-coreml",
+      "filename": "apple-depth-pro2-large-bundle",
+      "download_url": "bundle:apple-depth-pro2-large",
+      "size_gb": 0.93,
+      "min_ram_gb": 12.0,
+      "direct_download": true,
+      "released_at": "2026-04-01",
+      "replaces_id": null,
+      "min_app_version": "1.5.2",
+      "sha256": null
     },
     {
       "id": "nemotron-3-nano-4b-q4km",
@@ -1348,6 +1817,8 @@
       "min_ram_gb": 6.0,
       "direct_download": true,
       "released_at": "2026-01-10",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "e515c9ceb10ae503db22a201fade92167f757510d1247a65987f8b6ae9e296e7"
     },
     {
@@ -1363,6 +1834,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-11-12",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c"
     },
     {
@@ -1378,6 +1851,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2024-11-12",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "2946d28c9e1bb2bcae6d42e8678863a31775df6f740315c7d7e6d6b6411f5937"
     },
     {
@@ -1393,6 +1868,8 @@
       "min_ram_gb": 16.0,
       "direct_download": true,
       "released_at": "2024-06-17",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "603bd3f8a0281d16571da7c08bd661ee17ff0d1be6fcbd1b42242da257ef0bb8"
     },
     {
@@ -1408,6 +1885,8 @@
       "min_ram_gb": 24.0,
       "direct_download": true,
       "released_at": "2025-07-10",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "5578b1cd0733b496cdb2d309d9a275de2ea31681793c8f05f70f3adfa65a26c4"
     },
     {
@@ -1424,6 +1903,7 @@
       "direct_download": true,
       "released_at": "2025-07-31",
       "replaces_id": "qwen2.5-coder-14b-q4km",
+      "min_app_version": null,
       "sha256": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad"
     },
     {
@@ -1439,6 +1919,8 @@
       "min_ram_gb": 32.0,
       "direct_download": true,
       "released_at": "2024-11-12",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "8e2fd78ff55e7cdf577fda257bac2776feb7d73d922613caf35468073807e815"
     },
     {
@@ -1454,6 +1936,8 @@
       "min_ram_gb": 36.0,
       "direct_download": true,
       "released_at": "2026-03-15",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "b520a8992e94c4d61e6a0833edffc499a46f42522df446c290d75dc5787a9158"
     },
     {
@@ -1469,6 +1953,8 @@
       "min_ram_gb": 8.0,
       "direct_download": true,
       "released_at": "2024-11-12",
+      "replaces_id": null,
+      "min_app_version": null,
       "sha256": "3da3afe6cf5c674ac195803ea0dd6fee7e1c228c2105c1ce8c66890d1d4ab460"
     }
   ]
