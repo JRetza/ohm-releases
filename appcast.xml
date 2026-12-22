@@ -3,6 +3,33 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.18</title>
+            <pubDate>Mon, 21 Dec 2026 22:26:07 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.18</link>
+            <sparkle:version>224</sparkle:version>
+            <sparkle:shortVersionString>1.5.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Context-Aware PAL Advisor & Optional Hide PAL Setting:** **PAL** now quietly watches which studio you're working in and surfaces tailored, manual-grounded tips, live vault nudges, and 1-click **"Ask PAL About This Tool"** inside **PAL Hub** — and if you prefer a minimal workspace without PAL, you can hide PAL everywhere from **Settings → General → Workspace & Hints**.
+- **Meet PAL Everywhere (Personal · Autonomous · Local):** Access **PAL** from the top bar on every screen, inside Chat, or via Command Palette — featuring a spacious 3-tab Mission Control (live active status, recent PAL jobs feed, multi-studio Goal Auto-Planner, and offline Vault Gardener, Creative Director & Library Triage agents), a built-in **How to Use PAL** guide, and 1-click local **MCP** setup for external AI tools.
+- **Cross-Tool Local Learning:** OHM privately learns your recurring creative styles, preferences, and habits on-device across every studio — not just Chat.
+- **Cross-Studio Pro Upgrades:** Added a live **Vault Knowledge Graph** and **All Vault Tasks** rollup in Notebook, offline **Listen to Page** narration in Private Browser, **Broadcast Check** in Voice Studio, BPM-locked **Cue Sheets** in Music Studio, **Web & iPhone AR** embeds in 3D Studio, and a **Unified Memory Stack Planner** in Models Hub.
+- **External Apple Photo Libraries Importer & Archive Mode:** Open archived Apple Photo Libraries from external drives to browse zero-copy or import selected or all photos directly into your active Apple Photos Library.
+- **Silent Idle Auto-Update & Seamless Workspace Resume:** Leave OHM open and step away — when nothing is rendering or downloading, OHM automatically installs verified updates in the background and relaunches right back to where you left off.
+- **Video, Voice, Music, Image, Storyboard & 3D Pro Exports:** Added timed subtitle export in Video Studio, Podcast Show Notes in Voice Studio, ChordPro Lead Sheets in Music Studio, Before/After split-curtain comparison in Image Studio, Shot List & Continuity tools in Storyboard, 3D Print cost/time preflight estimates, and responsive HTML5 embeds in OHM Stage.
+- **Private Browser Pro Upgrades:** Added Force Dark Mode (keeping photos and videos true-color), 1-click Distraction Eraser, Offline Reading List to Notebook, Multi-Tab Research Mode, and native printing.
+- **Touch ID Vault Lock, Live Air-Gap Proof, Signature Recipes & Portable Project Bundles:** Lock private workspaces behind Touch ID / Apple Watch, verify zero outbound network traffic live inside OHM, launch built-in cross-studio Signature Recipes, and archive or move workspaces between Macs as portable bundles.
+- **Screen-Region OCR, Live Meeting Capture & Chat/Notebook Superpowers:** Capture any screen region for instant local Vision OCR, record live local meetings in Notebook, lock Chat replies to structured formats (JSON, tables, briefs, checklists), compact long threads locally, audit replies with Cross-Model Verify & Redline Diff, read attached documents side-by-side, and study Notebook vaults with Mind Maps, Flashcards, and Quizzes.
+- **Meta Muse Glimmer 1.5, 117 Verified Local Models & 12 Role-Based Starter Packs:** Added Meta's Muse Glimmer 1.5 30B (1M context · Vision), expanded the built-in verified catalog to 117 local models across Chat, Coding, Images, Video, 3D, Voice, Speech, and 48kHz Music, and added 12 role-based Starter Packs plus a local Use-Case Model Advisor.
+- **Apple Silicon Efficiency, Always-Alive Ambient Motion & Workspace Polish:** Delivered smoother zero-jank Chat streaming, unlocked 64K local Chat context on high-memory Macs, randomized organic ambient grid waves that stay smoothly animated at all times, added permanent hide for recent shortcut pills, and expanded macOS 12–14 Apple Silicon launch compatibility.
+- **Chat Live Artifacts, Local Folder RAG & 1-Click Image Cutout:** Run generated HTML and SVG artifacts live in 1 click from Chat replies, pin local folders for offline RAG with citations, remove image backgrounds in 1 click on Apple Neural Engine, and switch dropped references between Edit, Style DNA, and Subject Lock.
+- **OHM Spatial Lens & 3D Cinema, Terrain & Sky Lab:** Added the live interactive **OHM Spatial Lens** optical warp tool in Image Studio and Private Library, plus procedural fractal terrains, physical sky domes, volumetric fog, reflective water, Boolean CSG, sculpting, 3D Caliper, and slicer export in 3D Studio.
+- **Hardware Provenance, Local Blind Arena, OHM Flow & Air-Gap Lock:** Sign creations on-device with verifiable Apple Silicon provenance receipts, compare local models anonymously in **Local Blind Arena**, build visual cross-studio pipelines in **OHM Flow**, lock OHM into persistent **Air-Gap Lock**, and run live Apple Silicon benchmarks.
+- **OHM Stage Arcade & Frontier Mind Hub:** Expanded **OHM Stage** with 15 playable 60 FPS interactive projects, multi-scene timelines, and voice lip-sync, alongside **OHM Frontier Mind Hub**, **OHM Theorem Lab**, **Dream Mode Morning Briefs**, built-in Hugging Face search, Thermal Autopilot, and system-wide macOS Rewrite Services.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.18/OHM-1.5.18-macOS-arm64.dmg" length="122720136" type="application/octet-stream" sparkle:edSignature="sMkRvJ+fUDyv3pgQHsq/Dz9s3sJvZ0k8qaRxAODKZa7tpIfOL0F5zSn2dirqunAoDpCYoYW5D8xt72YyRqv7Ag=="/>
+        </item>
+        <item>
             <title>1.5.17</title>
             <pubDate>Mon, 21 Dec 2026 21:56:02 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.17</link>
@@ -214,27 +241,6 @@
 - **NotebookLM-Style Audio Overview, Live `/` Slash Commands & Private Browser Multi-Tab Research:** Type `/` in **Notebook** for instant blocks & local AI actions, launch 2-host **Audio Overview** podcasts in 1 click, and synthesize all open browser tabs locally into a cited Research Brief.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.9/OHM-1.5.9-macOS-arm64.dmg" length="122014288" type="application/octet-stream" sparkle:edSignature="Akn2b1ubf/M8rTzAS1wM06PC2pK4/QUNmpoYKc/57nOdIw0TjgcFXcgEuMpnKORTXtTnmg7vWN8fUB/s41YtDg=="/>
-        </item>
-        <item>
-            <title>1.5.8</title>
-            <pubDate>Mon, 21 Dec 2026 15:04:20 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.8</link>
-            <sparkle:version>214</sparkle:version>
-            <sparkle:shortVersionString>1.5.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Pro-Tier Chat Superpowers (Cross-Model Verify, Redline Diff, Highlight-to-Ask, Client PDF Briefs & Branch Switcher):** Audit any Chat reply in 1 click with a second local model (**Verify**), inspect word-level contract/rewrite changes in the built-in **Redline Diff** viewer, highlight any sentence to **Explain Deeper** or **Fact-Check**, export client-ready **PDF Briefs** with local Apple Silicon provenance, and switch seamlessly between conversation branches.
-- **Instant Screenshot & Scanned-PDF Vision OCR, Multi-File Drop & Use-Case Model Advisor:** Dramatically accelerated local Apple Vision scanning for screenshots and image-only/scanned PDFs with layout-aware reading order, added multi-file Finder drag-and-drop (images, PDFs, Word docs & code), persisted attachment memory across saved chat reloads, added large-document context expansion guards, introduced a 100% local **Use-Case Model Advisor** in Chat, and expanded **Models Hub** to **12 role-based Starter Packs** (including **Legal & Document Pro**, **Software Engineer & Architect**, **Filmmaker & 3D Director**, **Music Producer**, **Medical & HIPAA-Safe Notes**, **Student & Exam Prep**, and **3D Printing & Maker Lab**).
-- **Expanded macOS 12–14 Apple Silicon Launch Compatibility:** Strengthened native Apple Silicon startup reliability across macOS Monterey, Ventura, and Sonoma alongside macOS Sequoia and Tahoe.
-- **Multi-Angle 3D Concepts & Dream Mode Morning Brief Modal:** Text-to-3D now generates fast studio turnaround concepts across 1, 2, or 4 locked-seed angles with smart per-example defaults, and **OHM Dream Mode** automatically saves daily `Morning Brief` notes into **Notebook** with a calm summary modal and 1-click jump to the full brief.
-- **Chat Live Artifacts, `@Folder` Local RAG & Transparent Memory Pills:** Run generated HTML and SVG artifacts live in 1 click directly from Chat replies, send replies straight to **OHM Stage**, pin any local `@Folder` for 100% offline multi-file RAG with file citations, and inspect or edit active memories via transparent `"Used N mem"` pills under assistant messages.
-- **Image Studio 1-Click Apple Vision Cutout, Auto-Mask & Reference Modes:** Remove backgrounds in 1 click straight from the Image Studio hero dock on Apple Neural Engine, auto-mask foreground subjects or backgrounds for instant Inpainting, and switch dropped references between **Edit**, **Style DNA**, and **Subject Lock** modes.
-- **NotebookLM-Style Audio Overview, Live `/` Slash Commands & Instant PDF Importer:** Type `/` on any line in **Notebook** for instant blocks & local AI actions, import PDFs/DOCX/Markdown with automatic `[[Wiki-Links]]`, and launch 2-host **Audio Overview** podcasts in 1 click.
-- **Private Browser Multi-Tab Research Mode & Page-to-Studio Actions:** Synthesize all open browser tabs locally into a cited Research Brief in 1 click, clip any webpage straight to **Notebook** from the toolbar, and extract structured page tables directly to CSV.
-- **Universal `@` Mentions & Expanded 15-Project OHM Stage Arcade:** Type `@` across all creative studios to pull in local Notes, Images, Browser Tabs, Files, or `@Folders`, and play 15 built-in 60 FPS interactive projects and arcade games in **OHM Stage**.
-- **Expanded 115-Model Verified Local Catalog & OHM Spatial Lens:** Expanded the built-in catalog to 115 verified local models across Chat, Music, Voice, Speech Input, and 3D, alongside the live floating **OHM Spatial Lens** optical warp tool and **OHM 3D Cinema, Terrain & Sky Lab**.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.8/OHM-1.5.8-macOS-arm64.dmg" length="122014634" type="application/octet-stream" sparkle:edSignature="eh7L4khR5tuQeFfFGk6YNKw4fznUuPhmzXST+GpfOnoWcsbOHKl/vc42AaN3H7XMpckbxOam0EuZSF3cWbvlDA=="/>
         </item>
     </channel>
 </rss>
