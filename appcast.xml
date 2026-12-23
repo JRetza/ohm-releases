@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.30</title>
+            <pubDate>Wed, 23 Dec 2026 10:39:54 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.30</link>
+            <sparkle:version>236</sparkle:version>
+            <sparkle:shortVersionString>1.5.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Interactive Chat Smart Auto-Router, Headless Local Server & Expanded Developer APIs:** Toggle **Auto** directly in Chat to automatically route every prompt to your best installed local model for coding, vision, reasoning, or fast replies — alongside headless local CLI serving, strict JSON schema structured outputs, expanded Ollama compatibility (including vision and custom Modelfile creation), neural embeddings, and Finder drag-and-drop model import.
+- **Photo Develop Pro Grading (3D `.cube` LUTs, AI Subject/Background Masks, Film Grain, Camera Calibration & Live Metal Preview):** Grade RAW and JPEG photos locally with GPU-accelerated 3D `.cube` LUTs, Apple Vision Subject and Background exposure masking, organic film grain, RGB primary Camera Calibration, live Metal GPU preview, Undo/Redo edit history, selective Copy/Paste and Batch-Sync, 4-up Survey culling (`N`), and a floating EXIF Loupe HUD (`I`).
+- **PAL Autonomous Local Tools, Persistent MCP Servers & Live Watch-Folders:** Connect and persist local MCP servers for live tool execution in Chat, let PAL read/write local files (with unified diff previews and 1-click rollback), run user-approved local terminal commands, interact with Private Browser pages, and run automatic background Watch-Folder automations.
+- **Notebook Kanban Board, Word (`.docx`) Export & Recursive Obsidian Vault Sync:** Organize notes visually in an interactive frontmatter Kanban Board (`To Do`, `In Progress`, `Done`), export notes natively to Microsoft Word (`.docx`), and sync nested Obsidian / Markdown vault folders seamlessly.
+- **Music Audio-to-MIDI & Master Bus Dynamics, Voice Cross-Talk & Transcript Cleanup, and Stage Multi-Format Export:** Export real transcribed MIDI notes from audio stems with studio master-bus dynamics in Music Studio; blend natural two-host podcast cross-talk, extract word-level transcript timestamps, and strip spoken fillers in 1 click in Voice Studio; and animate live 2-Bone IK limbs with 1-click **MP4 (with audio) + Animated GIF + Lottie JSON + PNG** exports in OHM Stage.
+- **Creative Library Smart Folders, Nested Tag Trees & Video Bookmarks:** Create persistent multi-condition Smart Folders with live sidebar counts, browse hierarchical parent/child tag trees, switch to a Portrait/Masonry grid layout, hover-scrub video cards, and save timestamped video frame bookmarks.
+- **Simple Dual Starter Choice, Notebook Rich Media & Biometric Vault Lock:** Pick **Fast & Light** or **Pro & Heavyweight** starter models matched to your Mac's Unified Memory, drag-and-drop or `⌘V`-paste rich media straight into Notebook notes, and lock private workspaces behind Touch ID, Face ID, or Apple Watch (`⌘⌃L`).
+- **Unified Project Board, Apple MLX Fast-Path & 117 Verified Local Models:** Manage every studio asset in one Unified Project Board, stream Apple MLX alongside `llama.cpp`, explore 117 verified local models with external SSD storage, and stay current with silent idle auto-updates.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.30/OHM-1.5.30-macOS-arm64.dmg" length="127684989" type="application/octet-stream" sparkle:edSignature="iZrqKFPj9HBCq+M/tIZrlGqnUuLwzTQEZJVlnDaNDPI2pqu5ET1IUZ6CQvNLtOE+LHJ6avyXxE344IAuQI6aCw=="/>
+        </item>
+        <item>
             <title>1.5.29</title>
             <pubDate>Wed, 23 Dec 2026 08:03:34 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.29</link>
@@ -205,26 +224,6 @@
 - **Cross-Tool Local Learning, External Apple Photos Importer & Silent Idle Auto-Update:** OHM privately learns your creative styles across every studio, opens archived Apple Photo Libraries from external drives, and automatically installs verified updates in the background with seamless workspace resume when idle.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.21/OHM-1.5.21-macOS-arm64.dmg" length="122761902" type="application/octet-stream" sparkle:edSignature="A2nwcdGN9V8KIsaV779WzmViz99X1c0Jg/Q08FKUvNXxiP/Y4Yf2+SrvHApM2/9qdCG1bK+577kVUo3ecd2fCQ=="/>
-        </item>
-        <item>
-            <title>1.5.20</title>
-            <pubDate>Mon, 21 Dec 2026 23:46:57 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.20</link>
-            <sparkle:version>226</sparkle:version>
-            <sparkle:shortVersionString>1.5.20</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Native Apple MLX Inference Fast-Path & Model Importer:** Automatically detects local Apple MLX runtimes and 4-bit/8-bit MLX model folders (with 1-click **Import Apple MLX Model** in Models Hub) to stream tokens natively on Apple Silicon Unified Memory alongside `llama.cpp` Metal.
-- **Universal `⌥Space` PAL Drop Bar & 1-Click File Picker:** Paste any local file path or web URL — or click the built-in file picker inside Quick Ask (`⌥Space`) — and **PAL** immediately presents the top 3 native studio actions across Chat, Notebook, Browser, Video, 3D, Voice, and Music.
-- **Proactive Whisper-Quiet PAL Next-Step Chips:** Right after an Image, 3D mesh, Voiceover, 48kHz Music track, or Video finishes, PAL surfaces a calm, dismissible 1-click next-step strip (e.g., *Animate in Video · Sculpt 3D Mesh · Expand to Storyboard*) — fully respecting your **Show PAL** setting.
-- **Unified Project Board ("Creative Production Mode"):** Click your Active Project pill or open **Project Board** from `⌘K` to view, filter, and launch every Chat, Note, Image, Storyboard, 3D mesh, Video, Voice, Music, and Stage asset in one unified project dashboard, with 1-click **Ask PAL About Project** and **Export `.ohm` Bundle**.
-- **Context-Aware PAL Advisor & Optional Hide PAL Setting:** **PAL** watches which studio you're working in to surface tailored, manual-grounded tips and vault nudges inside **PAL Hub**, and can be hidden completely anytime from **Settings → General → Workspace & Hints**.
-- **Meet PAL Everywhere (Personal · Autonomous · Local):** Access **PAL** from the top bar on every screen, inside Chat, or via Command Palette — featuring a spacious 3-tab Mission Control (live active status, recent PAL jobs feed, multi-studio Goal Auto-Planner, and offline Vault Gardener, Creative Director & Library Triage agents), a built-in **How to Use PAL** guide, and 1-click local **MCP** setup for external AI tools.
-- **Cross-Tool Local Learning & Cross-Studio Pro Upgrades:** OHM privately learns your creative styles across every studio and adds a live **Vault Knowledge Graph**, **All Vault Tasks**, offline **Listen to Page** narration in Private Browser, **Broadcast Check** in Voice Studio, BPM-locked **Cue Sheets** in Music Studio, **Web & iPhone AR** embeds in 3D Studio, and a **Unified Memory Stack Planner** in Models Hub.
-- **External Apple Photo Libraries Importer & Silent Idle Auto-Update:** Open archived Apple Photo Libraries from external drives (browse zero-copy or import into Active Photos), and enjoy automatic background updates with seamless workspace resume whenever OHM is idle.
-- **Media, Browser, Chat & Notebook Superpowers + Stability Polish:** Includes Touch ID Vault Lock, Live In-App Air-Gap Proof, Screen-Region OCR, Cross-Model Verify, Redline Diff, Output Format Lock, Study Suite, Force Dark Mode & Distraction Eraser in Private Browser, Meta Muse Glimmer 1.5 (117 verified local models), smoother Quick Look lightbox dismissal, zero-overflow narrow top-bar navigation, and non-interrupting Dream Mode briefs.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.20/OHM-1.5.20-macOS-arm64.dmg" length="122760896" type="application/octet-stream" sparkle:edSignature="U8rj8AjCiYdY6oUCL75p63UxSwbZSZmncPmjfZ5BsZqRdaUrgKY0RTEDhH65O8p0lvEu7jl1xgpOJtWZAc85Dw=="/>
         </item>
     </channel>
 </rss>
