@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.31</title>
+            <pubDate>Wed, 23 Dec 2026 12:13:10 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.31</link>
+            <sparkle:version>237</sparkle:version>
+            <sparkle:shortVersionString>1.5.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Streaming Tool Calling, Cached Neural Embeddings & Expanded Headless CLI:** External coding assistants and local apps now stream structured tool calls cleanly across OpenAI and Anthropic-compatible endpoints, compute fast cached local neural embeddings, upload audio via standard multipart transcription, and run multi-threaded streaming local inference headlessly through the `ohm` CLI.
+- **Photo Develop Pro Grading, True 16-Bit TIFF & Batch Export:** Grade RAW and JPEG photos locally with per-channel HSL isolation, luminance-separated split toning, patch-based spot healing, sensor-level RAW noise reduction, auto-refreshing live Metal GPU preview, 3D `.cube` LUTs, Apple Vision Subject and Background masking, film grain, RGB Camera Calibration, selective Copy/Paste and Batch-Sync with 1-click batch JPEG export, and true 16-bit TIFF output.
+- **PAL Autonomous Local Coding & Persistent MCP Workflows:** Let PAL make surgical file edits with unified diff previews and 1-click rollback, connect multiple persistent local MCP servers with automatically cached tool schemas, run user-approved terminal commands, interact with Private Browser pages, and run automatic background Watch-Folder automations.
+- **Music Stem DAW BPM Warping & Piano Roll Quantize, Voice Cross-Talk & Segment Caching, and Video NLE Cross-Dissolves:** Time-stretch audio stems smoothly with per-track BPM Warp, quantize transcribed Piano Roll notes to 1/16 and export MIDI directly, render stereo bounces through master-bus dynamics, blend overlapping two-host podcast cross-talk with instant per-segment synthesis caching in Voice Studio, and export smooth multi-track Video NLE cross-dissolves and transitions.
+- **OHM Stage Multi-Format Export & Full Canvas Fidelity:** Animate connected limbs with live 2-Bone IK rigs and export standalone HTML5 apps alongside 1-click Desktop bundles containing full-fidelity PNG frames (preserving blend modes, gradients, strokes, and sprite-sheet animations), vector-backed Lottie JSON, audio-muxed H.264 MP4, and animated GIFs.
+- **Creative Library Smart Folders, Portable `.ohmlib` Bundles & Obsidian Vault Sync:** Build multi-rule AND/OR Smart Folders across ratings, types, tags, and keywords, filter the full library by dominant color palette, import portable `.ohmlib` bundles with bundled media and annotation pins intact, organize Notebook notes on an interactive frontmatter Kanban Board with Word (`.docx`) export, and sync Obsidian / Markdown vaults while preserving YAML frontmatter.
+- **Private Browser Custom Ad-Block & Web Inspector, plus 3D Studio Multi-Channel PBR Maps:** Manage persistent custom ad-block domains, inspect local and live pages with native Web Inspector support, isolate browsing cookies per Space, and bind full multi-channel PBR texture maps (albedo, normal, roughness, metallic, and ambient occlusion) in 3D Studio.
+- **Simple Dual Starter Choice, Biometric Vault Lock, Unified Project Board & 117 Local Models:** Pick **Fast & Light** or **Pro & Heavyweight** starter models matched to your Mac's Unified Memory, drag-and-drop or `⌘V`-paste rich media into Notebook, lock private workspaces behind Touch ID / Face ID / Apple Watch (`⌘⌃L`), stream Apple MLX alongside `llama.cpp`, and explore 117 verified local models with silent idle auto-updates.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.31/OHM-1.5.31-macOS-arm64.dmg" length="127736917" type="application/octet-stream" sparkle:edSignature="Dw3Hg3cRJgUjOCJT72afK3dK8seQ0WJUdSyIlkWsYg3DdhSFzoOUTI9WugcalMCqCdEfpLcTwp+ndd3NAlNCAw=="/>
+        </item>
+        <item>
             <title>1.5.30</title>
             <pubDate>Wed, 23 Dec 2026 10:39:54 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.30</link>
@@ -205,25 +224,6 @@
 - **Apple Silicon Efficiency, Always-Alive Ambient Motion & macOS 12–14 Compatibility:** Delivered smoother zero-jank Chat streaming, unlocked 64K local Chat context on high-memory Macs, randomized organic ambient grid waves that stay smoothly animated at all times, added permanent hide for recent shortcut pills, and strengthened Apple Silicon startup across macOS Monterey, Ventura, Sonoma, Sequoia, and Tahoe.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.22/OHM-1.5.22-macOS-arm64.dmg" length="122761927" type="application/octet-stream" sparkle:edSignature="w0gq79XzBtOQFxxUt/LDFA20E/6EszAsiJlFMxrFd4CKSg/clz/5lXDhUL6V7NKK06kGOz1ENtv2UMBdf0jDCQ=="/>
-        </item>
-        <item>
-            <title>1.5.21</title>
-            <pubDate>Tue, 22 Dec 2026 09:52:39 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.21</link>
-            <sparkle:version>227</sparkle:version>
-            <sparkle:shortVersionString>1.5.21</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Private Library Pro Overhaul (Alphabetical Default, Persistent Sort, Keyboard Culling, Offline Auto-Tagging & Active Filter Chips):** Library creations and sidebar folders now default to calm **Alphabetical (A–Z)** sorting (and remember your chosen sort across restarts), switching collections or clicking **Reset View** cleanly clears all filters, removable active-filter `×` pills show exactly what's filtering your view, **Auto-Tag** adds local semantic `#tags` to untagged items in 1 click, hover cards include instant **Copy Prompt** and **Reveal in Finder** buttons, and arrow-key navigation supports Lightroom-speed culling (`F` Star, `1–4` Color Labels, `H` Hide).
-- **Native Apple MLX Inference Fast-Path, Status Check & Model Importer:** Automatically detects local Apple MLX runtimes and 4-bit/8-bit MLX model folders (with 1-click **Import Apple MLX Model** and **Check Apple MLX Status** in Models Hub) to stream tokens natively on Apple Silicon Unified Memory alongside `llama.cpp` Metal.
-- **Universal `⌥Space` PAL Drop Bar & 1-Click File Picker:** Paste any local file path or web URL — or click the built-in file picker inside Quick Ask (`⌥Space`) — and **PAL** immediately presents the top 3 native studio actions across Chat, Notebook, Browser, Video, 3D, Voice, and Music.
-- **Proactive Whisper-Quiet PAL Next-Step Chips:** Right after an Image, 3D mesh, Voiceover, 48kHz Music track, or Video finishes, PAL surfaces a calm, dismissible 1-click next-step strip (e.g., *Animate in Video · Sculpt 3D Mesh · Expand to Storyboard*) — fully respecting your **Show PAL** setting.
-- **Unified Project Board ("Creative Production Mode"):** Click your Active Project pill or open **Project Board** from `⌘K` to view, filter, and launch every Chat, Note, Image, Storyboard, 3D mesh, Video, Voice, Music, and Stage asset in one tactile dashboard, with 1-click **Ask PAL About Project** and **Export `.ohm` Bundle**.
-- **Context-Aware PAL Advisor & Optional Hide PAL Setting:** **PAL** watches which studio you're working in to surface tailored, manual-grounded tips and vault nudges inside **PAL Hub**, and can be hidden completely anytime from **Settings → General → Workspace & Hints**.
-- **Meet PAL Everywhere (Personal · Autonomous · Local):** Access **PAL** from the top bar on every screen, inside Chat, or via Command Palette — featuring a spacious 3-tab Mission Control (live active status, recent PAL jobs feed, multi-studio Goal Auto-Planner, and offline Vault Gardener, Creative Director & Library Triage agents), a built-in **How to Use PAL** guide, and 1-click local **MCP** setup for external AI tools.
-- **Cross-Tool Local Learning, External Apple Photos Importer & Silent Idle Auto-Update:** OHM privately learns your creative styles across every studio, opens archived Apple Photo Libraries from external drives, and automatically installs verified updates in the background with seamless workspace resume when idle.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.21/OHM-1.5.21-macOS-arm64.dmg" length="122761902" type="application/octet-stream" sparkle:edSignature="A2nwcdGN9V8KIsaV779WzmViz99X1c0Jg/Q08FKUvNXxiP/Y4Yf2+SrvHApM2/9qdCG1bK+577kVUo3ecd2fCQ=="/>
         </item>
     </channel>
 </rss>
