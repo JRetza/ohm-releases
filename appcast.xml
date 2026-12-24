@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.36</title>
+            <pubDate>Wed, 23 Dec 2026 18:32:37 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.36</link>
+            <sparkle:version>242</sparkle:version>
+            <sparkle:shortVersionString>1.5.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Expanded Magic Edit (AI Wave Morph) into Creations Library, Personal Photos, and fullscreen previews with an improved non-overlapping editing bar
+- Upgraded Photo Develop with Whites & Blacks tone endpoints, 3-Way Color Grading, live Tone Curve syncing, real EXIF clock shifting, and multi-frame HDR Merge & Panorama Stitch
+- Enhanced Chat and Notebook Markdown rendering with formatted tables, callout blocks, math expressions, and visual diagram previews
+- Improved Local API Gateway and headless server with semantic reranking, richer JSON Schema constraints, streaming tool support, and per-model context/GPU preset controls
+- Upgraded Voice Studio with word-level Whisper timestamps for transcript editing and broadcast voice EQ, plus Video NLE transition/trim refinements and Private Browser WebRTC & userscript management
+- Added Apple Photos live sync & refresh, instant Private Browser start page prewarming, and broad performance and reliability improvements across all local studios
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.36/OHM-1.5.36-macOS-arm64.dmg" length="128146902" type="application/octet-stream" sparkle:edSignature="uQvd6AdGQlliv9g1OckkAN3M5DX0m/osJI8dSVDj5HthuRX53vf8pd8GGhBQ2ckYTBlp+QGVi0WJZNeZL5lzDg=="/>
+        </item>
+        <item>
             <title>1.5.35</title>
             <pubDate>Wed, 23 Dec 2026 17:04:35 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.35</link>
@@ -206,31 +223,6 @@
 - **Frontier Mind Hub, Air-Gap Lock, Blind Arena, OHM Flow & Silent Idle Auto-Update:** Introduced **OHM Frontier Mind Hub** & **Theorem Lab** (Hyperbolic Mind Map, Dream Mode Morning Briefs, 3-Agent Local Council, Activation Steering), persistent **Air-Gap Lock** with live in-app zero-outbound proof, hardware-backed Local Provenance Receipts, **Local Blind Model Arena**, **OHM Flow** visual pipelines, offline Watch-Folder Daemons, on-device Apple MLX QLoRA training, **Multi-Mac LAN Mesh**, **Thermal Autopilot**, macOS system-wide Rewrite Service, and automatic idle background updates with seamless workspace resume.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.27/OHM-1.5.27-macOS-arm64.dmg" length="122835155" type="application/octet-stream" sparkle:edSignature="MaeQnwbMUoHCWXlo4TcLjXjApW2q/4YAZBFpvCIL2k1qc65W/acTPPJwzM43Ks/WDUKEi7fvi7iRYhznwb8YAw=="/>
-        </item>
-        <item>
-            <title>1.5.26</title>
-            <pubDate>Tue, 22 Dec 2026 18:03:09 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.26</link>
-            <sparkle:version>232</sparkle:version>
-            <sparkle:shortVersionString>1.5.26</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Notebook Rich Media & Attachments (Finder Drag-and-Drop, `⌘V` Screenshot Paste & Insert from Library):** Drag any image, PDF, audio, or video straight from Finder onto a Notebook note, press **`⌘V`** to paste macOS screenshots inline, view embedded thumbnails right inside Write mode, and insert existing OHM Library creations in 1 click.
-- **Biometric Vault Lock Everywhere (`⌘⌃L`, Launch Lock, Idle Auto-Lock & Dynamic Hardware Detection):** Lock private Chats, Notebook, and Library behind native macOS Touch ID, Face ID, Apple Watch, or Password from the global top bar or with `⌘⌃L`, automatically prompt on launch or returning to OHM, and configure idle auto-lock in Settings.
-- **Image Studio Pro Editing (Masked Inpainting, Padded Outpainting, 2× Hires Fix, Clean Export & OHM Spatial Lens):** Paint real masks for non-destructive Inpainting, expand canvases with border-masked Outpainting, double resolution with Hires Fix, strip metadata on clean resized exports, remove backgrounds in 1 click on Apple Neural Engine, and explore live optical warps across 8 modes with **OHM Spatial Lens**.
-- **Video Studio & Multi-Track NLE Upgrades (Live Preview, Trim Handles, Timed `.srt` Captions & Image-to-Video):** Drag and drop images for Wan 2.1/2.2 Image-to-Video, scrub and play cuts in the Video NLE Live Preview Monitor, trim clips with In/Out handles, burn timed `.srt` subtitles, and export multi-track timelines with color looks, transitions, and auto-ducked music.
-- **3D Studio Cinema, Terrain & Sky Lab, Concept Preview, Re-Sculpt & Pro Modeling:** Preview original 2D concept images after a 3D render completes, re-roll meshes with fresh random seeds via **Re-Sculpt**, generate procedural fractal terrains, physical skies, reflective water, Boolean CSG, 3D sculpting, Caliper measurements, `.3MF` slicer assemblies, Web/iPhone AR embeds, and 3D print preflight estimates.
-- **Meet PAL (Personal · Autonomous · Local), Local MCP Client & Universal `⌥Space` Drop Bar:** Run OHM's local agent across every studio with context-aware advice, Goal Auto-Planning, offline Vault Gardener / Creative Director / Library Triage agents, proactive next-step chips, an `⌥Space` file & URL Drop Bar, local MCP server & stdio **Local MCP Client**, sandboxed local Python execution, and a toggle in Settings to hide PAL anytime.
-- **Unified Project Board & Portable `.ohm` Bundles:** View, filter, and launch every Chat, Note, Image, Storyboard, 3D mesh, Video, Voice, Music, and Stage asset for a project in one unified dashboard, ask PAL about the project, or export scoped per-project `.ohm` bundles.
-- **Native Apple MLX Fast-Path, External Model Discovery, `/v1/embeddings` & External SSD Storage:** Stream local Apple MLX 4-bit/8-bit models alongside `llama.cpp`, auto-discover existing Ollama / LM Studio / Hugging Face weights zero-copy, store models on an External SSD, configure Local API ports with `/v1/embeddings`, and persist model benchmarks.
-- **Private Library & Apple Photos Pro Upgrades:** Browse expanded Apple Photos libraries with native Albums, Favorites write-back, AI Smart Albums, and external `.photoslibrary` backup archive import; cull Library creations with 1–5 star ratings, Pick/Reject flags, keyboard shortcuts, and 1-click offline Auto-Tagging.
-- **Private Browser Pro Capabilities:** Right-click webpage images or text to save directly to OHM Library or Notebook, synthesize open tabs in Multi-Tab Research Mode, clip pages to Offline Reading List, listen offline with local neural voices, block pop-ups & distractions, and toggle Force Dark Mode.
-- **Chat & Notebook Superpowers:** Added 2-way local Markdown folder vault sync for Notebook, Vault Knowledge Graph & All Vault Tasks, Screen-Region OCR, Live Meeting Capture, NotebookLM-style 2-host Audio Overviews, `/` Slash Commands, Output Format Lock, local thread compaction, side-by-side Source Reader, Cross-Model Verify, Redline Diff, Highlight-to-Ask, Client PDF Briefs, Study Suite (Mind Maps, Flashcards & Quizzes), Live HTML/SVG Artifacts, `@Folder` Local RAG, Universal `@` Mentions, and Cross-Tool Local Learning.
-- **Voice, Music Stem DAW & OHM Stage Pro Capabilities:** Added Voice Studio Broadcast Check, Podcast Show Notes, and per-line punch-in caching; Music Studio 36-genre 48kHz synthesis, 4-stem DAW mixing, Standard MIDI (`.mid`) export, automation curves, BPM Cue Sheets, and ChordPro Lead Sheets; and **OHM Stage** with 15 playable 60 FPS projects, full-layer frame export, linked 2-Bone IK rigs, Visual State Machines, and standalone HTML5 app export.
-- **117 Verified Local Models & Meta Muse Glimmer 1.5:** Added Meta's **Muse Glimmer 1.5 30B** (1M context · Vision), expanded the built-in verified catalog to **117 local models** (new ACE-Step 1.5 Music tiers, 103-voice Kokoro v1.1 & Piper Voice engines, Apple Metal Whisper models, and Apple Depth Pro 2 CoreML), added 12 role-based Starter Packs, built-in Hugging Face search, and unlocked 64K local Chat context on high-memory Macs.
-- **Frontier Mind Hub, Air-Gap Lock, Blind Arena, OHM Flow & Silent Idle Auto-Update:** Introduced **OHM Frontier Mind Hub** & **Theorem Lab** (Hyperbolic Mind Map, Dream Mode Morning Briefs, 3-Agent Local Council, Activation Steering), persistent **Air-Gap Lock** with live in-app zero-outbound proof, hardware-backed Local Provenance Receipts, **Local Blind Model Arena**, **OHM Flow** visual pipelines, offline Watch-Folder Daemons, on-device Apple MLX QLoRA training, **Multi-Mac LAN Mesh**, **Thermal Autopilot**, macOS system-wide Rewrite Service, and automatic idle background updates with seamless workspace resume.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.26/OHM-1.5.26-macOS-arm64.dmg" length="122827636" type="application/octet-stream" sparkle:edSignature="pzTKT2CQ/T+icmEvJSBi5HzNLhh8fpo6tP4Sy9YE37CME3rL1kluUvU1YsMJReJ1XGPeJuAcpdgAccmANziyAg=="/>
         </item>
     </channel>
 </rss>
