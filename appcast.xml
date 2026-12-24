@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.40</title>
+            <pubDate>Thu, 24 Dec 2026 09:23:46 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.40</link>
+            <sparkle:version>246</sparkle:version>
+            <sparkle:shortVersionString>1.5.40</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Added per-layer non-destructive alpha mask eraser brushes to Image Studio's Multi-Layer Compositor, fuzzy open-tab search in Private Browser, visual 2-Bone IK skeleton overlays in OHM Stage, dedicated Hugging Face access token management in Hugging Face Search, selectable synth voices for Stem DAW Piano Roll playback and bounce, and structured display extraction for local agent replies
+- Upgraded local LLM generation with sliding-window context shifting, expanded long-form output limits, cached long-context neural embeddings, and a memory-aware multi-model residency pool
+- Added persistent Hugging Face access token support across Models Hub, multi-hunk atomic file edits for local agents, stricter workspace containment, and expanded headless CLI MCP tools
+- Added interactive visual Volume and Pan automation curves with draggable breakpoints in Stem DAW, per-line speed and pitch controls in Voice Studio Director Cards, and vector shape-key authoring in OHM Stage
+- Added per-clip exposure, saturation, and zoom controls alongside true dual-track A/B cross-dissolves and synced multi-track audio preview in Video NLE, plus automatic Space-aware Private Browser tab session restore and live Split View
+- Added disk-persisted on-device neural visual similarity caching across large Creations Libraries, Weld Verts and Chamfer modeling tools in 3D Studio, and expanded multi-property AI Subject and Background mask grading in Photo Develop
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.40/OHM-1.5.40-macOS-arm64.dmg" length="128451468" type="application/octet-stream" sparkle:edSignature="OQSQ+xHnU0kkoH7FsYDpwwylatfgrZt4TtJB+k9S8IS8Y3Zhw+1ZWOiWrstK7PwxHp3w1SoW7TJAOu18UkgaDg=="/>
+        </item>
+        <item>
             <title>1.5.39</title>
             <pubDate>Wed, 23 Dec 2026 23:41:44 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.39</link>
@@ -194,25 +211,6 @@
 - **Simple Dual Starter Choice, Biometric Vault Lock, Unified Project Board & 117 Local Models:** Pick **Fast & Light** or **Pro & Heavyweight** starter models matched to your Mac's Unified Memory, drag-and-drop or `⌘V`-paste rich media into Notebook, lock private workspaces behind Touch ID / Face ID / Apple Watch (`⌘⌃L`), stream Apple MLX alongside `llama.cpp`, and explore 117 verified local models with silent idle auto-updates.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.31/OHM-1.5.31-macOS-arm64.dmg" length="127736917" type="application/octet-stream" sparkle:edSignature="Dw3Hg3cRJgUjOCJT72afK3dK8seQ0WJUdSyIlkWsYg3DdhSFzoOUTI9WugcalMCqCdEfpLcTwp+ndd3NAlNCAw=="/>
-        </item>
-        <item>
-            <title>1.5.30</title>
-            <pubDate>Wed, 23 Dec 2026 10:39:54 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.30</link>
-            <sparkle:version>236</sparkle:version>
-            <sparkle:shortVersionString>1.5.30</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Interactive Chat Smart Auto-Router, Headless Local Server & Expanded Developer APIs:** Toggle **Auto** directly in Chat to automatically route every prompt to your best installed local model for coding, vision, reasoning, or fast replies — alongside headless local CLI serving, strict JSON schema structured outputs, expanded Ollama compatibility (including vision and custom Modelfile creation), neural embeddings, and Finder drag-and-drop model import.
-- **Photo Develop Pro Grading (3D `.cube` LUTs, AI Subject/Background Masks, Film Grain, Camera Calibration & Live Metal Preview):** Grade RAW and JPEG photos locally with GPU-accelerated 3D `.cube` LUTs, Apple Vision Subject and Background exposure masking, organic film grain, RGB primary Camera Calibration, live Metal GPU preview, Undo/Redo edit history, selective Copy/Paste and Batch-Sync, 4-up Survey culling (`N`), and a floating EXIF Loupe HUD (`I`).
-- **PAL Autonomous Local Tools, Persistent MCP Servers & Live Watch-Folders:** Connect and persist local MCP servers for live tool execution in Chat, let PAL read/write local files (with unified diff previews and 1-click rollback), run user-approved local terminal commands, interact with Private Browser pages, and run automatic background Watch-Folder automations.
-- **Notebook Kanban Board, Word (`.docx`) Export & Recursive Obsidian Vault Sync:** Organize notes visually in an interactive frontmatter Kanban Board (`To Do`, `In Progress`, `Done`), export notes natively to Microsoft Word (`.docx`), and sync nested Obsidian / Markdown vault folders seamlessly.
-- **Music Audio-to-MIDI & Master Bus Dynamics, Voice Cross-Talk & Transcript Cleanup, and Stage Multi-Format Export:** Export real transcribed MIDI notes from audio stems with studio master-bus dynamics in Music Studio; blend natural two-host podcast cross-talk, extract word-level transcript timestamps, and strip spoken fillers in 1 click in Voice Studio; and animate live 2-Bone IK limbs with 1-click **MP4 (with audio) + Animated GIF + Lottie JSON + PNG** exports in OHM Stage.
-- **Creative Library Smart Folders, Nested Tag Trees & Video Bookmarks:** Create persistent multi-condition Smart Folders with live sidebar counts, browse hierarchical parent/child tag trees, switch to a Portrait/Masonry grid layout, hover-scrub video cards, and save timestamped video frame bookmarks.
-- **Simple Dual Starter Choice, Notebook Rich Media & Biometric Vault Lock:** Pick **Fast & Light** or **Pro & Heavyweight** starter models matched to your Mac's Unified Memory, drag-and-drop or `⌘V`-paste rich media straight into Notebook notes, and lock private workspaces behind Touch ID, Face ID, or Apple Watch (`⌘⌃L`).
-- **Unified Project Board, Apple MLX Fast-Path & 117 Verified Local Models:** Manage every studio asset in one Unified Project Board, stream Apple MLX alongside `llama.cpp`, explore 117 verified local models with external SSD storage, and stay current with silent idle auto-updates.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.30/OHM-1.5.30-macOS-arm64.dmg" length="127684989" type="application/octet-stream" sparkle:edSignature="iZrqKFPj9HBCq+M/tIZrlGqnUuLwzTQEZJVlnDaNDPI2pqu5ET1IUZ6CQvNLtOE+LHJ6avyXxE344IAuQI6aCw=="/>
         </item>
     </channel>
 </rss>
