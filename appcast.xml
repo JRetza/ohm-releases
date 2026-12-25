@@ -3,6 +3,24 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.50</title>
+            <pubDate>Fri, 25 Dec 2026 00:10:02 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.50</link>
+            <sparkle:version>256</sparkle:version>
+            <sparkle:shortVersionString>1.5.50</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Music Studio — Hardware Mixing Console, Full Obsidian MPC, Direct-Drive DJ Rig & Pro Lab:** Mix and perform on a milled anodized-aluminum Obsidian Mixing Console with a full-width smoked-glass stereo LED meter bridge, knurled rotary encoders, beveled hardware keys, illuminated status slits, and long-throw concave faders; chop beats on a fit-to-screen Obsidian MPC unit with smoked-glass OLED slice display, dual banks, and glowing backlit silicone pads; spin and scratch on a Dual Direct-Drive Turntable & Center Battle Mixer rig with strobe platters, tonearms, vertical pitch faders, filter knobs, EQ kills, and liquid-glass audio ribbons; design sounds on an Obsidian Wavetable/FM Synth Rack with live OLED oscilloscope and modulation matrix; and unlock **Pro Lab** with Live 4-Stem Isolation, AI Reference-Track Mastering with A/B compare, AI Transition Builder, Drum-Replace to MIDI, Quick-Swipe Multi-Take Comping, Vocal De-Bleed, Summing Track Stacks, VCA scaling, Sidechain Routing, Track Freeze, 1-Click Client Stem-Pack Export, and a Full-Screen Live Performance Stage with Macro XY Pad and MIDI Controller Auto-Map.
+- **Logic-Class Local AI DAW, MPE Piano Roll, Native Plugins & Studio DSP Suite:** Arrange, record, and master end-to-end with a recessed Center LCD transport bar, collapsible Inspector, Global Tracks, Smart Controls, Musical Typing keyboard, AI Session Players (Drummer, Bass, and Keys), MPE Piano Roll (Velocity, Pitch Bend, Slide, Pressure lanes, Scale Fold, Strum, Chord Inversion, and Step Input), native macOS floating Audio Unit plugin windows with multi-slot effect chains and latency compensation, interactive 8-band Channel EQ, multi-circuit Studio Compressor, Convolution Reverb with custom impulse responses, Flex Time and Flex Pitch editing, Pattern Region Sequencer, Grand-Staff Score with MusicXML export, Quick Sampler, Project Alternatives, Binaural 3D Panner, multi-channel live recording and input monitoring, Film Video Sync with Audio-to-Movie export, and wireless iPad LAN Remote control — all synced with a floating mini player across every tool.
+- **Local LLM Engine, Apple MLX & Developer Local APIs:** Stream local models via native Apple MLX with automatic chat templates and full sampling controls alongside multi-model residency, fill-in-the-middle code completion, OpenAI/Anthropic/Ollama-compatible local APIs with Smart Auto-Routing and reasoning-safe streaming tools, standalone headless CLI, and persistent MCP server connections.
+- **Meet PAL (Personal · Autonomous · Local) & Models Hub:** Run OHM's local agent across every studio with workspace discovery, guarded multi-hunk atomic edits, live cancelable terminal commands, Watch-Folder automations, recursive Hugging Face multi-shard GGUF and native Apple MLX bundle downloads, external SSD model storage, and Unified Memory stack planning.
+- **Image Studio, Photo Develop & Creations Library:** Edit and composite locally with Magic Edit, a zoomable multi-layer compositor with Invert Mask, multi-reference conditioning, and live spatial warps; grade RAW and JPEG photos with local AI Look Director, cached subject and background masks, local adjustment brushes, tone curves, HDR Merge, Panorama Stitch, and Focus Stacking; and organize mixed-media creations across folders with live watched-folder auto-sync and on-device visual similarity search.
+- **Video NLE, Storyboards, OHM Stage, Voice, 3D, Notebook & Private Browser:** Cut multi-track timelines inside a hardware-framed Broadcast Reference Monitor with graded preview, timed overlays, custom 3D LUTs, and 4K/ProRes export; animate in OHM Stage with per-property easing curves, interactive Bézier handles, and video cast export; edit unlimited word-level speaker-tagged transcripts and multilingual neural voices in Voice Studio; sculpt rigged 3D assets and cinema scenes; write in Notebook with formatted math, YAML properties, study tools, and two-way Markdown vault sync; and browse privately with Split View, isolated Spaces, and multi-tab research synthesis.
+- **Biometric Vault Lock, Unified Project Board & Multi-Mac LAN Mesh:** Protect workspaces with biometric Vault Lock, manage cross-studio assets in portable project bundles, verify offline operation with Air-Gap Lock, train local adapters with Apple MLX QLoRA, and share local compute across Macs with LAN Mesh.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.50/OHM-1.5.50-macOS-arm64.dmg" length="129064047" type="application/octet-stream" sparkle:edSignature="dq4rE1sZFvkrEv7aEVMjw5G38LMD5yv3xIllS838UUNNFN1WTDjgrXl1BqwW+qng0l+yOWgA+HfSYuo4Y+krDQ=="/>
+        </item>
+        <item>
             <title>1.5.49</title>
             <pubDate>Thu, 24 Dec 2026 23:34:16 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.49</link>
@@ -200,23 +218,6 @@
 - **Biometric Vault Lock, Unified Project Board, Frontier Mind Hub & Multi-Mac LAN Mesh:** Protect private workspaces behind Touch ID / Face ID / Apple Watch Vault Lock with launch and idle auto-lock, manage cross-studio assets in the Unified Project Board with portable project bundles, verify zero outbound traffic with Air-Gap Lock, compare models in Local Blind Arena, build visual pipelines in OHM Flow, train local adapters with Apple MLX QLoRA, share compute across Macs with LAN Mesh, explore Frontier Mind Hub & Theorem Lab, and stay current with silent idle auto-updates.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.41/OHM-1.5.41-macOS-arm64.dmg" length="128490472" type="application/octet-stream" sparkle:edSignature="Cdi8VuBaN3sqqmsNAkQafgOgePC3mvO7ZqnqoOMoa/0SRff2SOTStqgQAXZWANrBG6CTTrC1+qikGDY5FcTsCg=="/>
-        </item>
-        <item>
-            <title>1.5.40</title>
-            <pubDate>Thu, 24 Dec 2026 09:23:46 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.40</link>
-            <sparkle:version>246</sparkle:version>
-            <sparkle:shortVersionString>1.5.40</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Added per-layer non-destructive alpha mask eraser brushes to Image Studio's Multi-Layer Compositor, fuzzy open-tab search in Private Browser, visual 2-Bone IK skeleton overlays in OHM Stage, dedicated Hugging Face access token management in Hugging Face Search, selectable synth voices for Stem DAW Piano Roll playback and bounce, and structured display extraction for local agent replies
-- Upgraded local LLM generation with sliding-window context shifting, expanded long-form output limits, cached long-context neural embeddings, and a memory-aware multi-model residency pool
-- Added persistent Hugging Face access token support across Models Hub, multi-hunk atomic file edits for local agents, stricter workspace containment, and expanded headless CLI MCP tools
-- Added interactive visual Volume and Pan automation curves with draggable breakpoints in Stem DAW, per-line speed and pitch controls in Voice Studio Director Cards, and vector shape-key authoring in OHM Stage
-- Added per-clip exposure, saturation, and zoom controls alongside true dual-track A/B cross-dissolves and synced multi-track audio preview in Video NLE, plus automatic Space-aware Private Browser tab session restore and live Split View
-- Added disk-persisted on-device neural visual similarity caching across large Creations Libraries, Weld Verts and Chamfer modeling tools in 3D Studio, and expanded multi-property AI Subject and Background mask grading in Photo Develop
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.40/OHM-1.5.40-macOS-arm64.dmg" length="128451468" type="application/octet-stream" sparkle:edSignature="OQSQ+xHnU0kkoH7FsYDpwwylatfgrZt4TtJB+k9S8IS8Y3Zhw+1ZWOiWrstK7PwxHp3w1SoW7TJAOu18UkgaDg=="/>
         </item>
     </channel>
 </rss>
