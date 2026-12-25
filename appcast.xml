@@ -3,6 +3,21 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.46</title>
+            <pubDate>Thu, 24 Dec 2026 22:21:33 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.46</link>
+            <sparkle:version>252</sparkle:version>
+            <sparkle:shortVersionString>1.5.46</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Music Studio — Logic Pro–Class Local AI DAW:** Work inside a full Logic Pro–style studio with a recessed Center LCD Control Bar (Bar:Beat:Div:Tick, SMPTE timecode, draggable BPM, Time/Key Signature, live MIDI & peak monitor, Cycle, Count-In, Metronome, Dual Tool Palette, Drag Mode, and Screensets 1–5), collapsible Left Inspector (`I` with Region/Track controls & Dual Channel Strip), Global Tracks (`G` with Arrangement blocks, Chord Track, Tempo nodes, Autopunch, and Film Video sync), Smart Controls (`B` with 8 hardware macro knobs & MIDI Learn), Musical Typing QWERTY keyboard (`⌘K`), Loops / Project Files / Templates Browser (`O`), AI Session Players (Drummer, Bass, and Keys following the Chord Track with Complexity × Intensity XY pad), native macOS floating AUv3/AUv2 plugin windows, CoreAudio Device & Buffer latency configuration, Graphical Flex Pitch studio with Audio-to-MIDI, Pro Multi-Format Bounce (`⌘B`), Vertical Obsidian Mixing Console (`⌘M`), Live Session Clip Launcher, Full Piano Roll with CoreMIDI recording, Dual-Oscillator Poly-Synth, 16-Step Drum Sequencer & MPC Slicer, Dual-Deck Obsidian DJ Mixer with large interactive scratchable vinyl turntables, and AI Mix/Mastering assistants — all synced with a floating mini player across every tool.
+- **Local LLM Engine, Apple MLX Chat Templates & Developer Local APIs:** Stream local models via native Apple MLX with automatic tokenizer chat templates and full sampling controls alongside `llama.cpp` with multi-model residency, raw FIM code completion, OpenAI/Anthropic/Ollama-compatible local APIs with Smart Auto-Routing and reasoning-safe streaming tools, headless CLI, and persistent MCP connections.
+- **Meet PAL (Personal · Autonomous · Local) & Models Hub:** Run OHM's local agent with workspace discovery, guarded multi-hunk atomic file edits, live cancelable terminal commands, Watch-Folder automations, recursive Hugging Face multi-shard GGUF and native Apple MLX bundle downloads, and Unified Memory stack planning.
+- **Image Studio, Photo Develop, Video NLE, OHM Stage, Voice, 3D, Notebook & Creations Library:** Upgraded Image Studio with a larger precision camera-aperture progress iris, zoomable multi-layer compositor with Invert Mask, and multi-reference conditioning; Photo Develop with local brush Contrast and cached Apple Vision masks; Video NLE with timed V2 overlays matched across live preview and export; OHM Stage with per-property easing channels and embedded video cast export; Voice Studio with speaker-tagged unlimited word-level transcript editing; 3D Studio with rigged GLB skeleton support; Notebook with formatted LaTeX math and YAML Properties; and Creations Library with mixed-media folders and live watched-folder auto-sync.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.46/OHM-1.5.46-macOS-arm64.dmg" length="128994726" type="application/octet-stream" sparkle:edSignature="aRYeGSt8KIxG0z1P4E8c+qve6ncp2ksXAPpXRv6tZNqh9rLtoNQhQ49nsuCMbEDT63v9BaXAQK7ZHogRIoN0DQ=="/>
+        </item>
+        <item>
             <title>1.5.45</title>
             <pubDate>Thu, 24 Dec 2026 21:14:06 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.45</link>
@@ -211,23 +226,6 @@
 - Improved reliability across Studio model download progress, top-bar Studio/Library/Models navigation, seamless auto-update relaunches, Library item hiding, and Apple Photos live sync
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.37/OHM-1.5.37-macOS-arm64.dmg" length="128140666" type="application/octet-stream" sparkle:edSignature="SaGmJSYbOpc2LnxYiHMRsb2PlcnKEbiM+SaA/zV3Z6XqpT6yFuCOzRaIbKaPOdtaMaiZKVzYU1OmQM6+s4oVCA=="/>
-        </item>
-        <item>
-            <title>1.5.36</title>
-            <pubDate>Wed, 23 Dec 2026 18:32:37 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.36</link>
-            <sparkle:version>242</sparkle:version>
-            <sparkle:shortVersionString>1.5.36</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Expanded Magic Edit (AI Wave Morph) into Creations Library, Personal Photos, and fullscreen previews with an improved non-overlapping editing bar
-- Upgraded Photo Develop with Whites & Blacks tone endpoints, 3-Way Color Grading, live Tone Curve syncing, real EXIF clock shifting, and multi-frame HDR Merge & Panorama Stitch
-- Enhanced Chat and Notebook Markdown rendering with formatted tables, callout blocks, math expressions, and visual diagram previews
-- Improved Local API Gateway and headless server with semantic reranking, richer JSON Schema constraints, streaming tool support, and per-model context/GPU preset controls
-- Upgraded Voice Studio with word-level Whisper timestamps for transcript editing and broadcast voice EQ, plus Video NLE transition/trim refinements and Private Browser WebRTC & userscript management
-- Added Apple Photos live sync & refresh, instant Private Browser start page prewarming, and broad performance and reliability improvements across all local studios
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.36/OHM-1.5.36-macOS-arm64.dmg" length="128146902" type="application/octet-stream" sparkle:edSignature="uQvd6AdGQlliv9g1OckkAN3M5DX0m/osJI8dSVDj5HthuRX53vf8pd8GGhBQ2ckYTBlp+QGVi0WJZNeZL5lzDg=="/>
         </item>
     </channel>
 </rss>
