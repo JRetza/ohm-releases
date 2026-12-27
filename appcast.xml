@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.79</title>
+            <pubDate>Sun, 27 Dec 2026 16:05:15 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.79</link>
+            <sparkle:version>285</sparkle:version>
+            <sparkle:shortVersionString>1.5.79</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Full-Page Manage Storage Workspace**: Moved **Manage Storage** out of a cramped modal into a spacious, full-page 2-column macOS workspace featuring a live Drive Usage Overview with projected free-space recovery, clickable Studio Category storage bars to filter models, Smart Quick-Select pills (`Idle`, `Largest >4 GB`, `Clear`), **Reveal Folder** & **Verify Files** controls, and a full-height searchable/sortable Installed Models manager.
+- **Local A2A (Agent2Agent) Interop & Peer Discovery in PAL**: Added opt-in offline/LAN **A2A** support right alongside local MCP — serving OHM's Agent Card (`/.well-known/agent.json`) and JSON-RPC task handoffs (`/a2a`) with a built-in Local/LAN A2A Peer Discover & Send Task card inside PAL's **MCP & External Agents** tab.
+- **Mac Power Search in Private Browser & Rotating Start Page**: Deep-search your Mac offline directly from OHM's local Browser toolbar — scanning hidden dotfiles, `~/Library/Caches`, system and user Logs, Preferences, Application Support, and inside-file text contents — alongside a refreshed rotating privacy-first Browser start page.
+- **Borderless macOS Spotlight Ideas Grid, Squircle Toasts & Rotating Studio Headlines**: Replaced the 3D coverflow idea stack with a calm, borderless 2-column macOS Spotlight-style suggestion grid, upgraded app-wide toasts to high-contrast macOS continuous squircles, and brought bold rotating editorial headlines to **Music**, **Voice**, and **Storyboards**.
+- **Reorganized macOS Sidebar (`WorkBench`, `Director`, `CREATE`, `LABS & SYSTEM`, & Footer `Settings`) & Interactive Visual Power Controls**: Reorganized the sidebar with **WorkBench** + **Director** in `SPACES` and **Settings (`⌘,`)** pinned in the footer, and added interactive visual instruments across Chat, Theorem Lab, Tuning Lab, Custom Model Wizard, RAM Stack, Neural Steering, Voice, 3D, Images, Director, Stage, Storyboards, and Private Library.
+- **Core Stability, Memory & Battery Improvements**: Unified the local inference & embedding backend for conflict-free concurrent runs and clean idle/quit memory reclamation, added automatic idle sleep and clean teardown for CoreAudio MPC & turntable playback, and tightened resource lifecycles across the app.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.79/OHM-1.5.79-macOS-arm64.dmg" length="131989737" type="application/octet-stream" sparkle:edSignature="C1HnjPqqMeOF2z386oFR2pQTp77aSbKEY8FQRkxwmK5nVmbTOFABeV7SEvpis/C/atcfNHLVtRolt5qj9nhoAQ=="/>
+        </item>
+        <item>
             <title>1.5.78</title>
             <pubDate>Sun, 27 Dec 2026 15:48:31 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.78</link>
@@ -172,25 +189,6 @@
 - **Models Hub, Apple Photos Vault, Local LLM Engine & Multi-Mac LAN Mesh**: Redesigned Models Hub with unified storage management and Hugging Face multi-shard GGUF / native Apple MLX downloads, added Lightroom-speed keyboard culling in Apple Photos and built-in Apple Shortcuts actions, upgraded resident Apple MLX prefix caching and Model Security Guard sandboxing, and expanded encrypted multi-Mac LAN Mesh offloading.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.70/OHM-1.5.70-macOS-arm64.dmg" length="131849985" type="application/octet-stream" sparkle:edSignature="TVxvp6yvJpFkajGQqQLcQzq33c0tCQ51BJYdgSiloqWZAfpJi0PgvHsxsrk5k0j5nED4Hvuq2gqSkwP8L0JRDQ=="/>
-        </item>
-        <item>
-            <title>1.5.69</title>
-            <pubDate>Sat, 26 Dec 2026 23:55:24 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.69</link>
-            <sparkle:version>275</sparkle:version>
-            <sparkle:shortVersionString>1.5.69</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Living Photos, Video Rotoscoping & Local Foley SFX**: Turn still artwork into smooth 60fps 3D parallax Living Photos, place cinema titles behind moving subjects in Video Studio using on-device person segmentation, and synthesize zero-download local sound effects directly onto your video tracks.
-- **Spatial Moodboard Canvas, Screen-Snip Lens & Expressive Stage Motion**: Pin images and notes on an infinite pan-and-zoom moodboard to synthesize new concepts, capture any region of your Mac screen straight into Chat, Images, or 3D via the Command Palette, auto-pace Storyboard animatics to narration, and record expressive puppet motion in Stage.
-- **Saved 1-Click PAL Routines & Live Watch Folders**: Save recurring multi-studio goals as 1-click PAL routines and arm native macOS Watch Folders right from PAL Mission Control alongside photorealistic PAL studio portraits and rotating Studio headlines.
-- **Full-Width Frontier Mind Hub & Settings Layouts**: Reorganized Frontier Mind Hub and Settings into balanced, responsive full-width grids that scale cleanly across wide and compact Mac displays, with quick navigation from the top-bar brand wordmark and bolt icon.
-- **Single Contextual Sidebar Across Every Workspace**: Streamlined navigation app-wide with a single contextual sidebar across Chat, Notebook, Voice, Music, Library, Models, Settings, and Model Tuning, paired with unified `⌘\` toggling and a collapsible Model Tuning group.
-- **Smooth 2× Video Motion, Live Mic Teleprompter & Auto-Link Vault**: Added local 2× frame-rate smoothing in Video Studio, a live scrolling teleprompter during Voice recording, 1-click Vault Auto-Linking in Notebook, and Quote-to-Reply, follow-up queueing, and surgical diff-apply in Chat.
-- **Apple Photos Rapid Keyboard Culling, Native Shortcuts & Persistent Director**: Added rapid keyboard culling in Apple Photos, built-in Apple Shortcuts actions, unified titlebar live-activity pills, Project Workspace Snapshots, 1-click 3D Block & Render-Over, Storyboards Cast Locker, and persistent editable OHM Director productions.
-- **Models Hub, Music Studio DAW & Ongoing Studio Polish**: Continued refinements across local model management, Music Studio's four-zone DAW, PAL's OHM-scoped network transparency, Video, Image, 3D, Voice, Storyboards, Stage, Notebook, and Multi-Mac LAN Mesh.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.69/OHM-1.5.69-macOS-arm64.dmg" length="131841336" type="application/octet-stream" sparkle:edSignature="VJXTrZk6KB05IccLMq3UNsSvK0Z28w2qyg9cm7gDHgvM1SFbeH1G802n3Uh9Sm9/fF+QTWKCq2W4KtfjvnoaBQ=="/>
         </item>
     </channel>
 </rss>
