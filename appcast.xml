@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.66</title>
+            <pubDate>Sat, 26 Dec 2026 22:40:23 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.66</link>
+            <sparkle:version>272</sparkle:version>
+            <sparkle:shortVersionString>1.5.66</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Unified Titlebar Live Activity, Smart Sidebar & View History**: Added a global titlebar live-activity pill for active studio renders, Back/Forward view history controls, unified `⌘\` sidebar toggling across every workspace, and Project Workspace Snapshots with drag-to-project and right-click management.
+- **Native macOS Shortcuts & Enhanced Command Palette**: Added built-in Apple Shortcuts actions for asking OHM locally, generating local images, and saving to Notebook, plus fuzzy-search Command Palette access to Settings panes, installed local models, and appearance toggles.
+- **Surgical Diff-Apply in Chat Note Dock & Cleaner Think Workspaces**: Added inline green/red diff preview with one-click Apply and Undo from Chat directly into docked Notebook notes, deduplicated Chat's header controls, and extended PAL Next-Step suggestions to Chat and Private Browser.
+- **Persistent OHM Director & Unified PAL Experience**: Upgraded Director with dynamic brief-driven narration, inline shot editing, session persistence across studio handoffs, and one-click full production queueing, while unifying PAL access into its full-page workspace.
+- **Seamless Cross-Studio Handoffs & 3D Block & Render-Over**: Added 1-click 3D-to-Images Block & Render-Over, Storyboards Cast Locker access, Image-to-Video End Frame & 360° Neural 3D handoffs, universal drag-and-drop support for images, audio, and video across studios, and cleaner 3D and Stage headers.
+- **Single Contextual Sidebar, 3D Idea Scroller & Balanced Settings**: Streamlined single-sidebar navigation with a collapsible Model Tuning group, scrollable 3D perspective starter ideas across creative studios, reorganized Settings layouts with working search clearing, and PAL Live Avatar beta options.
+- **Interactive Frontier Mind Hub & macOS Control Kit**: Enhanced the Mind Map with direct node dragging and live impact explanations, alongside interactive XY steering pads, mood controls, and refined macOS-native controls throughout the app.
+- **Models Hub, Music Studio DAW & Ongoing Studio Polish**: Continued refinements across local model management, Music Studio's four-zone DAW, PAL's OHM-scoped network transparency, Video, Image, 3D, Voice, Storyboards, Stage, Notebook, and Multi-Mac LAN Mesh.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.66/OHM-1.5.66-macOS-arm64.dmg" length="129639036" type="application/octet-stream" sparkle:edSignature="hfEKpQqUzayioL5w9HWfAyekAH5Xk+fdghVVYb+y8oqA2MXiLzwB//R5mxi1sFJtDreRJSi/RNHWa/lv9ue6Dg=="/>
+        </item>
+        <item>
             <title>1.5.65</title>
             <pubDate>Sat, 26 Dec 2026 22:15:07 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.65</link>
@@ -163,24 +182,6 @@
 - **Storyboards, OHM Stage, Notebook, Apple MLX KV Prefix Reuse & Multi-Mac LAN Mesh:** Lock cross-panel character identity with a Character Sheet reference and export smooth per-panel Ken Burns + narration animatics; draw smooth cubic Bézier curves in OHM Stage with generalized multi-limb IK parity across viewport, HTML5, and Lottie; search full long documents in Notebook with chunked semantic retrieval, inline editable YAML properties, and Live block preview; accelerate local chat with multi-turn Apple MLX KV prefix caching, dynamic multi-slot inference, and end-to-end Model Security Guard sandboxing; and offload workloads over encrypted multi-Mac LAN Mesh.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.57/OHM-1.5.57-macOS-arm64.dmg" length="129398788" type="application/octet-stream" sparkle:edSignature="AxQ+p5Bx4dHndARTNu9rNF3nnE+XbjMSrury96RJYKBZRQULiVDKdEs93ZeRyGbvNtJ9ahMZJYgO6Iv3FJPDAg=="/>
-        </item>
-        <item>
-            <title>1.5.56</title>
-            <pubDate>Fri, 25 Dec 2026 19:09:49 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.56</link>
-            <sparkle:version>262</sparkle:version>
-            <sparkle:shortVersionString>1.5.56</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **PAL Watchdog & OHM Network Monitor, Autonomous Agents & OHM Flow:** Monitor active local models, security guard status, and OHM-scoped network sockets in real time inside PAL Hub with Air-Gap verification and 1-click Emergency Stop; run parallel PAL coding sandboxes in isolated workspace branches with tail-preserving terminal output; execute visual OHM Flow node graphs with import/export and upstream artifact piping; and run Set-of-Mark autonomous web tasks right inside OHM Private Browser.
-- **Video NLE Keyframes, Multi-Clip V2 B-Roll Tracks & Real Pixel Scopes:** Animate clip scale, exposure, and opacity with full keyframe and V2 video B-roll parity across cross-dissolves, and grade footage using real pixel-sampled Luma Waveform, RGB Parade, and Vectorscope HUD overlays alongside custom 3D LUTs and 4K/ProRes export.
-- **Image Compositor Free Transform, True Masked Generative Fill & Split Live Paint:** Transform layers directly on canvas with corner scale and rotation handles, generate non-destructive masked Generative Fill layers that preserve pixels outside your painted mask, and sketch on a side-by-side Live Paint-to-Image split canvas — alongside Magic Edit, Adjustment Layers, Clipping Masks, Drop Shadow FX, and RAW Photo Develop.
-- **Music Studio — Per-Track Audio Unit Instruments (Live & Offline Bounce), Polyphonic Audio-to-MIDI & Hardware Pro Lab:** Host per-track macOS Audio Unit instruments through the main mixer and offline master bounce, transcribe polyphonic chords from audio stems to MIDI, and mix/perform on the milled Obsidian Mixing Console, full Obsidian MPC, Dual Direct-Drive DJ Rig, Wavetable/FM Synth Rack, MPE Piano Roll, per-note Flex Pitch, multi-track hardware recording, and Pro Lab mastering suite.
-- **Voice Studio Inline Prosody Direction, Reference Voice Matching & In-Place Overdub:** Direct local neural narration with inline emotion and timing tags, match target vocal profiles from a short reference audio clip, and refine transcripts with In-Place Overdub word replacement and 1-click dead-air tightening.
-- **3D Studio Full PBR Normal/ORM GLB Export, Clean Model Switching & Live Skeletal Playback:** Embed albedo, tangent-space normal, and occlusion-roughness-metallic maps directly into GLB exports, automatically save and close the active 3D scene before opening another model, preview rigged characters with live skeletal animation, and export complete multi-object scenes to GLB alongside USDZ, OBJ, STL, and 3MF.
-- **Storyboards, OHM Stage, Notebook, Apple MLX KV Prefix Reuse & Multi-Mac LAN Mesh:** Lock cross-panel character identity with a Character Sheet reference and export smooth per-panel Ken Burns + narration animatics; draw smooth cubic Bézier curves in OHM Stage with generalized multi-limb IK parity across viewport, HTML5, and Lottie; search full long documents in Notebook with chunked semantic retrieval, inline editable YAML properties, and Live block preview; accelerate local chat with multi-turn Apple MLX KV prefix caching, dynamic multi-slot inference, and end-to-end Model Security Guard sandboxing; and offload workloads over encrypted multi-Mac LAN Mesh.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.56/OHM-1.5.56-macOS-arm64.dmg" length="129295363" type="application/octet-stream" sparkle:edSignature="6G6IN+hQEfVuO+2kGM1yOFZuidkM0dbuewz9Fu3B0qepLg8O8y3/77ajZCUXKWDNErn3nTpDE8vsDDhg2fflAQ=="/>
         </item>
     </channel>
 </rss>
