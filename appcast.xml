@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.67</title>
+            <pubDate>Sat, 26 Dec 2026 23:18:57 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.67</link>
+            <sparkle:version>273</sparkle:version>
+            <sparkle:shortVersionString>1.5.67</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Smooth 2× Video Motion, Live Mic Teleprompter & Auto-Link Vault**: Added local Apple Metal 2× frame-rate smoothing in Video Studio, a live scrolling teleprompter with adjustable WPM during Voice recording, 1-click Vault Auto-Linking in Notebook, and Quote-to-Reply in Chat.
+- **Apple Photos Rapid Keyboard Culling & Native Watch Folders**: Added Lightroom-speed keyboard culling in Apple Photos (`1–5` stars, Pick, Reject, Unflag, Select All), native macOS Watch Folder support, and actionable empty-state shortcuts in Private Library.
+- **Single Contextual Sidebar Across Every Workspace**: Eliminated double sidebars app-wide — including Chat, Notebook, Voice, Music, Library, Models, Settings, and Model Tuning — with `‹ OHM Studio` back navigation, unified `⌘\` toggling, and a collapsible Model Tuning group.
+- **Chat Follow-Up Queueing, Surgical Diff-Apply & Visible Browser Agent**: Queue follow-up questions while a local reply is streaming, preview and apply inline green/red diffs from Chat directly into docked Notebook notes, and launch OHM's local page agent directly from the Private Browser AI panel.
+- **Unified Titlebar Live Activity, View History & Native macOS Shortcuts**: Added a global titlebar live-activity pill for active studio renders, Back/Forward view history controls, Project Workspace Snapshots with drag-to-project, built-in Apple Shortcuts actions, and fuzzy-search Command Palette access to Settings and installed models.
+- **Create Studio Polish, Persistent Director & Interactive PAL**: Added live Stop Render and beat-synced editing in Video Studio, Stage's unified top-bar Export menu, 1-click 3D Block & Render-Over, Storyboards Cast Locker, persistent editable OHM Director productions, and 1-click Replay on recent PAL jobs.
+- **3D Perspective Idea Scroller, Frontier Mind Hub & PAL Live Avatar Beta**: Added a scrollable 3D perspective starter-idea stack across studios, direct Mind Map node dragging and XY steering instruments, reorganized Settings with expanded search, and PAL Live Avatar customization options.
+- **Models Hub, Music Studio DAW & Ongoing Studio Polish**: Continued refinements across local model management, Music Studio's four-zone DAW, PAL's OHM-scoped network transparency, Video, Image, 3D, Voice, Storyboards, Stage, Notebook, and Multi-Mac LAN Mesh.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.67/OHM-1.5.67-macOS-arm64.dmg" length="129690813" type="application/octet-stream" sparkle:edSignature="gAkt7atHGDVVmoINfz8drtGTkf5KYcrPcZIFJ4qrA5Ar3MxFeUKt2cvSaF0bhwKc8zAi5Ip5Wb5u95VC/e89Bg=="/>
+        </item>
+        <item>
             <title>1.5.66</title>
             <pubDate>Sat, 26 Dec 2026 22:40:23 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.66</link>
@@ -164,24 +183,6 @@
 - **Storyboards, OHM Stage, Notebook, Apple MLX KV Prefix Reuse & Multi-Mac LAN Mesh:** Lock cross-panel character identity with a Character Sheet reference and export smooth per-panel Ken Burns + narration animatics; draw smooth cubic Bézier curves in OHM Stage with generalized multi-limb IK parity across viewport, HTML5, and Lottie; search full long documents in Notebook with chunked semantic retrieval, inline editable YAML properties, and Live block preview; accelerate local chat with multi-turn Apple MLX KV prefix caching, dynamic multi-slot inference, and end-to-end Model Security Guard sandboxing; and offload workloads over encrypted multi-Mac LAN Mesh.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.58/OHM-1.5.58-macOS-arm64.dmg" length="129449554" type="application/octet-stream" sparkle:edSignature="qh+KeSSfNJ8F1UNfxpqvfP/kiThFA0j0c8ACc5kJUroQ3RgJPjSi1qhftEAW6lSUMP2br121Az2LjJLbUAdUBA=="/>
-        </item>
-        <item>
-            <title>1.5.57</title>
-            <pubDate>Fri, 25 Dec 2026 21:28:24 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.57</link>
-            <sparkle:version>263</sparkle:version>
-            <sparkle:shortVersionString>1.5.57</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Music Studio — Ground-Up Logic-Class 4-Zone DAW, Milled Hardware Mixer & Native Local AI:** Produce, arrange, record, and master in a redesigned, clutter-free 4-zone Logic-style DAW with a single-row Control Bar, smoked-glass Center LCD, Region & Track Inspector with native Audio Unit plugin windows, synchronized Tracks Area with live Volume/Pan Automation curves, interactive Global Arrangement & Chord Tracks, draggable Fade-In/Out handles, 4-Stem AI Split, live mic recording with count-in, and `.ohmdaw` project & MIDI import/export; sculpt mixes inside a resizable Bottom Drawer featuring the milled Obsidian Mixing Console, 2D-draggable 8-Band Channel EQ with presets and live spectrum, Pro Multi-Octave Piano Roll (Scale Highlighting, Velocity lane, Quantize, and Chord Stamping), Audio/Flex DSP tools (Normalize, Reverse, Strip Silence, Vocal De-Bleed), CoreMIDI & `⌘K` Musical Typing keyboard, 1-click MPC & Dual Vinyl DJ Turntable modes, and a unified Right AI Studio drawer with chord-aware stem generation and Reference Song Mastering Match.
-- **PAL Watchdog & OHM Network Monitor, Autonomous Agents & OHM Flow:** Monitor active local models, security guard status, and OHM-scoped network activity in real time inside PAL Hub with Air-Gap verification and 1-click Emergency Stop; run parallel PAL coding sandboxes in isolated workspace branches with preserved terminal output; execute visual OHM Flow node graphs with import/export and upstream artifact piping; and run autonomous multi-step web tasks right inside OHM Private Browser.
-- **Video NLE Keyframes, Multi-Clip V2 B-Roll Tracks & Real Pixel Scopes:** Animate clip scale, exposure, and opacity with full keyframe and V2 video B-roll parity across cross-dissolves, and grade footage using real pixel-sampled Luma Waveform, RGB Parade, and Vectorscope HUD overlays alongside custom 3D LUTs and 4K/ProRes export.
-- **Image Compositor Free Transform, True Masked Generative Fill & Split Live Paint:** Transform layers directly on canvas with corner scale and rotation handles, generate non-destructive masked Generative Fill layers that preserve pixels outside your painted mask, and sketch on a side-by-side Live Paint-to-Image split canvas — alongside Magic Edit, Adjustment Layers, Clipping Masks, Drop Shadow FX, and RAW Photo Develop.
-- **Voice Studio Inline Prosody Direction, Reference Voice Matching & In-Place Overdub:** Direct local neural narration with inline emotion and timing tags, match target vocal profiles from a short reference audio clip, and refine transcripts with In-Place Overdub word replacement and 1-click dead-air tightening.
-- **3D Studio Full PBR Normal/ORM GLB Export, Clean Model Switching & Live Skeletal Playback:** Embed albedo, normal, and roughness-metallic maps directly into GLB exports, automatically save and close the active 3D scene before opening another model, preview rigged characters with live skeletal animation, and export complete multi-object scenes to GLB alongside USDZ, OBJ, STL, and 3MF.
-- **Storyboards, OHM Stage, Notebook, Apple MLX KV Prefix Reuse & Multi-Mac LAN Mesh:** Lock cross-panel character identity with a Character Sheet reference and export smooth per-panel Ken Burns + narration animatics; draw smooth cubic Bézier curves in OHM Stage with generalized multi-limb IK parity across viewport, HTML5, and Lottie; search full long documents in Notebook with chunked semantic retrieval, inline editable YAML properties, and Live block preview; accelerate local chat with multi-turn Apple MLX KV prefix caching, dynamic multi-slot inference, and end-to-end Model Security Guard sandboxing; and offload workloads over encrypted multi-Mac LAN Mesh.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.57/OHM-1.5.57-macOS-arm64.dmg" length="129398788" type="application/octet-stream" sparkle:edSignature="AxQ+p5Bx4dHndARTNu9rNF3nnE+XbjMSrury96RJYKBZRQULiVDKdEs93ZeRyGbvNtJ9ahMZJYgO6Iv3FJPDAg=="/>
         </item>
     </channel>
 </rss>
