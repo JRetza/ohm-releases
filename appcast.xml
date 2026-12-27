@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.76</title>
+            <pubDate>Sun, 27 Dec 2026 13:42:24 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.76</link>
+            <sparkle:version>282</sparkle:version>
+            <sparkle:shortVersionString>1.5.76</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **1-Click Library Recipes (`.ohmrecipe`), Extract-from-Library, Missing-Model Prompts & Smart Weighting**: Save complete creative recipes directly into your **Library** (under `Recipes`, with full Project & Folder organization and automatic image thumbnails) from any Studio tool or `⌘⇧R`, extract reusable recipes in 1 click from any existing Library image, get automatic install prompts when loading a recipe whose model isn't installed locally, and use upgraded Image Studio `Weight +` / `Weight −` emphasis controls with smart cursor-word fallback.
+- **Calm macOS HIG Models Polish, Live Apple Silicon HUD Popover & Sidebar Drag-to-Studio**: Streamlined Models into calmer, lower-noise macOS rows with clean borderless icons and inline status tags; upgraded the top-bar hardware meter into a live **Apple Silicon Performance & Thermal HUD Popover** with real-time Unified Memory, GPU, CPU, temperature/fan readouts, and 1-click **Free Model RAM**; enabled dragging any Library asset or Recipe directly onto sidebar tools to patch it straight in; added `⌘/` global Shortcuts Cheat Sheet; and aligned the Director sidebar icon with the rest of the navigation rail.
+- **Contextual Sidebar Auto-Handoff & Storyboard Polish**: Selecting **Models**, **Chat**, or **Notebook** from the main sidebar now automatically hands off cleanly to that tool's contextual sidebar, and Storyboards gained balanced outer workspace padding with crisp top-right panel close button alignment.
+- **Reimagined 3-Mode AI Music Studio (`Create · Arrange · Perform`) & Dedicated Polyphonic Obsidian MPC**: Redesigned Music Studio with an interactive Drawable Energy Arc, machined anodized-aluminum **Mood Compass**, dedicated interactive **Circle of Fifths**, live mic **Hum / Beatbox** capture, a redesigned **Arrange** timeline with a scrubbable bar ruler, arrangement section markers, detached track header cards, segmented 4-bar waveform clips, inline 4-stem mixing, and an anchored `Take A / B / C` Brush-to-Repaint popover, plus a dedicated polyphonic on-device **Obsidian MPC** sampler (independent of the media player) showing all 16 square pads, built-in studio drum & melodic chop kits, custom per-pad sample loading, live DSP knobs, Mute/Solo modes, and swung 16-step LED sequencing.
+- **Unified Studio Glass Depth, Local AI Engine, Headless Apple Shortcuts & Multimodal MCP**: Standardized frosted glass transparency matching Chat across every studio and full-page workspace (**PAL**, **Director**, **Settings**, **Models**, **Tuning Lab**, **Create Model**, **Frontier Hub**, and **RAM Stack**), cleaned up PAL's Watchdog & Network tab, added persistent local conversation resume, upgraded Apple Shortcuts to return local answers headlessly, and exposed creative write tools over local MCP.
+- **Pro Visual & Spatial Studio Upgrades (Images, Video NLE, Living Photos, 3D & Stage)**: Added 60fps 3D parallax Living Photos, infinite Spatial Moodboard Canvas, Screen-Snip Lens, detail-preserving `Upscale 2×`, live highlight/shadow clipping indicators and live Photos grid develop previews, Free Transform & masked Generative Fill parity, Apple Metal 2× Smooth Motion, any-subject foreground rotoscoping, local Foley SFX synthesis, 1-click 3D Block & Render-Over, and multi-limb IK isolation in OHM Stage.
+- **Redesigned OHM Director, Inline PAL, Stateful Browser Agent & Frontier Mind Hub**: Rebalanced OHM Director into a 2-column Cinema Production Cockpit, kept PAL conversations streaming inline with photorealistic studio portraits and saved 1-click routines, upgraded Private Browser's local agent with step-by-step memory, refreshed Chat `@Folder` context dynamically on every turn, and persisted Frontier Mind Hub preferences across restarts.
+- **First-Party macOS Sequoia Navigation & Ongoing Studio Polish**: Continued refinements across the single contextual sidebar, tactile press-bounce, live model download progress badges, Apple Photos rapid culling, Voice Studio, and Multi-Mac LAN Mesh.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.76/OHM-1.5.76-macOS-arm64.dmg" length="131913687" type="application/octet-stream" sparkle:edSignature="zCXDeH4qDxPbijFGUcAHhY7MSqPJJbjKBvOsvQx4nymHzaew5UG24rs3oEVybtAupAxgv0YwhxxobZWzAtOBDg=="/>
+        </item>
+        <item>
             <title>1.5.75</title>
             <pubDate>Sun, 27 Dec 2026 12:38:32 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.75</link>
@@ -170,25 +189,6 @@
 - **Models Hub, Music Studio DAW & Ongoing Studio Polish**: Continued refinements across local model management, Music Studio's four-zone DAW, PAL's OHM-scoped network transparency, Video, Image, 3D, Voice, Storyboards, Stage, Notebook, and Multi-Mac LAN Mesh.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.67/OHM-1.5.67-macOS-arm64.dmg" length="129690813" type="application/octet-stream" sparkle:edSignature="gAkt7atHGDVVmoINfz8drtGTkf5KYcrPcZIFJ4qrA5Ar3MxFeUKt2cvSaF0bhwKc8zAi5Ip5Wb5u95VC/e89Bg=="/>
-        </item>
-        <item>
-            <title>1.5.66</title>
-            <pubDate>Sat, 26 Dec 2026 22:40:23 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.66</link>
-            <sparkle:version>272</sparkle:version>
-            <sparkle:shortVersionString>1.5.66</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Unified Titlebar Live Activity, Smart Sidebar & View History**: Added a global titlebar live-activity pill for active studio renders, Back/Forward view history controls, unified `⌘\` sidebar toggling across every workspace, and Project Workspace Snapshots with drag-to-project and right-click management.
-- **Native macOS Shortcuts & Enhanced Command Palette**: Added built-in Apple Shortcuts actions for asking OHM locally, generating local images, and saving to Notebook, plus fuzzy-search Command Palette access to Settings panes, installed local models, and appearance toggles.
-- **Surgical Diff-Apply in Chat Note Dock & Cleaner Think Workspaces**: Added inline green/red diff preview with one-click Apply and Undo from Chat directly into docked Notebook notes, deduplicated Chat's header controls, and extended PAL Next-Step suggestions to Chat and Private Browser.
-- **Persistent OHM Director & Unified PAL Experience**: Upgraded Director with dynamic brief-driven narration, inline shot editing, session persistence across studio handoffs, and one-click full production queueing, while unifying PAL access into its full-page workspace.
-- **Seamless Cross-Studio Handoffs & 3D Block & Render-Over**: Added 1-click 3D-to-Images Block & Render-Over, Storyboards Cast Locker access, Image-to-Video End Frame & 360° Neural 3D handoffs, universal drag-and-drop support for images, audio, and video across studios, and cleaner 3D and Stage headers.
-- **Single Contextual Sidebar, 3D Idea Scroller & Balanced Settings**: Streamlined single-sidebar navigation with a collapsible Model Tuning group, scrollable 3D perspective starter ideas across creative studios, reorganized Settings layouts with working search clearing, and PAL Live Avatar beta options.
-- **Interactive Frontier Mind Hub & macOS Control Kit**: Enhanced the Mind Map with direct node dragging and live impact explanations, alongside interactive XY steering pads, mood controls, and refined macOS-native controls throughout the app.
-- **Models Hub, Music Studio DAW & Ongoing Studio Polish**: Continued refinements across local model management, Music Studio's four-zone DAW, PAL's OHM-scoped network transparency, Video, Image, 3D, Voice, Storyboards, Stage, Notebook, and Multi-Mac LAN Mesh.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.66/OHM-1.5.66-macOS-arm64.dmg" length="129639036" type="application/octet-stream" sparkle:edSignature="hfEKpQqUzayioL5w9HWfAyekAH5Xk+fdghVVYb+y8oqA2MXiLzwB//R5mxi1sFJtDreRJSi/RNHWa/lv9ue6Dg=="/>
         </item>
     </channel>
 </rss>
