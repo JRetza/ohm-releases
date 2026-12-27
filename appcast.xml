@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.74</title>
+            <pubDate>Sun, 27 Dec 2026 11:35:44 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.74</link>
+            <sparkle:version>280</sparkle:version>
+            <sparkle:shortVersionString>1.5.74</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Obsidian MPC Polyphonic Sampler & Studio Arrange Redesign**: Upgraded Music Studio's **Perform** mode with a dedicated polyphonic on-device MPC sampler (independent of the media player) featuring built-in studio drum and melodic chop kits, custom per-pad sample loading, real-time Filter/Drive/Pitch/Space hardware knobs, Mute/Solo modes, per-pad 16-step LED sequencing, and milled anodized-aluminum hardware craft — and redesigned **Arrange** mode with a scrubbable bar ruler, arrangement section markers, detached track header cards, segmented 4-bar waveform clips, and an anchored Brush-to-Repaint popover.
+- **Unified Studio Glass Depth & PAL Watchdog Polish**: Standardized background transparency across PAL, Director, Settings, Models, Tuning Lab, Create Model, Frontier Hub, and RAM Stack to match Chat's calm frosted readability, and cleaned up PAL's Watchdog & Network tab with balanced status cards and crisp contrast.
+- **Local AI Engine, Headless Apple Shortcuts & Multimodal MCP**: Added persistent local conversation resume, expanded native Apple Silicon structured-output and adapter support, upgraded Apple Shortcuts to return local answers headlessly for chaining, improved Spotlight and deep-link launching, exposed creative write tools over local MCP, and routed Watch Folder drops straight into PAL automation.
+- **Reimagined 3-Mode AI Music Studio (`Create · Arrange · Perform`) & DAW Upgrades**: Redesigned Music Studio around an interactive Drawable Energy Arc, machined **Mood Compass**, interactive **Circle of Fifths**, live mic **Hum / Beatbox** capture, inline 4-stem mixing with stem-targeted overdubbing, live `A/B` compare and `Take A / B / C` auditioning, plus per-track AUv3 instrument hosting and expanded MIDI recording in the full DAW.
+- **Pro Visual & Spatial Studio Upgrades (Video, Images, Photo Develop & Stage)**: Added automatic still-panel handling for Storyboard-to-Video exports, any-subject foreground rotoscoping with portrait orientation support, detail-preserving `Upscale 2×`, live highlight/shadow clipping indicators and live Photos grid develop previews, enhanced masked Generative Fill parity, and multi-limb IK isolation in OHM Stage.
+- **Stateful Private Browser Agent, Live `@Folder` Context & Notebook Preview**: Upgraded Private Browser's local agent with step-by-step memory and smoother page interaction, refreshed Chat `@Folder` context dynamically on every turn, improved Notebook Live Preview formatting, synced PAL's Live Avatar to speech cadence, and persisted Frontier Mind Hub preferences across restarts.
+- **Redesigned OHM Director, Inline PAL & App-Wide Light Mode Polish**: Rebalanced OHM Director into a 2-column Cinema Production Cockpit, kept PAL conversations streaming inline with Stop/Copy/Save/Replay controls, and polished frosted Light Mode button contrast across the app.
+- **First-Party macOS Sequoia Navigation & Ongoing Studio Polish**: Continued refinements across the single contextual sidebar, tactile press-bounce, live model download progress badges, Apple Photos rapid culling, Living Photos, Spatial Moodboard, 3D Studio, Voice Studio, Models Hub, and Multi-Mac LAN Mesh.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.74/OHM-1.5.74-macOS-arm64.dmg" length="131875132" type="application/octet-stream" sparkle:edSignature="Mdgkj7hpeY6fRtmS7xiBaQX5vkD0/oKoFxGDiHbVKPoCWxbQQFqH4nejGk+XkN9FVZenjOAkSxVCI+S2sNpdCQ=="/>
+        </item>
+        <item>
             <title>1.5.73</title>
             <pubDate>Sun, 27 Dec 2026 10:50:44 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.73</link>
@@ -170,23 +189,6 @@
 - **PAL Watchdog, Network Transparency & Creative Studio Upgrades**: Continued enhancements across PAL's OHM-scoped network monitor and isolated Git sandboxes, plus ongoing polish across Video, Image, 3D, Voice, Storyboards, Stage, Notebook, and Multi-Mac LAN Mesh.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.65/OHM-1.5.65-macOS-arm64.dmg" length="129625010" type="application/octet-stream" sparkle:edSignature="AAO5imXhabL1WlIo/5/DxR6av4R81CnoVl0T2p/LhRFunumM625uha4g/PHvuY0L6WfCLk2X/zuOISmjfEQ3Ag=="/>
-        </item>
-        <item>
-            <title>1.5.64</title>
-            <pubDate>Sat, 26 Dec 2026 20:58:30 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.64</link>
-            <sparkle:version>270</sparkle:version>
-            <sparkle:shortVersionString>1.5.64</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **macOS Sequoia Native Control Kit & App-Wide Apple Polish:** Refined OHM across Shell, Library, Models, Settings, Chat, Notebook, Images, Video, PAL, Director, Tuning Lab, and Frontier Hub with true macOS Sequoia segmented controls, compact switches, halo-free precision sliders, frosted popup menus and sheets, native 8-spoke radial activity indicators, Apple Photos-style Library selection rings, a Spotlight-style Chat slash-command palette, non-blocking floating inspector drawers, Activity Monitor-style PAL telemetry tiles, cleaner macOS Menu Bar shortcuts (no global collisions with View History, Chat Find, or Window Close), and accurate traffic-light alignment.
-- **Interactive Frontier Mind Hub Instruments:** Explore your local AI's reasoning and creative controls through tactile macOS HIG instruments — an interactive hyperbolic Mind Map with hover/click reinforcement and time-decay simulation, a click-and-drag Neural Steering XY Compass with center-zero bipolar depth control, a live-gradient Synesthesia Mood XY Pad with Tap-Tempo and animated cubic-Bézier motion stage, and an interactive Theorem Lab featuring a draggable Optimal Transport morph ribbon, live entropy distribution chart, and UCB1 Model Bandit Arena.
-- **PAL Live Video Call & Floating PiP (Opt-In Beta):** Enable **PAL Live Video Call** under `Settings → General → Beta Features` to talk face-to-face with PAL in a Zoom-style local call window with full-duplex local voice, live captions, active-listening animations, studio personas, and a draggable Picture-in-Picture overlay.
-- **First-Party macOS Sequoia Navigation & Full-Page Workspaces:** Floating inset macOS sidebar with persisted open/collapsed state (`⌘\`), Back/Forward view history (`⌘[` / `⌘]`), global shortcuts for every Space & Studio, adaptive 2-column Settings, and PAL’s prominent **Running Now** cockpit.
-- **Redesigned Models Hub & Music Studio DAW:** Full-width Models catalog with segmented filters, compact Storage management, and dismissible Starter Pack banner; plus a rebuilt 4-zone Logic-class Music Studio DAW with Audio Units, 8-Band FFT EQ, 16-Pad MPC, and AI Mastering Match.
-- **PAL Watchdog, OHM-Scoped Network Monitor & Isolated Git Sandboxes:** Real-time local model watchdog, strictly OHM-only network visibility with 1-click Air-Gap Lock and Emergency Stop, and isolated temporary Git worktree sandboxes.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.64/OHM-1.5.64-macOS-arm64.dmg" length="129626205" type="application/octet-stream" sparkle:edSignature="Jh16isLA94A6kSxwCBPeO1DwtjztHcDqPTU6/WhD0UaQ8oxHkkKOg4gmBO/5S9tEI1e2WclkAmlAYStc6/YFDg=="/>
         </item>
     </channel>
 </rss>
