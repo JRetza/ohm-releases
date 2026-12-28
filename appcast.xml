@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.95</title>
+            <pubDate>Mon, 28 Dec 2026 15:36:25 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.95</link>
+            <sparkle:version>301</sparkle:version>
+            <sparkle:shortVersionString>1.5.95</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Image Studio Pro Canvas & Calm/Pro Mode**: Added a 1-click **Calm / Pro** mode switch in Image Settings, a **Visual Multi-LoRA Stack** with per-adapter strength sliders, interactive **Prompt Weight Chips** for adjusting emphasis without syntax typing, a **3-Slot Visual Reference Strip** (*Composition*, *Style*, *Subject*) with local Edge/Depth guide extraction, 1-click **Apple Vision Face & Detail Refine**, and **4× Subtle Variations** with locked-seed consistency.
+- **Shareable Showcase Card Exporter, Smart Asset Clipboard & Local Codebase Map**: Export any Image Studio creation inside an Obsidian Spatial Glass **Showcase Card** (`2× PNG` with optional *100% Local on Apple Silicon · OHM* badge), access your 8 most recent creations from the **Smart Asset Clipboard** (`⌘K`), scan any local repository offline with the **Local Codebase Architecture Map** (`⌘K`), and launch **PAL Live Audio** or **Image Studio** straight from the macOS Menu Bar.
+- **Natural-Language Canvas Direction, `@Character` Identity Cards & Local Brain Search**: Added **Direct Your Canvas** inside Image Studio Settings (steer lighting, lens, color grade, framing, and variations with plain English), persistent **Brand & Character Identity Cards** (`@handle` visual DNA expansion across Studios), a unified offline **Local Brain Omni-Search** across Notes, Chats, Media & Identities (`⌘K`), and 1-click **0 B Cloud Provenance Certificates** inside the Fullscreen Lightbox HUD.
+- **Director-Level Image Shaping & GPU Finishing Darkroom**: Upgraded **Image Studio** with an interactive **Camera Angle & Shot Framing** dial, a 5-zone **Spatial Zone Composition** grid (*Top/Sky, Left, Center, Right, Foreground*), an interactive **Concept Blend (A ↔ B Morph)** slider, a 1-click **Locked-Seed Variation Matrix**, a native **Finishing Darkroom** (instant GPU exposure, contrast, saturation, warmth, and vignette grading with 1-click saved copies), and native local Edge/Depth guide extraction.
+- **Music-Reactive Spatial 3D Grid Backdrop & Clearer Watchdog Status**: OHM's Obsidian Spatial Glass 3D grid warping, traveling energy dots, and wave ripples now subtly breathe with music playing inside OHM or anywhere on your Mac with zero extra permissions; upgraded **PAL Watchdog** status cards with clear circular checkmark badges.
+- **Pro Interactive Settings Drawers Across All 7 Creative Studios**: Upgraded **Image**, **Chat**, **Storyboards**, **3D**, **Video**, **Voice**, and **Music** settings drawers with pinned Quick Section Jump Bars, removable **Active Overrides** pills, **A / B Compare** toggles, **1-click Settings Snapshots**, shareable Preset JSON copy & import, live **Hardware Memory & Render Budget** pills, Quick-Find search in Image & Chat, and collapsible **Live Compiled Local Call** previews.
+- **Visual & Spatial Glass Upgrades Across OHM**: Added cursor-tracked **Spatial Glass** specular highlights, a live **Theme, Accent & Quick Profiles Preview** inside Appearance Settings (*Creator*, *Minimalist*, *macOS Native*, *Daylight Studio*), 1-click **Preferences JSON** export in Storage & Privacy, a toggleable **Media Metadata HUD (`I`)** and **2× Optical Loupe (`Z`)** in Fullscreen Lightbox, **Present Mode** in **OHM Stage**, and **2.39:1 Cinema Scope** + **8-Shot** plans in **OHM Director**.
+- **OHM Lab & Studio Power Tools**: Added a **5-Axis Capability Radar Chart** in **Prompt Eval Suite**, a **Token-Length Distribution Histogram** with 1-click **Outlier Pruning** in **Dataset Factory**, unified **Color Grading & Film Stock** with **Match Light & Lens** in Images, an interactive **PBR Material Sphere** and **256×256mm Build-Plate Visualizer** in 3D, **Tap Tempo**, **Key Wheel**, interactive **Song Section Timeline**, and **3-Band EQ Curve** in Music, **3-second Voice Preview** in Voice, **Camera Motion Rig** in Video, **Category Filters** in `⌘K` Command Palette, **Cluster Filters** in the Notebook Knowledge Graph, live **Queue ETA** in Run Queue, and run telemetry in the Model Switcher.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.95/OHM-1.5.95-macOS-arm64.dmg" length="130341022" type="application/octet-stream" sparkle:edSignature="r7G1hwrcfZdoYNTyvbGVdEoyKXg6T5Sn0F22wpqfdYRH4nWdEjmkmbM97EStF/VDC+on1m08oXfxuFqr8qGoDw=="/>
+        </item>
+        <item>
             <title>1.5.94</title>
             <pubDate>Mon, 28 Dec 2026 15:27:08 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.94</link>
@@ -172,26 +191,6 @@
 - **Reimagined 3-Mode AI Music Studio & Polyphonic Obsidian MPC**: Redesigned Music Studio (`Create · Arrange · Perform`) with a Drawable Energy Arc, machined **Mood Compass**, dedicated **Circle of Fifths**, 4-stem Arrange timeline, and a dedicated polyphonic 16-pad **Obsidian MPC** sampler alongside the full multi-track DAW and Audio Units.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.86/OHM-1.5.86-macOS-arm64.dmg" length="130084660" type="application/octet-stream" sparkle:edSignature="rVtGDOZQ2MCP7YtF+Z+UL5Y1HS2u1rWHaTIkxlrUy5MmmtvnGtg71D4cssgWTVZ+QCIsKWDC24xOEssXGTp1Aw=="/>
-        </item>
-        <item>
-            <title>1.5.85</title>
-            <pubDate>Sun, 27 Dec 2026 21:38:19 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.85</link>
-            <sparkle:version>291</sparkle:version>
-            <sparkle:shortVersionString>1.5.85</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **PAL Acoustic Spatial Waveform, Streaming Speech & Wired Quick-Start Goals**: Focused PAL Live Call on a vibrant, audio-reactive Spatial Waveform themed directly to your Accent Color in Settings, paired with sub-second clause-by-clause streaming speech across distinct local studio voices and clickable example goals in **How to Use PAL** that launch live in Mission Control.
-- **Reorganized Dream Mode, Installed-First RAM Stack Planner & Cleaner Settings**: Rebalanced **Dream Mode** into a clear 2-column reflection layout, focused **RAM Stack Planner** on your installed local models by default (with an optional full-catalog simulator and category filters), and reorganized **Settings** (`General`, `Memory & AI`, and `Storage & Privacy`) for calmer macOS readability.
-- **Interactive OHM Director 2.0 & Built-In Film Craft Guide**: Upgraded **OHM Director** with a live interactive Animatic Preview monitor, a draggable Story Energy Arc, Cinema Style Blueprints, 1-click Pacing Rhythms, quick Lens/Framing/Transition controls, shot reordering and duplication, 1-click Shooting Script export, and a toggleable plain-English **Film Craft Guide**.
-- **Unified OHM Lab & 16 Interactive Power Tools**: Consolidated Model Creation, LoRA & Merge Tuning, Frontier Mind/Steering/Theorem Lab, RAM Stack, and interactive power tools (**OHM Flow Visual Node Canvas**, **Model Quantizer**, **Prompt Eval Suite & Blind Arena**, **Dataset Factory**, **Local Data Lab**, **Batch Processor**, **Live Recorder**, and **Quick Capture**) into one cohesive **OHM Lab** workspace with built-in interactive explanations and Chat **Logit Lens**.
-- **Chat Reliability, Internal Self-Knowledge & Browser Start Page Polish**: Hardened local Chat context budgeting for longer conversations, updated OHM's built-in documentation and self-knowledge across all new Lab, Director, and PAL tools, and refreshed the Private Browser start page.
-- **Full-Page Manage Storage Workspace, Library Recipes & Local A2A Interop**: Moved **Manage Storage** into a spacious full-page 2-column workspace, added 1-click Library **Recipes** with full prompt and settings restoration (plus missing-model install prompts), and added opt-in offline/LAN **A2A** peer discovery and task handoffs alongside local MCP in PAL.
-- **Mac Power Search, Spotlight Ideas Grid & Reorganized macOS Sidebar**: Added offline **Mac Power Search** in Private Browser, a calm borderless Spotlight-style Ideas grid, high-contrast squircle toasts, rotating studio headlines, and a reorganized macOS sidebar with **WorkBench**, **Director**, and footer **Settings**.
-- **Reimagined 3-Mode AI Music Studio & Polyphonic Obsidian MPC**: Redesigned Music Studio (`Create · Arrange · Perform`) with a Drawable Energy Arc, machined **Mood Compass**, dedicated **Circle of Fifths**, live mic capture, 4-stem Arrange timeline with Brush-to-Repaint auditioning, and a dedicated polyphonic 16-pad **Obsidian MPC** sampler alongside the full multi-track DAW and Audio Units.
-- **Pro Visual, Spatial & Productivity Studios**: Expanded creative workflows across 60fps 3D parallax Living Photos, Spatial Moodboard Canvas, Screen-Snip Lens, detail-preserving `Upscale 2×`, Apple Metal 2× Smooth Motion, any-subject foreground rotoscoping, local Foley SFX, Storyboard Character Sheets, 1-click 3D Block & Render-Over, Chat Quote-to-Reply & surgical Notebook diff-apply, Vault Auto-Linking, stateful Private Browser agent, headless Apple Shortcuts, and Multi-Mac LAN Mesh.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.85/OHM-1.5.85-macOS-arm64.dmg" length="130060863" type="application/octet-stream" sparkle:edSignature="jP4+BIBK/RKPms367/0de528/KwM/zvRZT520iy36eSk03FfbGKMeWSzZNgaQVKOmIFc3gZHPkIif+jDg7AGDQ=="/>
         </item>
     </channel>
 </rss>
