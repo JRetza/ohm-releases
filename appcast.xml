@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.83</title>
+            <pubDate>Sun, 27 Dec 2026 18:58:24 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.83</link>
+            <sparkle:version>289</sparkle:version>
+            <sparkle:shortVersionString>1.5.83</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Interactive OHM Director 2.0 & Built-In Film Craft Guide**: Upgraded **OHM Director** with a live interactive Animatic Preview monitor (with Rule-of-Thirds framing guide and subtle camera motion), a draggable Story Energy Arc, 6 Cinema Style Blueprints with color-grade palettes, 1-click Pacing Rhythms, tap-to-cycle Lens, Framing, and Transition chips, shot reordering and duplication, 1-click Shooting Script export, and a toggleable plain-English **Film Craft Guide**.
+- **Expanded Inclusive PAL Personas & Natural Studio Voices**: Expanded PAL to 8 diverse, inclusive studio personas (`Nova`, `Aria`, `Zara`, `Chloe`, `Priya`, `Atlas`, `Sage`, and `Marcus`), upgraded neural voice clarity and vocal mastering with smooth sentence streaming, added a 1-click **Test Voice** audition control, and refined audio-locked 60Hz lip-sync and facial expressions.
+- **Chat Reliability, Context Stability & Built-In Identity Polish**: Hardened local Chat context budgeting and KV-cache recovery to eliminate prompt decode errors on longer or self-referential conversations, and added instant built-in identity responses.
+- **Unified OHM Lab & Interactive Guided Power Tools**: Consolidated Model Creation, LoRA & Merge Tuning, Frontier Mind/Steering/Theorem Lab, RAM Stack, and 8 interactive power tools into one cohesive **OHM Lab** workspace organized across 4 clear pillars — complete with built-in interactive explanations and Chat **Logit Lens**.
+- **Recipe Settings Restoration, Full-Page Storage & Local A2A Interop**: Improved Library recipe settings restoration, moved **Manage Storage** into a spacious full-page 2-column macOS workspace, and added opt-in offline/LAN **A2A** peer discovery and task handoffs alongside local MCP in PAL.
+- **Mac Power Search, Spotlight Ideas Grid & Reimagined Music Studio**: Added offline **Mac Power Search** in Private Browser, a calm borderless macOS Spotlight-style Ideas grid, squircle toasts, rotating studio headlines, reorganized macOS sidebar, and the 3-mode **Music Studio** with the polyphonic 16-pad **Obsidian MPC**.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.83/OHM-1.5.83-macOS-arm64.dmg" length="138004753" type="application/octet-stream" sparkle:edSignature="JfPm1MXYnk2xm6NJPPXvb09OLs0BZkA/cgsFkkvrk/R5p+/xiPgWr6APx0tmOqI7MIZOu1sSnVozcY0khcjqAg=="/>
+        </item>
+        <item>
             <title>1.5.82</title>
             <pubDate>Sun, 27 Dec 2026 18:44:47 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.82</link>
@@ -170,23 +187,6 @@
 - **First-Party macOS Sequoia Navigation & Ongoing Studio Polish**: Continued refinements across the single contextual sidebar, tactile press-bounce, live model download progress badges, Apple Photos rapid culling, Living Photos, Spatial Moodboard, 3D Studio, Voice Studio, Models Hub, and Multi-Mac LAN Mesh.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.74/OHM-1.5.74-macOS-arm64.dmg" length="131875132" type="application/octet-stream" sparkle:edSignature="Mdgkj7hpeY6fRtmS7xiBaQX5vkD0/oKoFxGDiHbVKPoCWxbQQFqH4nejGk+XkN9FVZenjOAkSxVCI+S2sNpdCQ=="/>
-        </item>
-        <item>
-            <title>1.5.73</title>
-            <pubDate>Sun, 27 Dec 2026 10:50:44 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.73</link>
-            <sparkle:version>279</sparkle:version>
-            <sparkle:shortVersionString>1.5.73</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Pace-Setting Local AI Engine, Headless Shortcuts & Multimodal MCP**: Wired disk-backed KV-cache session persistence for instant local conversation resume, expanded Apple MLX structured-JSON & adapter support, upgraded Apple Shortcuts to return local answers headlessly for chaining, buffered cold-launch Spotlight & deep-link opens, exposed creative write tools over local MCP, and routed Watch Folder drops straight into PAL automation.
-- **Reimagined 3-Mode AI Music Studio (`Create · Arrange · Perform`) & AUv3 DAW Upgrades**: Redesigned Music Studio with a Drawable Energy Arc, machined **Mood Compass**, interactive **Circle of Fifths**, live mic **Hum / Beatbox** capture, inline 4-stem CoreAudio mixing with stem-targeted neural overdubbing, live `A/B` compare & `Take A / B / C` auditioning, milled **Obsidian MPC** with transient-sliced chop pads, live DSP knobs & swung 16-step pattern WAV bounce, plus per-track AUv3 software instrument hosting and un-capped MIDI recording in the DAW.
-- **Pro Visual & Spatial Upgrades (Video NLE, Any-Subject Rotoscope, Super-Res, Photo Develop & Compositor)**: Added automatic still-panel conversion for Storyboard-to-Video NLE exports, any-subject foreground rotoscoping with portrait orientation preservation, multi-pass Metal detail-preserving `Upscale 2×`, live highlight/shadow clipping zebras & live non-destructive Photos grid develop previews, transform/feather/invert parity for masked Generative Fill, and multi-limb IK isolation in OHM Stage.
-- **Stateful Autonomous Browser Agent, Live `@Folder` RAG & Fence-Safe Notebook Preview**: Upgraded Private Browser `/agent` with step-by-step memory, React-safe input filling, and automatic overlay cleanup; upgraded Chat `@Folder` RAG to dynamically query on every turn; made Notebook Live Preview preserve fenced code blocks & tables cleanly; upgraded PAL Live Avatar to cadence-synced speech animation; and loaded persisted Frontier Mind Hub Core Memory & Steering preferences on launch.
-- **Redesigned OHM Director, Inline PAL & App-Wide Light Mode Polish**: Rebalanced OHM Director into a 2-column Cinema Production Cockpit, kept PAL conversations streaming inline with rich Markdown & Stop/Save/Replay controls, and fixed frosted Light Mode button contrast across every outlined button, popup menu, and toolbar pill app-wide.
-- **First-Party macOS Sequoia Navigation & Ongoing Studio Polish**: Continued refinements across the single contextual sidebar, tactile press-bounce, live model download `%` badges, Apple Photos rapid culling, 3D Studio, Voice Studio, Models Hub, and Multi-Mac LAN Mesh.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.73/OHM-1.5.73-macOS-arm64.dmg" length="131851826" type="application/octet-stream" sparkle:edSignature="Hb+kWfkuf939UHSbCSCP767YycRvUIbtcpaeZmLYoBie4kW0teNyqfvd9Bgvf5f+O+GT/0xndS5BYHT/v4mRBw=="/>
         </item>
     </channel>
 </rss>
