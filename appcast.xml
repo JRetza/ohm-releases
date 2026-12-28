@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.5.90</title>
+            <pubDate>Mon, 28 Dec 2026 13:41:55 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.90</link>
+            <sparkle:version>296</sparkle:version>
+            <sparkle:shortVersionString>1.5.90</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Interactive Studio Settings Drawers & 1-Click Snapshots Across All Tools**: Upgraded **Image**, **Chat**, **Storyboards**, **Video**, **Voice**, and **Music** settings drawers with pinned Quick Section Jump Bars, **1-click Settings Snapshots**, collapsible **Live Compiled Local Call** previews, and bespoke interactive visual instruments — including a live Composition Frame & Studio Lighting/Lens/Color Rig in Images, Context Window Budget bar in Chat, Live Animatic Filmstrip in Storyboards, Cinema Frame & Denoising Curve in Video, Auto-Ducking Envelope in Voice, Song Structure Timeline & Mastering Envelope in Music, and consistent prompt-bar Settings access across every studio.
+- **OHM Flow Modular Patch Cables & Private Library Pipelines**: Upgraded **OHM Flow** in **OHM Lab** with drag-to-patch modular synth virtual cables (magnetic snap, gravity-draped cords, feedback-loop protection, and 1-click unplugging) plus 1-click **Save to Library** and instant reload from **Private Library → Recipes**.
+- **Smarter Visual & Video Duplicate Detection in Private Library**: Upgraded duplicate detection across **Creations Library** and **Personal Photos Library** with perceptual visual matching (catching identical and near-duplicate images even when metadata or file formats differ), cross-library video duplicate detection, and clearer **Vault Health** labeling.
+- **Studio Ergonomics, Storyboards & Persistent PAL Preferences**: Moved **Storyboard** and **Music** Settings into their prompt composer bars to match every other studio, remembered per-tool dismissals of **PAL Next Steps** across sessions, streamlined the **System Resources** popover footer into a single balanced row, removed the legacy beta toggle in Settings, and cleaned up UI polish across RAM Stack Planner and Storyboards.
+- **PAL Graduated Out of Beta & Enabled by Default**: **PAL** and **PAL Live Audio** are now out of Beta and enabled by default in the primary Spaces sidebar, featuring a full-width unobstructed **Live Audio Hero Stage**, a living multi-layer Spatial Acoustic Waveform, clearer voice pronunciation and smoother sentence pacing, hands-free local studio voice commands, and a refreshed floating **Mini PAL** pop-out.
+- **Director Live Rendered Animatics & Live Local Model Racing**: Upgraded **OHM Director**'s Live Animatic Preview to render real linked Library frames with cross-dissolve Ken Burns motion and an energy-coupled draggable Story Arc; added subtle audio-reactive ambient studio lighting; upgraded **OHM Lab**'s **Blind A/B Arena** with live local model racing, added a live interactive **Token Probability Curve** in Chat Settings, directly draggable **3-Band Voice EQ**, **Film-Stock Look Swatches** in Image Studio, a top-level **Recipes** switcher in Private Library, and drag-and-drop from Library straight onto **OHM Lab**.
+- **Library Vault Health Orphaned-File Scanner & Live PAL Watchdog Monitor**: Vault Health now scans OHM's local storage for unreferenced media and scratch files with 1-click cleanup while keeping databases and models strictly protected; added a real-time **Watchdog Monitor & Token Stream** inside PAL's Watchdog tab, alongside adaptive Light Mode polish across **OHM Stage**, **Music Studio**, and **OHM Lab**.
+- **App-Wide Performance, Unified OHM Lab, Manage Storage & Local Interop**: Reduced idle CPU/GPU wakeups and improved small-screen responsiveness across the app, promoted **OHM Lab** into the primary Spaces sidebar, added a full-page **Manage Storage** workspace, 1-click Library **Recipes** with missing-model prompts, offline/LAN **A2A** peer discovery alongside local MCP in PAL, and offline **Mac Power Search** in Private Browser.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.90/OHM-1.5.90-macOS-arm64.dmg" length="130220980" type="application/octet-stream" sparkle:edSignature="my63i6xPbclw5qy6z39qp7+hMpA5clDawL27/bG5T6idfyEgCwVJMsyIdVIKw7amAr4sMO3S2zLAw9hK09eoDQ=="/>
+        </item>
+        <item>
             <title>1.5.89</title>
             <pubDate>Mon, 28 Dec 2026 13:07:05 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.89</link>
@@ -166,26 +185,6 @@
 - **Mac Power Search, Spotlight Ideas Grid & Core Stability**: Added offline **Mac Power Search** in Private Browser, a calm borderless Spotlight-style Ideas grid, squircle toasts, and CoreAudio/memory lifecycle improvements across the app.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.81/OHM-1.5.81-macOS-arm64.dmg" length="137357224" type="application/octet-stream" sparkle:edSignature="wLRicwI8r6MRGqmsk2IA6WpsdEUGxVw84Wriipnnxm8Sa2yiAiLKB0/IeYthp+aX+VJmot2tnpVAuY6tdDRPDw=="/>
-        </item>
-        <item>
-            <title>1.5.80</title>
-            <pubDate>Sun, 27 Dec 2026 17:28:14 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.80</link>
-            <sparkle:version>286</sparkle:version>
-            <sparkle:shortVersionString>1.5.80</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Unified OHM Lab & Interactive Guided Power Tools**: Consolidated Model Creation, LoRA & Merge Tuning, Frontier Mind/Steering/Theorem Lab, RAM Stack, and 8 new interactive power tools (**OHM Flow Visual Node Canvas**, **Model Quantizer & Shrink Lab**, **Prompt Eval Suite & Blind A/B Arena**, **Dataset Factory**, **Local Data Lab**, **Batch Studio Processor**, **Live Recorder**, and **Quick Capture**) into one cohesive **OHM Lab** workspace organized across 4 clear pillars — complete with built-in interactive explanations, Chat **Logit Lens**, and PAL's **36-Pose Pack Studio**.
-- **Expressive Photorealistic PAL Lip-Sync & Facial Expressions**: Upgraded Nova's Live Call portrait in **PAL** with a full multi-pose photorealistic viseme and facial-expression engine — animating natural speech articulation, warm smiling vowels, realistic multi-stage blinks, subtle idle eye gaze, and conversational expressions (listening, thinking, curious, excited, amused, empathetic, confident, and focused) smoothly at 60fps completely offline.
-- **Full-Page Manage Storage Workspace & Unified Lab Design**: Moved **Manage Storage** into a spacious full-page 2-column macOS workspace with live drive usage breakdown, category filters, smart quick-select cleanup, and 1-click Reveal/Verify controls — and unified all Lab tools (`Frontier Hub`, `Tuning Lab`, `Create Model`, `RAM Stack`) with consistent full-width layouts and `‹ WorkBench` navigation.
-- **Local A2A (Agent2Agent) Interop & Peer Discovery in PAL**: Added opt-in offline/LAN **A2A** support right alongside local MCP — serving OHM's Agent Card and local task handoffs with built-in peer discovery inside PAL's **MCP & External Agents** tab.
-- **Mac Power Search in Private Browser & Rotating Start Page**: Deep-search your Mac offline directly from OHM's local Browser toolbar — scanning hidden files, caches, logs, preferences, and inside-file contents — alongside a refreshed rotating privacy-first Browser start page.
-- **Borderless macOS Spotlight Ideas Grid, Squircle Toasts & Rotating Studio Headlines**: Replaced the 3D coverflow idea stack with a calm, borderless 2-column macOS Spotlight-style suggestion grid, upgraded app-wide toasts to high-contrast macOS continuous squircles, and brought bold rotating editorial headlines to **Music**, **Voice**, and **Storyboards**.
-- **Reorganized macOS Sidebar (`WorkBench`, `Director`, `CREATE`, `LABS & SYSTEM`, & Footer `Settings`) & Interactive Visual Power Controls**: Reorganized the sidebar with **WorkBench** + **Director** in `SPACES` and **Settings (`⌘,`)** pinned in the footer, and added interactive visual instruments across Chat, Theorem Lab, Tuning Lab, Custom Model Wizard, RAM Stack, Neural Steering, Voice, 3D, Images, Director, Stage, Storyboards, and Private Library.
-- **Core Stability, Memory & Battery Improvements**: Unified the local inference & embedding backend for conflict-free concurrent runs and clean idle/quit memory reclamation, added automatic idle sleep and clean teardown for CoreAudio MPC & turntable playback, and tightened resource lifecycles across the app.
-- **1-Click Library Recipes (`.ohmrecipe`), Live Apple Silicon HUD & Reimagined 3-Mode Music Studio**: Save and reload complete creative recipes directly in your **Library**, monitor live Apple Silicon performance from the top-bar HUD with 1-click **Free Model RAM**, and produce tracks in the redesigned 3-mode **Music Studio** with the polyphonic 16-pad **Obsidian MPC**.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.80/OHM-1.5.80-macOS-arm64.dmg" length="135031443" type="application/octet-stream" sparkle:edSignature="YOG/uoi+F2k1mL+Wl6vlE+p5ihMmMurkJNPkUYixANO0nXgkFWeesTf31+2/wuhgnp4z0ct1zzdRz5qIHnn4DQ=="/>
         </item>
     </channel>
 </rss>
