@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.6</title>
+            <pubDate>Mon, 28 Dec 2026 23:26:42 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.6</link>
+            <sparkle:version>312</sparkle:version>
+            <sparkle:shortVersionString>1.6.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Models Hub Sorting & Visual Status Clarity**: Sort local models by **Fastest (tok/s)**, **Size**, **Parameters**, **Lowest RAM**, **Usage**, **Newest**, and **Name**; active downloads now highlight in crisp blue while uninstalled models appear in clean greyscale so installed, installing, and available models stand out at a glance.
+- **Reorganized OHM Lab (12 Workbenches + Instant Search & Quick-Start Guides)**: Consolidated 26 Lab tools into 12 clean, tabbed workbenches with instant sidebar search, sub-tab jump links, and plain-English 1-2-3 step guides on every screen.
+- **2027 Frontier Suite & OHM Self-Evolve & Forge**: Added local 3D Gaussian Splatting, Full-Duplex PAL barge-in, Live World Shaders, encrypted P2P Studio Sync, **OHM Auto-Optimizer**, **OHM Forge** local mini-apps, **Sleep-Time DoRA**, **OHM Self-Forge**, hardware provenance credentials, and new Spatial-Grid image cancel animations.
+- **Sensory Magic Suite & Unified Studio Workflows**: Added **Universal Magic Drop**, **Living Atmosphere** ambient glow, opt-in hardware micro-foley, **Visual Time-Travel Filmstrip**, **Interactive AirDrop Showcase**, smart **Vault Health** scan caching, and unified **Dream & Nightshift**, **Zero-Bot Recorder**, **OHM Cut**, and **OHM Recall** workflows.
+- **Living Creative OS, OHM Lab Frontier Tools & Faster Image Generation**: Added **Executive Producer Autopilot**, **OHM Spatial HUD**, **Real-Time Neural Canvas Mirror**, **OHM Studio Mesh 2.0**, **OHM Vault Redact**, **Universal DNA Dropper**, on-device MLX training & profiling tools, and **Turbo Speed Boost** in Image Studio.
+- **Personal Model Fusion, Live Music Beat Sync, Image Magic & PAL**: Added **Personal Model Fusion**, opt-in **Live System Music Beat Sync**, `.ohmpack` Project Bundles, **Magic Subject Lift**, **Drag-the-Sun Relighting**, **Infinite Uncrop**, **Magic Poster**, **Magic Eraser**, custom **3-Stop Color Gradients**, offline **Audio Overview Podcasts**, and **PAL** graduated out of Beta.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.6/OHM-1.6.6-macOS-arm64.dmg" length="130736090" type="application/octet-stream" sparkle:edSignature="Ad6bfwgYAW/WEyfVktm0gKaTJukJIw9Ql+WFoVgYYs2x6/HNsBXPQXGseEEobioVfb638Rqv9U+S2oec8LbrCQ=="/>
+        </item>
+        <item>
             <title>1.6.5</title>
             <pubDate>Mon, 28 Dec 2026 22:29:58 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.5</link>
@@ -163,25 +180,6 @@
 - **Instant On-Demand Vault Health, OHM Flow Cables & PAL Graduation**: **Vault Health** opens immediately with on-demand cancellable scans and orphaned-file cleanup; **OHM Flow** supports modular drag-to-patch cables and Library pipelines; **PAL** and **PAL Live Audio** are graduated out of beta with a full-width acoustic waveform stage and live Watchdog status cards.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.96/OHM-1.5.96-macOS-arm64.dmg" length="130513279" type="application/octet-stream" sparkle:edSignature="4ogFRpb6lBfUBAmmWuI/7+C9w0E0GOr7GGlps467jleZ+5UYDi1XgRY/DQgP1TFerAa5oZblvCxWGyX3ZSGGAQ=="/>
-        </item>
-        <item>
-            <title>1.5.95</title>
-            <pubDate>Mon, 28 Dec 2026 15:36:25 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.95</link>
-            <sparkle:version>301</sparkle:version>
-            <sparkle:shortVersionString>1.5.95</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Image Studio Pro Canvas & Calm/Pro Mode**: Added a 1-click **Calm / Pro** mode switch in Image Settings, a **Visual Multi-LoRA Stack** with per-adapter strength sliders, interactive **Prompt Weight Chips** for adjusting emphasis without syntax typing, a **3-Slot Visual Reference Strip** (*Composition*, *Style*, *Subject*) with local Edge/Depth guide extraction, 1-click **Apple Vision Face & Detail Refine**, and **4× Subtle Variations** with locked-seed consistency.
-- **Shareable Showcase Card Exporter, Smart Asset Clipboard & Local Codebase Map**: Export any Image Studio creation inside an Obsidian Spatial Glass **Showcase Card** (`2× PNG` with optional *100% Local on Apple Silicon · OHM* badge), access your 8 most recent creations from the **Smart Asset Clipboard** (`⌘K`), scan any local repository offline with the **Local Codebase Architecture Map** (`⌘K`), and launch **PAL Live Audio** or **Image Studio** straight from the macOS Menu Bar.
-- **Natural-Language Canvas Direction, `@Character` Identity Cards & Local Brain Search**: Added **Direct Your Canvas** inside Image Studio Settings (steer lighting, lens, color grade, framing, and variations with plain English), persistent **Brand & Character Identity Cards** (`@handle` visual DNA expansion across Studios), a unified offline **Local Brain Omni-Search** across Notes, Chats, Media & Identities (`⌘K`), and 1-click **0 B Cloud Provenance Certificates** inside the Fullscreen Lightbox HUD.
-- **Director-Level Image Shaping & GPU Finishing Darkroom**: Upgraded **Image Studio** with an interactive **Camera Angle & Shot Framing** dial, a 5-zone **Spatial Zone Composition** grid (*Top/Sky, Left, Center, Right, Foreground*), an interactive **Concept Blend (A ↔ B Morph)** slider, a 1-click **Locked-Seed Variation Matrix**, a native **Finishing Darkroom** (instant GPU exposure, contrast, saturation, warmth, and vignette grading with 1-click saved copies), and native local Edge/Depth guide extraction.
-- **Music-Reactive Spatial 3D Grid Backdrop & Clearer Watchdog Status**: OHM's Obsidian Spatial Glass 3D grid warping, traveling energy dots, and wave ripples now subtly breathe with music playing inside OHM or anywhere on your Mac with zero extra permissions; upgraded **PAL Watchdog** status cards with clear circular checkmark badges.
-- **Pro Interactive Settings Drawers Across All 7 Creative Studios**: Upgraded **Image**, **Chat**, **Storyboards**, **3D**, **Video**, **Voice**, and **Music** settings drawers with pinned Quick Section Jump Bars, removable **Active Overrides** pills, **A / B Compare** toggles, **1-click Settings Snapshots**, shareable Preset JSON copy & import, live **Hardware Memory & Render Budget** pills, Quick-Find search in Image & Chat, and collapsible **Live Compiled Local Call** previews.
-- **Visual & Spatial Glass Upgrades Across OHM**: Added cursor-tracked **Spatial Glass** specular highlights, a live **Theme, Accent & Quick Profiles Preview** inside Appearance Settings (*Creator*, *Minimalist*, *macOS Native*, *Daylight Studio*), 1-click **Preferences JSON** export in Storage & Privacy, a toggleable **Media Metadata HUD (`I`)** and **2× Optical Loupe (`Z`)** in Fullscreen Lightbox, **Present Mode** in **OHM Stage**, and **2.39:1 Cinema Scope** + **8-Shot** plans in **OHM Director**.
-- **OHM Lab & Studio Power Tools**: Added a **5-Axis Capability Radar Chart** in **Prompt Eval Suite**, a **Token-Length Distribution Histogram** with 1-click **Outlier Pruning** in **Dataset Factory**, unified **Color Grading & Film Stock** with **Match Light & Lens** in Images, an interactive **PBR Material Sphere** and **256×256mm Build-Plate Visualizer** in 3D, **Tap Tempo**, **Key Wheel**, interactive **Song Section Timeline**, and **3-Band EQ Curve** in Music, **3-second Voice Preview** in Voice, **Camera Motion Rig** in Video, **Category Filters** in `⌘K` Command Palette, **Cluster Filters** in the Notebook Knowledge Graph, live **Queue ETA** in Run Queue, and run telemetry in the Model Switcher.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.95/OHM-1.5.95-macOS-arm64.dmg" length="130341022" type="application/octet-stream" sparkle:edSignature="r7G1hwrcfZdoYNTyvbGVdEoyKXg6T5Sn0F22wpqfdYRH4nWdEjmkmbM97EStF/VDC+on1m08oXfxuFqr8qGoDw=="/>
         </item>
     </channel>
 </rss>
