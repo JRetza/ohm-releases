@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.3</title>
+            <pubDate>Mon, 28 Dec 2026 20:40:54 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.3</link>
+            <sparkle:version>308</sparkle:version>
+            <sparkle:shortVersionString>1.6.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Sensory Magic Suite (Universal Magic Drop, Living Atmosphere, Hardware Micro-Foley, Time-Travel Filmstrip & Interactive AirDrop Showcase)**: Added **Universal Magic Drop** (`⌘K`) routing any Photo, Audio, Video, PDF, or 3D file to instant local studio moves; **Living Atmosphere** (Solar Cycle & Canvas-Chameleon ambient backdrop glow) + opt-in **Hardware-Instrument Micro-Foley & Trackpad Detents**; **Visual Time-Travel Filmstrip** non-destructive pass scrubber & branch forking; and 1-click **Interactive AirDrop Showcase (`.html`)** client reveals with draggable Before/After curtains and a `0 B Cloud` seal.
+- **Smart Vault Health Scan Cache & Unified Studio Workflows**: **Vault Health** now remembers your last scan and opens straight to your results (`Up to date`) without prompting for unnecessary rescans unless significant library changes occur; unified **Dream Mode & OHM Nightshift**, unified **Zero-Bot Call Tap & Local Mic Recorder**, unified **OHM Cut** (`5-Track Timeline`, `Beat-Synced Montage`, and `Burn-In Kinetic Captions`), and unified **OHM Recall & Local Brain Search**.
+- **OHM Forge, Universal DNA Dropper, Vault Redact & Balanced Image Aspect Grid**: Added **OHM Forge** (1-prompt local `.ohmapp` mini-app builder), **Universal Cross-Modal DNA Dropper** (Photo ↔ Music ↔ Video ↔ 3D), **OHM Vault Redact** (offline PII, secret, face blur & EXIF/GPS safe-share studio), and a symmetrical 3×2 Aspect Ratio tile grid in Image Settings.
+- **Living Creative OS & OHM Lab Frontier Research (23 Tools)**: Added **1-Brief Executive Producer Autopilot**, **OHM Spatial HUD (`⌥Space`)**, **Real-Time Neural Canvas Mirror**, **OHM Studio Mesh 2.0**, **On-Device MLX LoRA / DoRA Trainer**, **Speculative Decoding Lab**, **Activation Steering Concept Sliders**, **Autonomous Prompt Evolver**, **Local Red-Team Auditor**, **Apple Silicon Roofline Profiler**, and **Image Turbo Speed Boost**.
+- **Live System Music Beat Sync, Personal Model Fusion & Image Magic Studio**: Added opt-in **Live System Music Beat Sync**, **Personal Model Fusion** with live **Fusion Pill**, `.ohmpack` Project Bundles, **Magic Subject Lift**, **Drag-the-Sun Relighting**, **Infinite Uncrop**, **Magic Poster**, **Magic Eraser**, **3-Stop Color Gradients**, offline **2-Host Audio Overview Podcasts**, **Vision OCR**, **Broadcast Mastering**, and **PAL** graduated out of Beta.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.3/OHM-1.6.3-macOS-arm64.dmg" length="130692696" type="application/octet-stream" sparkle:edSignature="GE498TPeLeyp7qQz6n5oHyoQHulsIA4zgq3EbCULZXAkT8hSPCUgqG4Ib3DYiAT0gWoHGlESidwN/dsSLTAMBw=="/>
+        </item>
+        <item>
             <title>1.6.2</title>
             <pubDate>Mon, 28 Dec 2026 20:19:56 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.2</link>
@@ -172,25 +188,6 @@
 - **Unified OHM Lab, Full-Page Manage Storage & Local Interop**: Promoted **OHM Lab** into the primary Spaces sidebar, added a full-page **Manage Storage** workspace, 1-click Library **Recipes**, opt-in offline/LAN **A2A** peer discovery alongside local MCP in PAL, and offline **Mac Power Search** in Private Browser.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.93/OHM-1.5.93-macOS-arm64.dmg" length="130279169" type="application/octet-stream" sparkle:edSignature="Q5u/52Rb2xcHdeSXYa0q609MCZnhpZ0eOTZsfjm0FPmz77XykHLF76hYLRPMKrh1Be4KPXXAMBlsimfL0yPiAQ=="/>
-        </item>
-        <item>
-            <title>1.5.92</title>
-            <pubDate>Mon, 28 Dec 2026 14:35:22 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.92</link>
-            <sparkle:version>298</sparkle:version>
-            <sparkle:shortVersionString>1.5.92</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Pro Interactive Settings Drawers Across All 7 Creative Studios**: Upgraded **Image**, **Chat**, **Storyboards**, **3D**, **Video**, **Voice**, and **Music** settings drawers with pinned Quick Section Jump Bars, removable **Active Overrides** pills, **A / B Compare** toggles, **1-click Settings Snapshots**, shareable Preset JSON copy & import, live **Hardware Memory & Render Budget** pills, Quick-Find search in Image & Chat, and collapsible **Live Compiled Local Call** previews.
-- **Bespoke Visual Instruments & Studio Power Tools**: Unified **Color Grading & Film Stock** with a live 3-zone LUT strip and 1-click **Match Light & Lens** in Images; added an interactive **PBR Material Sphere** and **256×256mm Build-Plate Visualizer** in 3D; added **Tap Tempo**, **Major/Minor Key Wheel**, interactive **Song Section Timeline**, and **3-Band EQ Curve** in Music; added a **3-Band EQ Curve** and **3-second Voice Preview** in Voice; added a visual **Camera Motion Rig** wired into local Video generation; added **Present Mode** in **OHM Stage**; added **Category Filters** in the `⌘K` Command Palette; added **Cluster Filters** in the Notebook Knowledge Graph; added live **Queue ETA** in Run Queue; and added observed run telemetry in the Model Switcher.
-- **Instant On-Demand Vault Health, Cancellable Scans & Custom Model Reliability**: **Vault Health** in Private Library now opens immediately with on-demand local scans, live progress readouts, and a **Cancel Scan** control; improved memory-safe thumbnail caching across Library grids; and resolved a false-positive security warning on locally created custom visual style models.
-- **OHM Flow Modular Patch Cables & Private Library Pipelines**: Upgraded **OHM Flow** in **OHM Lab** with drag-to-patch modular synth virtual cables plus 1-click **Save to Library** and instant reload from **Private Library → Recipes**.
-- **Smarter Visual & Video Duplicate Detection in Private Library**: Upgraded duplicate detection across **Creations Library** and **Personal Photos Library** with perceptual visual matching and cross-library video duplicate detection.
-- **PAL Graduated Out of Beta & Enabled by Default**: **PAL** and **PAL Live Audio** are enabled by default in the primary Spaces sidebar with a full-width **Live Audio Hero Stage**, a multi-layer Spatial Acoustic Waveform, clearer voice pacing, and a refreshed floating **Mini PAL** pop-out.
-- **Director Live Rendered Animatics & Live Local Model Racing**: Upgraded **OHM Director** with real linked Library frame previews and energy-coupled Story Arc pacing, plus live local model racing in **OHM Lab**'s **Blind A/B Arena** and a live **PAL Watchdog Monitor**.
-- **Unified OHM Lab, Full-Page Manage Storage & Local Interop**: Promoted **OHM Lab** into the primary Spaces sidebar, added a full-page **Manage Storage** workspace, 1-click Library **Recipes**, opt-in offline/LAN **A2A** peer discovery alongside local MCP in PAL, and offline **Mac Power Search** in Private Browser.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.92/OHM-1.5.92-macOS-arm64.dmg" length="130262143" type="application/octet-stream" sparkle:edSignature="lPd31bssi+8GMuBzbWNUBRwZ7kVfK9S5sRZEWq88pBsildu3u/qSHflwxyLF6HbB4G2W9p3iKQpEw/OsKCvUBg=="/>
         </item>
     </channel>
 </rss>
