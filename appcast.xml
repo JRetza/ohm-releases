@@ -3,6 +3,29 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.9</title>
+            <pubDate>Tue, 29 Dec 2026 00:03:03 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.9</link>
+            <sparkle:version>315</sparkle:version>
+            <sparkle:shortVersionString>1.6.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Next-Gen Creative OS Suite (Auto-Router, @Vault Context, Live A|B Battles, Project Rooms & `.ohmapp` Stage)**: Added an instant **Smart Local Auto-Router (`Auto`)** in Chat, a searchable **`@Vault` Context Picker** with live token budgets, real on-device **`A|B` Live Model Battles** with saved personal Elo rankings, persistent **Project Workspaces** with shared Style DNA, a calmer Chat toolbar popover, a **`Preview | Code` Artifact Stage** with 1-click **`.ohmapp`** & standalone HTML export, expanded **`ohm://`** deep links, and automatic warm model residency on high-memory Macs.
+- **Live Image & FLUX Generation Progress Stage**: Added an animated aspect-ratio scan frame, 4-stage pipeline stepper (**Load Metal → Encode Prompt → Denoise → Decode VAE**), live progress bar, and elapsed timer in Image Studio so large models give clear visual feedback from the very first second.
+- **Live System Music Beat Sync & Live Audio Meter**: Improved macOS system audio beat sync and hardware clock locking so the 3D Spatial Grid visibly warps, pulses, and ripples to Apple Music, Spotify, and any Mac audio — with a live beat meter and 1-click permission helper inside **Settings → Appearance**.
+- **Reorganized OHM Lab (12 Tabbed Workbenches + Search & Quick-Start Guides) & Simplified Library Switcher**: Consolidated OHM Lab into 12 clean, searchable workbenches with plain-English 1-2-3 instructions on every screen, and simplified the Library `Creations · Recipes · Photos` switcher so labels never truncate.
+- **Models Hub Sorting & Visual Status Clarity**: Sort local models by **Fastest (tok/s)**, **Size**, **Parameters**, **Lowest RAM**, **Usage**, **Newest**, and **Name**; active downloads highlight in crisp blue while uninstalled models appear in clean greyscale.
+- **2027 Frontier Suite, Self-Evolve & Sensory Magic**: Includes local 3D Gaussian Splatting, Full-Duplex PAL, Live World Shaders, encrypted P2P Studio Sync, **OHM Auto-Optimizer**, **OHM Forge** local mini-apps, **Universal Magic Drop**, **Living Atmosphere** ambient glow, **Visual Time-Travel Filmstrip**, **Interactive AirDrop Showcase**, **Personal Model Fusion**, **Turbo Speed Boost**, and **PAL** graduated out of Beta.
+- **Next-Gen Creative OS Suite (Auto-Router, @Vault Context, Live A|B Battles, Project Rooms & `.ohmapp` Stage)**: Added an instant **Smart Local Auto-Router (`Auto`)** in Chat, a searchable **`@Vault` Context Picker** with live token budgets, real on-device **`A|B` Live Model Battles** with saved personal Elo rankings, persistent **Project Workspaces** with shared Style DNA, a calmer Chat toolbar popover, a **`Preview | Code` Artifact Stage** with 1-click **`.ohmapp`** & standalone HTML export, expanded **`ohm://`** deep links, and automatic warm model residency on high-memory Macs.
+- **Live Image & FLUX Generation Progress Stage**: Added an animated aspect-ratio scan frame, 4-stage pipeline stepper (**Load Metal → Encode Prompt → Denoise → Decode VAE**), live progress bar, and elapsed timer in Image Studio so large models give clear visual feedback from the very first second.
+- **Live System Music Beat Sync & Live Audio Meter**: Improved macOS system audio beat sync and hardware clock locking so the 3D Spatial Grid visibly warps, pulses, and ripples to Apple Music, Spotify, and any Mac audio — with a live beat meter and 1-click permission helper inside **Settings → Appearance**.
+- **Reorganized OHM Lab (12 Tabbed Workbenches + Search & Quick-Start Guides) & Simplified Library Switcher**: Consolidated OHM Lab into 12 clean, searchable workbenches with plain-English 1-2-3 instructions on every screen, and simplified the Library `Creations · Recipes · Photos` switcher so labels never truncate.
+- **Models Hub Sorting & Visual Status Clarity**: Sort local models by **Fastest (tok/s)**, **Size**, **Parameters**, **Lowest RAM**, **Usage**, **Newest**, and **Name**; active downloads highlight in crisp blue while uninstalled models appear in clean greyscale.
+- **2027 Frontier Suite, Self-Evolve & Sensory Magic**: Includes local 3D Gaussian Splatting, Full-Duplex PAL, Live World Shaders, encrypted P2P Studio Sync, **OHM Auto-Optimizer**, **OHM Forge** local mini-apps, **Universal Magic Drop**, **Living Atmosphere** ambient glow, **Visual Time-Travel Filmstrip**, **Interactive AirDrop Showcase**, **Personal Model Fusion**, **Turbo Speed Boost**, and **PAL** graduated out of Beta.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.9/OHM-1.6.9-macOS-arm64.dmg" length="130767975" type="application/octet-stream" sparkle:edSignature="WcjBqznx9lSWXjxktNX1BmahT8FvMkmfP12u8UnWDvRUkXzoR95o92rgOjI8dq0lpfSQJgiJIHB6o0zm3M9lAw=="/>
+        </item>
+        <item>
             <title>1.6.8</title>
             <pubDate>Mon, 28 Dec 2026 23:55:39 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.8</link>
@@ -155,25 +178,6 @@
 - **Reimagined 3-Mode AI Music Studio, Polyphonic Obsidian MPC & Pro Spatial Studios**: Redesigned **Music Studio** (`Create · Arrange · Perform`) with a Drawable Energy Arc, machined **Mood Compass**, **Circle of Fifths**, 4-stem Arrange timeline with Brush-to-Repaint, and a dedicated polyphonic 16-pad **Obsidian MPC** sampler; expanded 60fps 3D parallax Living Photos, Spatial Moodboard Canvas, `Upscale 2×`, Apple Metal 2× Smooth Motion, foreground rotoscoping, local Foley SFX, Storyboard Character Sheets, 3D Block & Render-Over, Private Browser **Mac Power Search**, reorganized macOS sidebar, and core Apple Silicon memory, battery & stability optimizations across the last 25 releases.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.0/OHM-1.6.0-macOS-arm64.dmg" length="130656919" type="application/octet-stream" sparkle:edSignature="ox8nbx/y10AY8Pem2ti+lCiqRpI7Nhqldr3rWydzX2K30g/56/mnZ3vvfSwTb67E1EcLpitZNKGhy7aIYRvRAw=="/>
-        </item>
-        <item>
-            <title>1.5.98</title>
-            <pubDate>Mon, 28 Dec 2026 18:00:50 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.5.98</link>
-            <sparkle:version>304</sparkle:version>
-            <sparkle:shortVersionString>1.5.98</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Live System Music Beat Sync (Apple Music / Spotify)**: Added an opt-in **Live System Music Beat Sync** toggle in **Settings → Appearance** that syncs OHM's 3D Spatial Grid, ambient glow, traveling energy dots, and wave ripples directly to the real-time beat of music playing anywhere on your Mac.
-- **OHM Lab Personal Model Fusion, Live Fusion Toolbar Pill & `.ohmpack` Project Bundles**: Layer your custom model, taste signals from favorites, and multi-adapter **Concept Cocktails** live on top of any base model across Studios — with a 1-click **Fusion Quick-Dial Pill** inside Image & Chat settings and 1-click **`.ohmpack` Project Bundle** export (`⌘K`) with a verifiable `0 B Cloud` provenance certificate.
-- **Next-Level Image Magic & Workflow Suite**: Added **Magic Subject Lift & Background Teleport**, **Drag-the-Sun Live Canvas Relighting**, **Infinite Uncrop**, **Steal This Look**, **Tap-to-Edit Magic Wand**, **Magic Poster** (text behind subject), **6-Angle Film Shoot**, **Sketch-to-Reality Mirror**, zero-prompt **Magic Eraser**, **Smart Prompt Architect**, **Recipe DNA Inspector**, **Canvas Eyedropper**, **Contact-Sheet Triage**, and 1-click **5-Format Smart Social Export Packs**.
-- **Custom Color Gradients, Expanded Lighting & Lenses, and Streamlined Drawers**: Upgraded the **Studio Lighting, Lens & Color Rig** with a custom **3-Stop Color Gradient Designer**, expanded lighting moods and optical lenses, a **Calm / Pro** mode toggle in Image and Chat settings, a **Visual Multi-LoRA Shelf**, interactive **Prompt Weight Chips**, and cleaner single-row dropdowns.
-- **Cross-Studio Local Superpowers**: Added an offline **2-Host Audio Overview Podcast** and instant **Vision OCR** in **Notebook**, **Multi-Speaker Dialogue Studio** in **Voice**, **Broadcast Mastering & Social Hook Trimming** in **Music**, **Score & Voiceover Auto-Muxing**, **Seamless Loop Export**, and **Still-to-Images** in **Video**, plus **Snap Screen** from the macOS Menu Bar and Command Palette.
-- **Showcase Cards, Smart Asset Clipboard, `@Character` Identities & Local Brain Search**: Added a shareable **Showcase Card** exporter, **Smart Asset Clipboard**, **Local Codebase Architecture Map**, **Direct Your Canvas**, persistent **`@handle` Identity Cards**, and unified **Local Brain Omni-Search**.
-- **Pro Interactive Settings Drawers, Visual Instruments & Spatial Glass Polish**: Upgraded all 7 Creative Studio settings drawers with Quick Section Jump Bars, Active Overrides, A/B Compare, 1-click Snapshots, Hardware Budgets, and Live Call previews.
-- **Instant On-Demand Vault Health, OHM Flow Cables & PAL Graduation**: **Vault Health** opens immediately with cancellable scans and orphaned-file cleanup; **OHM Flow** supports modular drag-to-patch cables; **PAL** and **PAL Live Audio** are enabled by default with a full-width acoustic waveform stage.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.5.98/OHM-1.5.98-macOS-arm64.dmg" length="130532250" type="application/octet-stream" sparkle:edSignature="J4yOJdIfA5tZwHWAS26uMFLBgMh8sKsoHTeHrpwenqd3eoQzN0ogNdro8hHtz8dKY7st+4aNRhURUbR58ZEiBQ=="/>
         </item>
     </channel>
 </rss>
