@@ -1,1 +1,1 @@
-f4aa2f4dc2042cdaabe942ea8b153eaadce55eeead6088b7bb08edebb355c279  OHM-1.6.21-macOS-arm64.dmg
+817db572610fb3dd2bbe19e29c966519895145a722aeea7b6934086026328dc4  OHM-1.6.22-macOS-arm64.dmg
