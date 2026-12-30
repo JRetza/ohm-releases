@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.30</title>
+            <pubDate>Wed, 30 Dec 2026 13:55:41 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.30</link>
+            <sparkle:version>336</sparkle:version>
+            <sparkle:shortVersionString>1.6.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Apple Silicon Unified Memory, GPU & Battery Optimization**: Automatic cross-studio memory coordination and idle engine unloading keep Unified Memory lean across Chat, Images, Video, 3D, Voice, and Music, alongside quieter background GPU/CPU usage, faster launch behavior, smoother scrolling, and rock-solid multi-thread audio and video export stability.
+- **Expanded Image Studio Scenery, Atmosphere & Art Mediums**: Massively expanded choices across **Background Scenery**, **Atmosphere & Weather**, and **Art Medium** — all integrated directly into the live **Look Preview** viewfinder, Saved Camera Looks, and Library metadata.
+- **Streamlined Models Hub & Unified Memory Card**: Reworked the Local Models header into a clean, non-scrolling toolbar with unified **Add Model** (including Hugging Face search, URL downloads, and local imports) and **Tools** menus, and integrated active resident-model eject controls directly inside the Unified Memory card.
+- **Offline HTML Portfolio Export in Private Library**: Export selected creations, open folders, or entire projects directly from Private Library into a self-contained offline interactive HTML portfolio with a built-in Lightbox.
+- **Instant Batch Stop & Reliable Sidebar Navigation**: Made stopping active multi-image batches immediate across every stage of generation and ensured the top-left sidebar toggle always reopens cleanly across all spaces including Photos and Zen Mode.
+- **60fps Continuous 3D Cinema Camera Rig & Unified Obsidian 3D Viewports**: Orbit, elevate, zoom, and tilt a real-time 3D camera rig directly inside **Camera Angle & Shot Framing**, and enjoy neutral dark obsidian 3D quad viewports matching the rest of OHM.
+- **Streamlined Sidebar, Fluid Drawer Transitions, Smarter Updates & Retro CRT Animations**: Reorganized the main sidebar around daily workflow with contextual back links, framed **OHM Spark** in the unified workspace container, verified strictly newer releases in the Update modal, added smooth frosted-glass drawer transitions, and added matching retro CRT power-on and power-off animations.
+- **Live 3D Music Waveform Grid (Opt-In), Split-Screen Companion (`⌥⌘B`) & Native macOS Integration**: Includes opt-in Live System Music waveform reactivity, the floating Split Companion, non-destructive Image Edit History, Apple Shortcuts (`ohm://`), expanded Spotlight search, automatic temp-cache cleanup, **OHM Spark**, **Infinite Uncrop (21:9)**, dedicated **Private Photos (`⇧⌘P`)**, **Image Magic Studio**, floating **`⌥ Space` Quick Bar**, Finder Quick Actions, and 12 searchable **OHM Lab** workbenches.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.30/OHM-1.6.30-macOS-arm64.dmg" length="131080803" type="application/octet-stream" sparkle:edSignature="oGL0tsYOTjKX4pbpl+g/G+TA8TD3VGxEk7T2zzMk53S8X8BYTVV8SfsQzCP5cilGfScC7P42VzthjfFWFBblAQ=="/>
+        </item>
+        <item>
             <title>1.6.29</title>
             <pubDate>Wed, 30 Dec 2026 09:42:40 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.29</link>
@@ -183,26 +202,6 @@
 - **Next-Gen Creative OS & System-Wide Quick Bar (`⌥ Space`)**: Includes the floating `⌥ Space` Quick Bar over any Mac app, macOS Finder Quick Actions, Smart Local Auto-Router, `@Vault` Context Picker, local `A|B` Model Battles, persistent Project Workspaces, and **2027 Frontier Suite** interactive workbenches.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.21/OHM-1.6.21-macOS-arm64.dmg" length="130945925" type="application/octet-stream" sparkle:edSignature="aEWF/SrOWjhCoaU8ByjBeQ2/BTQ8YTe2+kJjqX9k62sfm05wm848QauZQYSLy23/BDlb7wMQM1W5GFJKMApFCA=="/>
-        </item>
-        <item>
-            <title>1.6.20</title>
-            <pubDate>Tue, 29 Dec 2026 16:16:04 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.20</link>
-            <sparkle:version>326</sparkle:version>
-            <sparkle:shortVersionString>1.6.20</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Unified Studio Prompt Bars, Theme-Aware Update Modal & Smart Single-Hop Updates**: Standardized every creative studio’s prompt bar (**Chat**, **Images**, **Storyboards**, **Video**, **Voice**, **Music**, **3D**, and **Spark**) around one calm frosted-glass design with borderless inputs, collapsed icon controls, and zero green focus borders; synced the Update & What’s New modal to your chosen accent theme; and upgraded OHM’s updater to always verify the latest release before installing so you jump straight to the newest version in one step.
-- **OHM Spark (Formerly OHM Stage) & Taller Rounded Canvas**: Renamed OHM’s modern Macromedia Flash-inspired animation, game, and standalone HTML5 studio to **OHM Spark** across the app, documentation, and web experience, with a taller main work canvas and standard rounded Obsidian Spatial Glass corners.
-- **Redesigned Private Library, Dedicated Top-Level Photos Space & Instant Vault Health**: Separated **Photos** into its own top-level space right beside **Library** so Private Library stays focused on **Creations & Recipes**; collapsed Library chrome into one calm header with on-demand filters and a grouped selection bar; and upgraded **Vault Health** with instant cached results, perceptual duplicate detection, and orphaned-file cleanup.
-- **Full-Viewport OHM Lab (12 Searchable Workbenches) & Upgraded Models Hub**: Reorganized 26 local AI research tools into 12 clean, searchable **OHM Lab** workbenches with plain-English quick-start guides, unified single-row headers, and full-viewport layouts across **Self-Evolve & Forge**, **Prompts & Theory**, and **Hardware & Evals**; upgraded **Models Hub** with sorting by speed, size, parameters, RAM, usage, and recency plus clear visual install states and full-page storage management.
-- **Image Magic Studio, Infinite Uncrop (21:9) & Expanded Creative Suite**: Added **Magic Subject Lift & Background Teleport**, **Drag-the-Sun 60fps Relighting**, **Infinite Uncrop** (1-click **21:9 Cinema Wide**, **9:16 Vertical**, and per-edge feathered outpainting), **Steal This Look**, **Magic Poster**, **Magic Eraser**, **Live Sketch-to-Image Canvas**, **Saved Camera Looks**, **3-Stop Custom Color Gradients**, expanded **Film Stocks**, **Lighting Moods**, **Camera Lenses**, **Camera Angles**, **Batch Seed Strategies**, **Turbo Speed Boost**, full metadata inspectors, and clean prompt/model restoration from History and Library.
-- **Next-Gen Creative OS, Living Workflows & System-Wide Quick Bar (`⌥ Space`)**: Added the **Smart Local Auto-Router**, searchable **`@Vault` Context Picker**, live **`A|B` Model Battles**, persistent **Project Workspaces**, **1-Brief Executive Producer Autopilot**, floating **`⌥ Space` Quick Bar** over any Mac app, right-click macOS **Finder Quick Actions**, **OHM Forge** local `.ohmapp` mini-apps, **Universal Magic Drop**, **Universal DNA Dropper**, **OHM Cut** multi-track video editing, **OHM Vault Redact**, and **OHM Studio Mesh 2.0**.
-- **2027 Frontier Suite, Personal Model Fusion & On-Device MLX Research**: Added **Personal Model Fusion** with live Base vs. Fused previews and 1-click fusion controls across studios; added the **2027 Frontier Suite** (local 3D Gaussian Splatting, Full-Duplex PAL, interactive Live World Shaders, and encrypted P2P Studio Sync); and expanded **OHM Lab** with on-device **MLX LoRA / DoRA Training**, **Speculative Decoding**, **Activation Steering**, **Autonomous Prompt Evolver**, **Red-Team Auditor**, and **Apple Silicon Roofline** profiling.
-- **Reimagined 3-Mode Music Studio, Pro Spatial Studios & PAL Graduation**: Redesigned **Music Studio** (`Create · Arrange · Perform`) with a polyphonic **Obsidian MPC**, 4-stem timeline, **Circle of Fifths**, and broadcast mastering; upgraded **Notebook** with offline **2-Host Audio Overview Podcasts** and **Vision OCR**; upgraded **3D Studio** with Cinema, Terrain & Sky Lab and CAD modeling; graduated **PAL** and **PAL Live Audio** out of Beta with a full-width acoustic waveform stage; and disabled background system audio capture so macOS never shows OHM recording audio when idle.
-- **Obsidian Spatial Glass Craft, Privacy & Apple Silicon Reliability**: Delivered an app-wide macOS HIG craft pass with unified single-scroll settings drawers, calm frosted-glass info tooltips, live theme & brightness controls, `0 B Cloud` local provenance certificates, small-screen ergonomics, and continuous Apple Silicon memory, battery, and stability improvements across 40 releases.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.20/OHM-1.6.20-macOS-arm64.dmg" length="130894506" type="application/octet-stream" sparkle:edSignature="qru7aXYChS6xaYiuiCnFcdxr072rjLqVIj2HyfyNGp0WnT7FZ36UgDaHdVD7qc/r50OuvDPtkXHzSei+uiG+AA=="/>
         </item>
     </channel>
 </rss>
