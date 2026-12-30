@@ -3,6 +3,26 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.24</title>
+            <pubDate>Tue, 29 Dec 2026 21:13:43 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.24</link>
+            <sparkle:version>330</sparkle:version>
+            <sparkle:shortVersionString>1.6.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Retro CRT Power-Off Animation**: Closing OHM now plays a brief, smooth retro CRT-style collapse to a glowing center phosphor dot before exiting — automatically honoring active download protection and macOS Reduce Motion.
+- **Background Scenery Control & Expanded Image Studio Creative Catalog**: Added a dedicated **Background Scenery** picker (Studio, Minimal, Nature, Urban, Interior, and Surreal environments) so you can lock clean backdrops and prevent unwanted background clutter, plus newly expanded **Color Palettes & Film Stocks**, **Lighting Moods**, **Art Mediums**, and **Atmospheres** integrated across Saved Camera Looks and Library metadata.
+- **App-Wide macOS HIG Polish, Concentric Geometry, Models Hub Refinement & Live 3D Music Waveform Grid**: Completed an app-wide craft pass across Studio, Models Hub, OHM Lab, and Settings with uniform single-row headers, concentric corner geometry, tight prompt margins, and hover tooltips on icon controls; refined the Apple Silicon HUD pill labels; and upgraded opt-in **Live System Music Beat Sync** (off by default) to sculpt the 3D Spatial Grid directly with the live waveform of your playing music.
+- **Accurate Shot Framing, Simultaneous Camera Angles & Refined CFG Scale**: Upgraded Image Studio’s **Shot Framing & Camera Angle** controls for stronger composition adherence, added simultaneous framing + angle selection, tightened the **CFG Scale** range for more predictable results, and ensured full settings parity across direct and storyboard renders.
+- **Live Split-Screen Companion (`⌥⌘B`), Offline Interactive Portfolios & Non-Destructive Image History**: Open a floating side-by-side **Split Companion** beside any studio for a persistent scratchpad and drag-out Vault; export any project as a self-contained offline interactive portfolio; and step back to any edit pass directly beneath your Image Studio canvas.
+- **Native macOS Integration, Apple Shortcuts, Spotlight & Automatic Cache Cleanup**: Expanded macOS **Spotlight** indexing, native menu bar shortcuts (`Photos ⇧⌘P`, `PAL ⌥⌘P`, `OHM Spark ⌘0`, `Split Companion ⌥⌘B`), copyable **Apple Shortcuts** quick actions, and automatic background cache cleanup with a 1-click **Reclaim Cache** control in Settings.
+- **Borderless Studio Prompt Bars, Theme-Aware Updates & Smart Single-Hop Updating**: Standardized every creative studio’s prompt bar (**Chat**, **Images**, **Storyboards**, **Video**, **Voice**, **Music**, **3D**, and **Spark**) around one calm frosted-glass design; synced the Update & What’s New modal to your chosen accent theme; and upgraded OHM’s updater to always verify the latest release before installing so you jump straight to the newest version in one step.
+- **OHM Spark, Infinite Uncrop (21:9), Dedicated Photos Space & Full-Viewport OHM Lab**: Includes **OHM Spark** with a taller rounded work canvas, **Infinite Uncrop** outpainting in Image Studio, dedicated top-level **Photos** (`⇧⌘P`) beside a streamlined **Private Library** (`⇧⌘L`), and 12 searchable full-viewport **OHM Lab** workbenches.
+- **Image Magic Studio, Next-Gen Creative OS & 2027 Frontier Suite**: Includes **Magic Subject Lift & Background Teleport**, **Drag-the-Sun Relighting**, **Steal This Look**, **Magic Poster**, **Magic Eraser**, **Live Sketch-to-Image**, floating **`⌥ Space` Quick Bar**, macOS **Finder Quick Actions**, **Smart Local Auto-Router**, searchable **`@Vault` Context Picker**, local **`A|B` Model Battles**, persistent **Project Workspaces**, **Personal Model Fusion**, and **2027 Frontier Suite** interactive workbenches.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.24/OHM-1.6.24-macOS-arm64.dmg" length="130945553" type="application/octet-stream" sparkle:edSignature="mhwLndSYuHhw9twz6o0aFctvn+Gys6vwiUbiQJFPvp+uBIrg9yC+N4dtUuuaggPqgVcFkYVRxqF3Bb8bJkyHCw=="/>
+        </item>
+        <item>
             <title>1.6.23</title>
             <pubDate>Tue, 29 Dec 2026 19:47:47 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.23</link>
@@ -172,23 +192,6 @@
 - **Next-Gen Creative OS, Reorganized OHM Lab & Models Hub**: Includes the Smart Local Auto-Router, searchable `@Vault` Context Picker, local `A|B` Model Battles, persistent Project Workspaces, 1-click `.ohmapp` Artifact Stage exports, 12 searchable OHM Lab workbenches with quick-start guides, live music-reactive Spatial Grid improvements, and Models Hub sorting with clearer install states.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.15/OHM-1.6.15-macOS-arm64.dmg" length="130884094" type="application/octet-stream" sparkle:edSignature="FuGXF/nvKlMePL4TeGgDyrBNHHKTz58tWCaOmq6nh9VEQbsb0a5qFLWDZkcetsEo4XPgpsByko51/MVw322FCw=="/>
-        </item>
-        <item>
-            <title>1.6.14</title>
-            <pubDate>Tue, 29 Dec 2026 12:33:03 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.14</link>
-            <sparkle:version>320</sparkle:version>
-            <sparkle:shortVersionString>1.6.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Refined Top Bar, Tabbed Studio Inspectors & Stacked Prompt Bars**: Simplified the top bar with a compact `⌘K` search launcher and borderless utility icons; reorganized **Image Settings** (`Basics · Look · Prompt · Pro`) and **Chat Settings** (`General · Sampling · Voice & RAG`) into clean segmented tabs with sticky tab memory and a pinned Active Overrides strip; and collapsed prompt-bar tools to icon-only controls with tooltips and subtle active status dots stacked cleanly beneath the prompt across Studio.
-- **Expanded Image Studio Creative Suite & Rendering Reliability**: Added 1-click **Saved Camera Looks**, **Art Medium & Render Styles**, **Atmosphere & Weather** moods, **Composition Structure** controls, **16 Film Stocks & Digital Sensors**, **20 Lighting Moods**, **18 Camera Lenses**, **19 Camera Angles**, **Batch Seed Strategies** with prompt wildcard cycling, calm frosted-glass info icons on settings headers, and improved detail/edge-guidance compatibility across local image backends.
-- **System-Wide Floating Quick Bar (`⌥ Space`), Finder Quick Actions & Live Sketch**: Upgraded `⌥ Space` into a floating Obsidian Glass bar over any Mac app with quick actions, streaming local answers, and Replace-in-Place; added right-click macOS Finder Quick Actions to summarize files, remix images, or transcribe audio and video directly in OHM; added a unified **Live Sketch-to-Image Canvas**; and added a 1-click **Discover OHM’s Superpowers** showcase.
-- **Streamlined Studio Tooling (Zero Duplicate Tools)**: Consolidated overlapping dialogs across Image Studio, Notebook, and Command Palette into single unified experiences for Live Sketch, Expand Frame, X/Y Parameter Matrix, World & Character Bible, Floating Quick Bar, and Meeting & Audio Transcription.
-- **Precision Image Controls, Clean Prompt Restoration & Privacy Polish**: Added advanced detail guidance, optical presets, seamless tiling, edit fidelity, inpaint mask controls, clean prompt and original-model restoration from History and Library, unified Obsidian Spatial Glass modal polish, and automatic audio idle release so macOS never shows OHM listening when idle or backgrounded.
-- **Next-Gen Creative OS, Reorganized OHM Lab & Models Hub**: Includes the Smart Local Auto-Router, searchable `@Vault` Context Picker, local `A|B` Model Battles, persistent Project Workspaces, 1-click `.ohmapp` Artifact Stage exports, 12 searchable OHM Lab workbenches with quick-start guides, live music-reactive Spatial Grid improvements, and Models Hub sorting with clearer install states.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.14/OHM-1.6.14-macOS-arm64.dmg" length="130856683" type="application/octet-stream" sparkle:edSignature="kNFUUqSI08Rl1cu84uUa0V6E0T5Bp2Sd9AdqJ2q6zV45fnb/Ehh1DWYMEPBYCDNqqJgoX9dlHh/nq6871dJ4BA=="/>
         </item>
     </channel>
 </rss>
