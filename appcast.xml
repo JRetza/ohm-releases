@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.29</title>
+            <pubDate>Wed, 30 Dec 2026 09:42:40 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.29</link>
+            <sparkle:version>335</sparkle:version>
+            <sparkle:shortVersionString>1.6.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Streamlined Models Hub & Unified Memory Card**: Reworked the Local Models header into a clean, non-scrolling toolbar with unified **Add Model** (including Hugging Face search, URL downloads, and local imports) and **Tools** menus, and integrated active resident-model eject controls directly inside the Unified Memory card.
+- **Offline HTML Portfolio Export in Private Library**: Export selected creations, open folders, or entire projects directly from Private Library into a self-contained offline interactive HTML portfolio with a built-in Lightbox.
+- **Instant Batch Stop, Unified Memory Protection & Reliable Sidebar Toggle**: Made stopping active multi-image batches immediate across every stage of generation, tightened image cache memory management during large batches, and ensured the top-left sidebar toggle always reopens cleanly across all spaces including Photos and Zen Mode.
+- **60fps Continuous 3D Cinema Camera Rig & Live Look Preview**: Orbit, elevate, zoom, and tilt a real-time 3D camera rig directly inside **Camera Angle & Shot Framing**, paired with a live **Look Preview** viewfinder for Art Medium, Background Scenery, Atmosphere, Color Palette / Film Stock, Lighting, and Composition.
+- **Unified Neutral Obsidian 3D Studio Viewports & Smarter Update Accuracy**: Neutralized 3D Studio’s workspace and quad viewports to a consistent dark obsidian tone matching the rest of OHM, and ensured the What’s New / Update modal verifies strictly newer releases and jumps straight to the latest version in one step.
+- **Streamlined Sidebar, Fluid Drawer Transitions & Retro CRT Power-On / Power-Off**: Reorganized the main sidebar around daily workflow with contextual back links, framed **OHM Spark** in the unified workspace container, added smooth frosted-glass drawer transitions, and added matching retro CRT power-on and power-off animations (respecting download protection and macOS Reduce Motion).
+- **Background Scenery Control & Expanded Image Studio Creative Catalog**: Lock explicit Studio, Minimal, Nature, Urban, Interior, or Surreal backdrops to stop unwanted background clutter, plus expanded Color Palettes & Film Stocks, Lighting Moods, Art Mediums, and Atmospheres across Saved Camera Looks and Library metadata.
+- **Live 3D Music Waveform Grid (Opt-In), Split-Screen Companion (`⌥⌘B`) & Native macOS Integration**: Includes opt-in Live System Music waveform reactivity, the floating Split Companion, non-destructive Image Edit History, Apple Shortcuts (`ohm://`), expanded Spotlight search, automatic temp-cache cleanup, **OHM Spark**, **Infinite Uncrop (21:9)**, dedicated **Private Photos (`⇧⌘P`)**, **Image Magic Studio**, floating **`⌥ Space` Quick Bar**, Finder Quick Actions, and 12 searchable **OHM Lab** workbenches.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.29/OHM-1.6.29-macOS-arm64.dmg" length="131003702" type="application/octet-stream" sparkle:edSignature="juJ91dI4EZwZZYZLTKDo4kkaTjPY61mwpag6mcb82vMamcza6FlMYZvXIy9IANzJ/CZriSld5yJsUjzrZAD6Bw=="/>
+        </item>
+        <item>
             <title>1.6.28</title>
             <pubDate>Tue, 29 Dec 2026 23:03:23 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.28</link>
@@ -184,25 +203,6 @@
 - **Obsidian Spatial Glass Craft, Privacy & Apple Silicon Reliability**: Delivered an app-wide macOS HIG craft pass with unified single-scroll settings drawers, calm frosted-glass info tooltips, live theme & brightness controls, `0 B Cloud` local provenance certificates, small-screen ergonomics, and continuous Apple Silicon memory, battery, and stability improvements across 40 releases.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.20/OHM-1.6.20-macOS-arm64.dmg" length="130894506" type="application/octet-stream" sparkle:edSignature="qru7aXYChS6xaYiuiCnFcdxr072rjLqVIj2HyfyNGp0WnT7FZ36UgDaHdVD7qc/r50OuvDPtkXHzSei+uiG+AA=="/>
-        </item>
-        <item>
-            <title>1.6.19</title>
-            <pubDate>Tue, 29 Dec 2026 15:29:45 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.19</link>
-            <sparkle:version>325</sparkle:version>
-            <sparkle:shortVersionString>1.6.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Unified Studio Prompt Bars Across Every Tool**: Aligned **Music**, **3D**, **Voice**, and **Spark** prompt bars with the calm **Image Studio** frosted-glass design — featuring stacked borderless inputs, collapsed icon controls with tooltips, and one consistent layout across every creative studio.
-- **OHM Spark Canvas, Infinite Uncrop (21:9), Smart Single-Hop Updates & Quiet Audio Privacy**: Gave **OHM Spark** a taller main work canvas with standard rounded corners; wired **Infinite Uncrop** in Image Studio with 1-click **21:9 Cinema Wide**, **9:16 Vertical**, and per-edge feathered outpainting; updated OHM’s installer to always check for the latest release before applying a pending update so users jump straight to the newest version in one step; and disabled background system audio capture so macOS never shows OHM recording audio.
-- **Full-Viewport OHM Lab & Models Hub Polish**: Expanded **Self-Evolve & Forge**, **Prompts & Theory**, and **Hardware & Evals** to balanced full-viewport layouts; refined **OHM Lab**’s sidebar search and unified single-row workbench headers; and merged sorting and view toggles into a single clean header in **Models Hub**.
-- **Introducing OHM Spark (Formerly OHM Stage)**: Renamed OHM’s modern Macromedia Flash-inspired interactive animation, game, and HTML5 studio to **OHM Spark** across the app, documentation, and web experience.
-- **Redesigned Private Library & Dedicated Top-Level Photos Space**: Separated **Photos** into its own top-level space beside **Library** so Private Library stays focused on **Creations & Recipes**, with a single calm header, on-demand **Filters** strip, and grouped **Selection Bar** that stays clean on smaller MacBook screens.
-- **Expanded Image Studio Creative Suite & Metadata Inspectors**: Added 1-click **Saved Camera Looks**, expanded **Film Stocks**, **Lighting Moods**, **Camera Lenses**, **Camera Angles**, **Batch Seed Strategies**, calm frosted-glass info tooltips, and full generation metadata views across Image Studio and Private Library.
-- **System-Wide Floating Quick Bar (`⌥ Space`), Finder Quick Actions & Live Sketch**: Upgraded `⌥ Space` into a floating Obsidian Glass bar over any Mac app with streaming local answers and Replace-in-Place, added right-click macOS Finder Quick Actions, and unified overlapping tools including a **Live Sketch-to-Image Canvas**.
-- **Next-Gen Creative OS & Local Model Intelligence**: Includes the Smart Local Auto-Router, searchable `@Vault` Context Picker, local `A|B` Model Battles, persistent Project Workspaces, 1-click `.ohmapp` exports, **Models Hub** sorting with clear install states, and **2027 Frontier Suite** interactive workbenches.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.19/OHM-1.6.19-macOS-arm64.dmg" length="130893337" type="application/octet-stream" sparkle:edSignature="bWor/DIMDrpYVYgDYNHL5ux7/u06uilxcqcwxiRpR8EGVsWRItVpANNi4Yn9JIMfFieWInsdgxTfdT2YkM2iAw=="/>
         </item>
     </channel>
 </rss>
