@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.39</title>
+            <pubDate>Thu, 31 Dec 2026 00:01:39 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.39</link>
+            <sparkle:version>345</sparkle:version>
+            <sparkle:shortVersionString>1.6.39</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **All-New AI Stem Music Studio & Polymetric Sequencer**: Reimagined Music Studio into one calm, unified workspace where simple prompts automatically generate editable multi-stem tracks (Vocals, Melody, Bass, and Drums) — or start from an Empty DAW anytime — complete with a polymetric step and pattern sequencer with Euclidean rhythms and AI groove mutation, Piano Roll, synced Grand-Staff Sheet Music, vertical Mixer, parametric Effects with native macOS AudioUnit hosting, toggleable Lyrics drawer, Chords ribbon, and Audio-to-Video export.
+- **Editable Live Compiled Image Prompts & Cleaner Engine Inspector**: Grouped Seed, Prompt Enforcement, Negative Prompt, and the Live Compiled Render Call cleanly under the Image Studio Engine tab, with direct editing and execution that automatically syncs your active studio settings.
+- **Head-to-Head Image Shootouts, Offline Slide Decks, Beat-Cut Sync & Simple Personal Model Controls**: Compare two local image models side by side on a locked seed, export Private Notebook notes as offline presentation decks, align Storyboard cuts automatically to local music beats, and easily view, add, edit, remove, or clear Personal Model tuning preferences.
+- **Precision Render Quick-Fixes, Dialect Optimization & Chat Style Contracts**: Added one-click same-seed diagnostic fixes for common image render issues, automatic prompt tuning tailored to your active image model family, and customizable Chat Style Contracts with format preferences, cliché filtering, and example responses.
+- **Private Multi-Source Deep Research & Inline Citations in Chat**: Research live web, academic, code, forum, and news topics privately with clickable inline citations, follow-up suggestions, and one-click saving to Private Notebook.
+- **Spacious Segmented Studio Inspectors, Undo/Redo & 3D Cinema Soundstage**: Upgraded Settings drawers across every creative studio with segmented tabs, active-setting indicators, multi-step undo/redo, cross-studio Project Lookbook pinning, and an interactive 3D camera and three-point lighting soundstage in Image Studio.
+- **Zero-Chrome Touch ID Vault Lock, Optional Progress Indicators & Welcome Tour**: Enhanced Touch ID Vault Lock to conceal workspace chrome cleanly while locked, made Dock and Menu Bar render progress indicators optional (off by default), and added a quick interactive Welcome Tour.
+- **Expanded Creative Looks, Streamlined Models Hub, HTML Portfolios & Apple Silicon Tuning**: Added dozens of new art mediums, atmospheres, and background scenes with live look previews, simplified model management and memory controls, enabled offline HTML portfolio exports from Private Library, and optimized Apple Silicon memory and thermal efficiency across studios.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.39/OHM-1.6.39-macOS-arm64.dmg" length="130722386" type="application/octet-stream" sparkle:edSignature="/3cIRmpdpqfY8QuM9CS7PqIcxSA5EC2F+zSd5HwuDOfXhpYPGzjLrWSLhs7W2VUiLOAOld0booyQdBnzsUfEBA=="/>
+        </item>
+        <item>
             <title>1.6.38</title>
             <pubDate>Wed, 30 Dec 2026 23:31:02 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.38</link>
@@ -168,25 +187,6 @@
 - **Live 3D Music Waveform Grid (Opt-In), Split-Screen Companion (`⌥⌘B`) & Native macOS Integration**: Includes opt-in Live System Music waveform reactivity, the floating Split Companion, non-destructive Image Edit History, Apple Shortcuts (`ohm://`), expanded Spotlight search, automatic temp-cache cleanup, **OHM Spark**, **Infinite Uncrop (21:9)**, dedicated **Private Photos (`⇧⌘P`)**, **Image Magic Studio**, floating **`⌥ Space` Quick Bar**, Finder Quick Actions, and 12 searchable **OHM Lab** workbenches.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.30/OHM-1.6.30-macOS-arm64.dmg" length="131080803" type="application/octet-stream" sparkle:edSignature="oGL0tsYOTjKX4pbpl+g/G+TA8TD3VGxEk7T2zzMk53S8X8BYTVV8SfsQzCP5cilGfScC7P42VzthjfFWFBblAQ=="/>
-        </item>
-        <item>
-            <title>1.6.29</title>
-            <pubDate>Wed, 30 Dec 2026 09:42:40 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.29</link>
-            <sparkle:version>335</sparkle:version>
-            <sparkle:shortVersionString>1.6.29</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Streamlined Models Hub & Unified Memory Card**: Reworked the Local Models header into a clean, non-scrolling toolbar with unified **Add Model** (including Hugging Face search, URL downloads, and local imports) and **Tools** menus, and integrated active resident-model eject controls directly inside the Unified Memory card.
-- **Offline HTML Portfolio Export in Private Library**: Export selected creations, open folders, or entire projects directly from Private Library into a self-contained offline interactive HTML portfolio with a built-in Lightbox.
-- **Instant Batch Stop, Unified Memory Protection & Reliable Sidebar Toggle**: Made stopping active multi-image batches immediate across every stage of generation, tightened image cache memory management during large batches, and ensured the top-left sidebar toggle always reopens cleanly across all spaces including Photos and Zen Mode.
-- **60fps Continuous 3D Cinema Camera Rig & Live Look Preview**: Orbit, elevate, zoom, and tilt a real-time 3D camera rig directly inside **Camera Angle & Shot Framing**, paired with a live **Look Preview** viewfinder for Art Medium, Background Scenery, Atmosphere, Color Palette / Film Stock, Lighting, and Composition.
-- **Unified Neutral Obsidian 3D Studio Viewports & Smarter Update Accuracy**: Neutralized 3D Studio’s workspace and quad viewports to a consistent dark obsidian tone matching the rest of OHM, and ensured the What’s New / Update modal verifies strictly newer releases and jumps straight to the latest version in one step.
-- **Streamlined Sidebar, Fluid Drawer Transitions & Retro CRT Power-On / Power-Off**: Reorganized the main sidebar around daily workflow with contextual back links, framed **OHM Spark** in the unified workspace container, added smooth frosted-glass drawer transitions, and added matching retro CRT power-on and power-off animations (respecting download protection and macOS Reduce Motion).
-- **Background Scenery Control & Expanded Image Studio Creative Catalog**: Lock explicit Studio, Minimal, Nature, Urban, Interior, or Surreal backdrops to stop unwanted background clutter, plus expanded Color Palettes & Film Stocks, Lighting Moods, Art Mediums, and Atmospheres across Saved Camera Looks and Library metadata.
-- **Live 3D Music Waveform Grid (Opt-In), Split-Screen Companion (`⌥⌘B`) & Native macOS Integration**: Includes opt-in Live System Music waveform reactivity, the floating Split Companion, non-destructive Image Edit History, Apple Shortcuts (`ohm://`), expanded Spotlight search, automatic temp-cache cleanup, **OHM Spark**, **Infinite Uncrop (21:9)**, dedicated **Private Photos (`⇧⌘P`)**, **Image Magic Studio**, floating **`⌥ Space` Quick Bar**, Finder Quick Actions, and 12 searchable **OHM Lab** workbenches.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.29/OHM-1.6.29-macOS-arm64.dmg" length="131003702" type="application/octet-stream" sparkle:edSignature="juJ91dI4EZwZZYZLTKDo4kkaTjPY61mwpag6mcb82vMamcza6FlMYZvXIy9IANzJ/CZriSld5yJsUjzrZAD6Bw=="/>
         </item>
     </channel>
 </rss>
