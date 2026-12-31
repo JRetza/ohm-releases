@@ -3,6 +3,22 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.50</title>
+            <pubDate>Thu, 31 Dec 2026 15:03:15 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.50</link>
+            <sparkle:version>356</sparkle:version>
+            <sparkle:shortVersionString>1.6.50</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Native 3D & 2D Physics Engines, Metal 4K Studio Photorender, Private LAN Model Sync, 24-bit/96kHz Hi-Res Audio & Updated OHM Self-Knowledge**: Added a real-time native Apple SceneKit 3D Physics Engine (gravity, rigid-body collisions, Drop-to-Floor, Burst/Wind/Shake impulses, and Pose Baking), 4× MSAA Metal HDR + SSAO 4K Studio Photorender, and 1-click Blender / Apple Quick Look handoff in 3D Studio; added 2D Rigid-Body Collisions, Elastic Springs, and Magnetic Gravity/Repulsor Fields to OHM Spark’s HTML5 engine; enabled peer-to-peer Private LAN Model Sync to pull installed models directly between paired Macs over local Wi-Fi/Thunderbolt; added 24-bit/96kHz Lossless WAV & Apple ALAC mastering export in Music Studio and 1-click Web 3D Asset capture in Browse; and refreshed OHM’s built-in self-knowledge docs with every studio, setting, and workflow.
+- **Full-Size Resizable Image Enhance Modals & App-Wide Spatial Glass / HIG Craft Pass**: Upgraded every Image Enhance, Inpaint, Outpaint, Crop, Relight, Layer Compositor, Finishing Darkroom, Compare, and Showcase modal across Image Studio and Private Library to open generously full-size with smooth corner drag-to-resize (double-click grip to reset); eliminated double-wrapper outer borders across every modal, confirmation dialog, and Manage Storage; unified macOS HIG pill button heights, chip sizing, and full-pill geometry across all studios; fixed Magic Edit preview cancel and image-switch behavior; and upgraded PAL’s Watchdog live token throughput waveform into a full-width luminous oscilloscope.
+- **Cross-Studio Muscle-Memory Consistency & Categorized Image Scenery (130+ Locations)**: Aligned Settings, History, and primary action placement across every creative studio and reorganized Background Scenery with instant category filter pills and 66 new portrait locations.
+- **Music, Voice & OHM Cut Video Studio Pro Mastery & Frontier Suites**: Includes the unified AI Stem DAW, 7.1.4 Spatial Audio Panner, Sound Design Lab, 12-Chip Vintage Sampler, Interactive Sheet Music & Guitar TAB, Voice Spectral Repair Brush & Mastery Workbench, and full-viewport OHM Cut Video Studio with Apple Vision Background Removal, Smart Reframe, Portrait Bokeh, Transcript Cut, Multi-Cam Switching, ProRes 422 / HEVC 10-bit export, and Music ↔ Video Bridge.
+- **Deep Midnight-Blue 3D Viewports, Live PAL Harmonic Glass Orb, Deep Research & Zero-Chrome Touch ID Vault Lock**: Rich midnight cobalt-blue 3D quad viewports, luminous translucent Spatial Grid across all pages, taller sculptural PAL orb, Private Multi-Source Deep Research with clickable citations, Chat Style Contracts, simple Personal Model controls, Touch ID Vault Lock, and Apple Silicon memory and battery optimizations.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.50/OHM-1.6.50-macOS-arm64.dmg" length="131122534" type="application/octet-stream" sparkle:edSignature="zhjmFNzkARz9A7zectsV6jfdvS3Dkv6FBpMz2mzje1VKoGO5AzIyowRl5XSGS7MS4dNLfvnaHqrZM5TH1bzHBw=="/>
+        </item>
+        <item>
             <title>1.6.49</title>
             <pubDate>Thu, 31 Dec 2026 14:38:04 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.49</link>
@@ -182,25 +198,6 @@
 - **Spacious Segmented Studio Inspectors, Undo/Redo & 3D Cinema Soundstage**: Upgraded Settings drawers across every creative studio with segmented tabs, active-setting indicators, multi-step undo/redo, cross-studio Project Lookbook pinning, and an interactive 3D camera and three-point lighting soundstage in Image Studio.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.41/OHM-1.6.41-macOS-arm64.dmg" length="130842207" type="application/octet-stream" sparkle:edSignature="Nq5t7UBjvL6jeAc3yDo7W9ZMPIQ2DsknNeKt4h5x4ryKAHtd/8VcVNyDOHbZHq9nROScq0ilTOCLWN7mC2UrBA=="/>
-        </item>
-        <item>
-            <title>1.6.40</title>
-            <pubDate>Thu, 31 Dec 2026 00:14:24 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.40</link>
-            <sparkle:version>346</sparkle:version>
-            <sparkle:shortVersionString>1.6.40</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **High-Resolution Waveforms & Pure Spatial Glass Mixer in Music Studio**: Upgraded Music Studio waveforms with high-detail signed peak and RMS energy rendering, transient onset markers, smooth timeline zoom, direct-on-waveform fade handles, and draggable ruler loop brackets; retired the legacy hardware-style mixer in favor of a serene translucent Spatial Glass Mixer with live stereo meters, precision faders, vector pan arcs, and master LUFS/spectrum telemetry; and added one-click MIDI-to-audio stem freezing in Piano Roll.
-- **All-New AI Stem Music Studio & Polymetric Sequencer**: Reimagined Music Studio into one calm, unified workspace where simple prompts automatically generate editable multi-stem tracks (Vocals, Melody, Bass, and Drums) — or start from an Empty DAW anytime — with a polymetric step and pattern sequencer, Piano Roll, synced Grand-Staff Sheet Music, Effects with native macOS AudioUnit hosting, toggleable Lyrics drawer, and Audio-to-Video export.
-- **Editable Live Compiled Image Prompts & Cleaner Engine Inspector**: Grouped Seed, Prompt Enforcement, Negative Prompt, and the Live Compiled Render Call cleanly under the Image Studio Engine tab, with direct editing and execution that automatically syncs your active studio settings.
-- **Head-to-Head Image Shootouts, Offline Slide Decks, Beat-Cut Sync & Simple Personal Model Controls**: Compare two local image models side by side on a locked seed, export Private Notebook notes as offline presentation decks, align Storyboard cuts automatically to local music beats, and easily view, add, edit, remove, or clear Personal Model tuning preferences.
-- **Precision Render Quick-Fixes, Dialect Optimization & Chat Style Contracts**: Added one-click same-seed diagnostic fixes for common image render issues, automatic prompt tuning tailored to your active image model family, and customizable Chat Style Contracts with format preferences, cliché filtering, and example responses.
-- **Private Multi-Source Deep Research & Inline Citations in Chat**: Research live web, academic, code, forum, and news topics privately with clickable inline citations, follow-up suggestions, and one-click saving to Private Notebook.
-- **Spacious Segmented Studio Inspectors, Undo/Redo & 3D Cinema Soundstage**: Upgraded Settings drawers across every creative studio with segmented tabs, active-setting indicators, multi-step undo/redo, cross-studio Project Lookbook pinning, and an interactive 3D camera and three-point lighting soundstage in Image Studio.
-- **Zero-Chrome Touch ID Vault Lock, Optional Progress Indicators & Welcome Tour**: Enhanced Touch ID Vault Lock to conceal workspace chrome cleanly while locked, made Dock and Menu Bar render progress indicators optional (off by default), and added a quick interactive Welcome Tour.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.40/OHM-1.6.40-macOS-arm64.dmg" length="130704351" type="application/octet-stream" sparkle:edSignature="hWTUaviiPgJ0yqqzSs4vsRMfLfjIIeGM+tqtSXQ/GiBZBZex5HBudvkFkedqvk5bS/xt7Od331dO693/dKtmAQ=="/>
         </item>
     </channel>
 </rss>
