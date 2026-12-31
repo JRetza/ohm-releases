@@ -3,6 +3,30 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.44</title>
+            <pubDate>Thu, 31 Dec 2026 01:52:20 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.44</link>
+            <sparkle:version>350</sparkle:version>
+            <sparkle:shortVersionString>1.6.44</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Live PAL Harmonic Glass Orb, Tightened Voice Clarity & Translucent Spatial Grid**: Upgraded PAL’s live voice visualizer into a taller sculptural glass orb that subtly responds to voice energy over the translucent Spatial Grid backdrop, paired with smoother local voice pacing and phrasing for clearer spoken replies.
+- **All-New AI Stem Music Studio, Live Progress Tracking & Pro DAW Workflow**: Reimagined Music Studio into one calm, unified workspace where simple prompts generate editable multi-stem tracks — or start from an Empty DAW anytime — complete with high-resolution zoomable waveforms, clip edge trimming, track reordering, interactive volume automation, Arrangement Section Markers, 1-bar count-in mic recording, drag-and-drop audio loading, 1-click stem splitting, 30-step Undo/Redo, Metronome, Tap Tempo, full DAW keyboard shortcuts, and a live generation progress bar with percentage and time remaining.
+- **Vintage Hardware-Modeled Sampler with Classic Format Support**: Built an integrated Sampler directly inside Music Studio featuring 12 classic hardware chip models, import support for classic E-mu, Akai, Ensoniq, and standard audio files, numbered draggable slice markers with live playhead sweep, MPC-style Note Repeat, live pad loop recording with swing, 16 Levels, USB MIDI support, patch save/load, and vintage chip resampling straight to the timeline.
+- **Interactive Sheet Music Editor, 6-String Guitar TAB & Natural-Language AI Mix Engineer**: Compose directly on the Grand Staff or synced 6-string Guitar TAB with multiple tunings, visual chord boxes, inline chord editing, ASCII TAB export, and 1-click score-to-stem freezing — alongside a translucent Spatial Glass Mixer with plain-English AI mixing, A/B compare, reference-track master matching, sidechain ducking, vocal de-bleed, polymetric sequencing, Piano Roll voice selection, and native macOS AudioUnit effects.
+- **Image Studio 3D Cinema Soundstage, Editable Compiled Prompts & Expanded Creative Looks**: Added an interactive 3D camera and three-point lighting soundstage with focal-point framing, directly editable live compiled prompts under the Engine tab, 2-model head-to-head image shootouts, 1-click same-seed Quick Fix diagnostics, automatic model-family prompt tuning, and dozens of new Luxury Interior, background scenery, atmosphere, and art medium presets with live look previews.
+- **Private Multi-Source Deep Research & Chat Style Contracts**: Research live web, academic, code, forum, and news topics privately in Chat with clickable inline citations, follow-up suggestions, and one-click saving to Private Notebook — plus customizable Chat Style Contracts with format preferences, cliché filtering, and example responses.
+- **Spacious Segmented Studio Inspectors, Undo/Redo & Project Lookbooks**: Upgraded Settings drawers across every creative studio with wider segmented tabs, active-setting indicators, multi-step undo/redo, cross-studio Project Lookbook pinning, unified neutral obsidian 3D viewports, and wider sidebar spacing for cleaner navigation.
+- **Simple Personal Model Controls, Offline Slide Decks & Library Portfolios**: Easily view, add, edit, remove, or clear Personal Model tuning preferences; export Private Notebook notes as self-contained offline slide decks; export Library selections, folders, or projects as offline interactive HTML portfolios; and automatically align Storyboard cuts to local music beats.
+- **Zero-Chrome Touch ID Vault Lock, Optional Progress Indicators & Welcome Tour**: Enhanced Touch ID Vault Lock to conceal workspace chrome cleanly while locked, made Dock and Menu Bar render progress indicators optional (off by default), and added a quick interactive Welcome Tour.
+- **Streamlined Local Models Hub & Apple Silicon Memory Optimization**: Simplified the Models Hub into a clean non-scrolling toolbar with unified Add Model and Tools menus, resident-model eject controls inside the Unified Memory card, instant batch-render stopping, and automatic cross-studio memory and battery optimization.
+- **Live Split-Screen Companion, Non-Destructive Image History & Infinite Uncrop**: Added the floating Split-Screen Companion for a persistent scratchpad and drag-out Vault, non-destructive Image Edit History breadcrumbs, and 1-click Infinite Uncrop outpainting including Cinema Wide and Vertical ratios.
+- **OHM Spark, Dedicated Photos Space & Full-Viewport OHM Lab**: Introduced **OHM Spark** for offline interactive animation and HTML5 creation, separated **Photos** into its own top-level space beside Private Library, reorganized **OHM Lab** into 12 searchable full-viewport workbenches, and unified calm frosted-glass prompt bars across every studio.
+- **Native macOS Integration, Fluid Transitions & Smart Single-Hop Updates**: Expanded Apple Shortcuts, macOS Spotlight indexing, Dock-drop file routing, automatic temp-cache cleanup with 1-click Reclaim, opt-in live music waveform grid reactivity, smooth frosted-glass drawer transitions, retro CRT launch and exit animations, and smarter single-hop update verification.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.44/OHM-1.6.44-macOS-arm64.dmg" length="130914594" type="application/octet-stream" sparkle:edSignature="ibAk/yepU7t4IaaYT2qvSVH6nKQUGa+y1gA7n1oV0QCHoqA5o7nmsl87ZpcdfNkse8/UL8ow52I9DiTuFOU+DA=="/>
+        </item>
+        <item>
             <title>1.6.43</title>
             <pubDate>Thu, 31 Dec 2026 01:25:52 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.43</link>
@@ -168,25 +192,6 @@
 - **Streamlined Models Hub, Unified Memory Card & Offline HTML Portfolios**: Reworked the Local Models header into a clean non-scrolling toolbar with unified Add Model and Tools menus, active resident-model eject controls inside the Unified Memory card, and offline interactive HTML portfolio export directly from Private Library.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.35/OHM-1.6.35-macOS-arm64.dmg" length="131190014" type="application/octet-stream" sparkle:edSignature="BRH1ndhZCcq4auB5m/PxwKXL4m2apuJYGaGPceZUPt20CcyyEAlhG+wCWBUBI3sILXlA5tOj/H7MApukdfXSAg=="/>
-        </item>
-        <item>
-            <title>1.6.34</title>
-            <pubDate>Wed, 30 Dec 2026 16:09:06 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.34</link>
-            <sparkle:version>340</sparkle:version>
-            <sparkle:shortVersionString>1.6.34</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Local Deep Research & Focused Scopes in Chat**: Turn on **Web → Deep Research** in Chat to run multi-angle private searches across **All Web, Academic (arXiv), Forums, Code & Docs, or News** with zero cookies or cloud search accounts — reading up to 6 full pages on-device, synthesizing a cited briefing with clickable source cards, and saving cited dossiers to Private Notebook in one click (fully respecting Air-Gap Lock).
-- **Spacious Apple-Style Segmented Inspectors Across Every Studio & 3D Cinema Soundstage**: Upgraded Settings drawers across **Images** (`Frame · Stage · Look · Engine`), **Chat** (`Persona · Brain · Voice`), **Video** (`Clip · Motion · Engine`), **Music** (`Song · Synth · Master`), **3D Studio** (`Concept · Mesh · Print & Look`), **Voice** (`Delivery · Broadcast`), and **Storyboards** with a wider responsive Pro Inspector layout, live active-override indicator dots, and remembered tab state — plus Image Studio’s spacious **3D Cinema Soundstage** modal with a live Top-Down Camera & Light Stage Map, draggable X/Y Focal Point crosshair, coupled 3D shadows and rim-light preview, 3-point lighting controls, 6 one-click Director Setups, and optional 3D Rig Depth Lock.
-- **App-Wide Industrial-Design & UX Polish**: Refined OHM end-to-end with a cleaner borderless titlebar, responsive press-bounce micro-interactions across primary buttons and studio controls, unified right-hand Settings drawers, progressive toolbar disclosure in 3D, Notebook, Video, and Settings, serene hover-reveal Library artwork cards, humanized model names, frosted macOS HUD notifications, and seamless `⌘K` Spotlight navigation from every screen.
-- **Apple Silicon Unified Memory, GPU & Battery Optimization**: Automatic cross-studio memory coordination and 3-minute idle image-engine unloading keep Unified Memory lean across Chat, Images, Video, 3D, Voice, and Music, alongside quieter background GPU/CPU usage, faster launch behavior, smoother scrolling, and rock-solid multi-thread audio and video export stability.
-- **Expanded Image Studio Scenery, Atmosphere & Art Mediums**: Massively expanded choices across **Background Scenery**, **Atmosphere & Weather**, and **Art Medium** — all integrated directly into the live **Look Preview** viewfinder, Saved Camera Looks, and Library metadata.
-- **Streamlined Models Hub & Unified Memory Card**: Reworked the Local Models header into a clean, non-scrolling toolbar with unified **Add Model** (including Hugging Face search, URL downloads, and local imports) and **Tools** menus, serene 3-level model cards, and active resident-model eject controls directly inside the Unified Memory card.
-- **Offline HTML Portfolio Export in Private Library**: Export selected creations, open folders, or entire projects directly from Private Library into a self-contained offline interactive HTML portfolio with a built-in Lightbox.
-- **Instant Batch Stop & Reliable Sidebar Navigation**: Made stopping active multi-image batches immediate across every stage of generation and ensured the top-left sidebar toggle always reopens cleanly across all spaces including Photos and Zen Mode.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.34/OHM-1.6.34-macOS-arm64.dmg" length="131182596" type="application/octet-stream" sparkle:edSignature="zN+8vHYY+tXrX6ug2hHcr2eqZkSmPQkfcb+WcaIIYGht0ZSucfvMTdk+ANGGeHExthoUfu4ZbCvljnKCxluaDA=="/>
         </item>
     </channel>
 </rss>
