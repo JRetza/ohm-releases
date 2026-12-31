@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.40</title>
+            <pubDate>Thu, 31 Dec 2026 00:14:24 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.40</link>
+            <sparkle:version>346</sparkle:version>
+            <sparkle:shortVersionString>1.6.40</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **High-Resolution Waveforms & Pure Spatial Glass Mixer in Music Studio**: Upgraded Music Studio waveforms with high-detail signed peak and RMS energy rendering, transient onset markers, smooth timeline zoom, direct-on-waveform fade handles, and draggable ruler loop brackets; retired the legacy hardware-style mixer in favor of a serene translucent Spatial Glass Mixer with live stereo meters, precision faders, vector pan arcs, and master LUFS/spectrum telemetry; and added one-click MIDI-to-audio stem freezing in Piano Roll.
+- **All-New AI Stem Music Studio & Polymetric Sequencer**: Reimagined Music Studio into one calm, unified workspace where simple prompts automatically generate editable multi-stem tracks (Vocals, Melody, Bass, and Drums) — or start from an Empty DAW anytime — with a polymetric step and pattern sequencer, Piano Roll, synced Grand-Staff Sheet Music, Effects with native macOS AudioUnit hosting, toggleable Lyrics drawer, and Audio-to-Video export.
+- **Editable Live Compiled Image Prompts & Cleaner Engine Inspector**: Grouped Seed, Prompt Enforcement, Negative Prompt, and the Live Compiled Render Call cleanly under the Image Studio Engine tab, with direct editing and execution that automatically syncs your active studio settings.
+- **Head-to-Head Image Shootouts, Offline Slide Decks, Beat-Cut Sync & Simple Personal Model Controls**: Compare two local image models side by side on a locked seed, export Private Notebook notes as offline presentation decks, align Storyboard cuts automatically to local music beats, and easily view, add, edit, remove, or clear Personal Model tuning preferences.
+- **Precision Render Quick-Fixes, Dialect Optimization & Chat Style Contracts**: Added one-click same-seed diagnostic fixes for common image render issues, automatic prompt tuning tailored to your active image model family, and customizable Chat Style Contracts with format preferences, cliché filtering, and example responses.
+- **Private Multi-Source Deep Research & Inline Citations in Chat**: Research live web, academic, code, forum, and news topics privately with clickable inline citations, follow-up suggestions, and one-click saving to Private Notebook.
+- **Spacious Segmented Studio Inspectors, Undo/Redo & 3D Cinema Soundstage**: Upgraded Settings drawers across every creative studio with segmented tabs, active-setting indicators, multi-step undo/redo, cross-studio Project Lookbook pinning, and an interactive 3D camera and three-point lighting soundstage in Image Studio.
+- **Zero-Chrome Touch ID Vault Lock, Optional Progress Indicators & Welcome Tour**: Enhanced Touch ID Vault Lock to conceal workspace chrome cleanly while locked, made Dock and Menu Bar render progress indicators optional (off by default), and added a quick interactive Welcome Tour.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.40/OHM-1.6.40-macOS-arm64.dmg" length="130704351" type="application/octet-stream" sparkle:edSignature="hWTUaviiPgJ0yqqzSs4vsRMfLfjIIeGM+tqtSXQ/GiBZBZex5HBudvkFkedqvk5bS/xt7Od331dO693/dKtmAQ=="/>
+        </item>
+        <item>
             <title>1.6.39</title>
             <pubDate>Thu, 31 Dec 2026 00:01:39 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.39</link>
@@ -168,25 +187,6 @@
 - **Live 3D Music Waveform Grid (Opt-In), Split-Screen Companion (`⌥⌘B`) & Native macOS Integration**: Includes opt-in Live System Music waveform reactivity, the floating Split Companion, non-destructive Image Edit History, Apple Shortcuts (`ohm://`), expanded Spotlight search, automatic temp-cache cleanup, **OHM Spark**, **Infinite Uncrop (21:9)**, dedicated **Private Photos (`⇧⌘P`)**, **Image Magic Studio**, floating **`⌥ Space` Quick Bar**, Finder Quick Actions, and 12 searchable **OHM Lab** workbenches.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.31/OHM-1.6.31-macOS-arm64.dmg" length="131099857" type="application/octet-stream" sparkle:edSignature="JeH1P/pUgznAP8Se+aiGIODCKQBOrkxIT/KfrfM0KTG69RKsNflmbqAnPzq2o5xTWQUe9vvrw3nnhiKd2bJzCQ=="/>
-        </item>
-        <item>
-            <title>1.6.30</title>
-            <pubDate>Wed, 30 Dec 2026 13:55:41 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.30</link>
-            <sparkle:version>336</sparkle:version>
-            <sparkle:shortVersionString>1.6.30</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Apple Silicon Unified Memory, GPU & Battery Optimization**: Automatic cross-studio memory coordination and idle engine unloading keep Unified Memory lean across Chat, Images, Video, 3D, Voice, and Music, alongside quieter background GPU/CPU usage, faster launch behavior, smoother scrolling, and rock-solid multi-thread audio and video export stability.
-- **Expanded Image Studio Scenery, Atmosphere & Art Mediums**: Massively expanded choices across **Background Scenery**, **Atmosphere & Weather**, and **Art Medium** — all integrated directly into the live **Look Preview** viewfinder, Saved Camera Looks, and Library metadata.
-- **Streamlined Models Hub & Unified Memory Card**: Reworked the Local Models header into a clean, non-scrolling toolbar with unified **Add Model** (including Hugging Face search, URL downloads, and local imports) and **Tools** menus, and integrated active resident-model eject controls directly inside the Unified Memory card.
-- **Offline HTML Portfolio Export in Private Library**: Export selected creations, open folders, or entire projects directly from Private Library into a self-contained offline interactive HTML portfolio with a built-in Lightbox.
-- **Instant Batch Stop & Reliable Sidebar Navigation**: Made stopping active multi-image batches immediate across every stage of generation and ensured the top-left sidebar toggle always reopens cleanly across all spaces including Photos and Zen Mode.
-- **60fps Continuous 3D Cinema Camera Rig & Unified Obsidian 3D Viewports**: Orbit, elevate, zoom, and tilt a real-time 3D camera rig directly inside **Camera Angle & Shot Framing**, and enjoy neutral dark obsidian 3D quad viewports matching the rest of OHM.
-- **Streamlined Sidebar, Fluid Drawer Transitions, Smarter Updates & Retro CRT Animations**: Reorganized the main sidebar around daily workflow with contextual back links, framed **OHM Spark** in the unified workspace container, verified strictly newer releases in the Update modal, added smooth frosted-glass drawer transitions, and added matching retro CRT power-on and power-off animations.
-- **Live 3D Music Waveform Grid (Opt-In), Split-Screen Companion (`⌥⌘B`) & Native macOS Integration**: Includes opt-in Live System Music waveform reactivity, the floating Split Companion, non-destructive Image Edit History, Apple Shortcuts (`ohm://`), expanded Spotlight search, automatic temp-cache cleanup, **OHM Spark**, **Infinite Uncrop (21:9)**, dedicated **Private Photos (`⇧⌘P`)**, **Image Magic Studio**, floating **`⌥ Space` Quick Bar**, Finder Quick Actions, and 12 searchable **OHM Lab** workbenches.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.30/OHM-1.6.30-macOS-arm64.dmg" length="131080803" type="application/octet-stream" sparkle:edSignature="oGL0tsYOTjKX4pbpl+g/G+TA8TD3VGxEk7T2zzMk53S8X8BYTVV8SfsQzCP5cilGfScC7P42VzthjfFWFBblAQ=="/>
         </item>
     </channel>
 </rss>
