@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.42</title>
+            <pubDate>Thu, 31 Dec 2026 01:03:51 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.42</link>
+            <sparkle:version>348</sparkle:version>
+            <sparkle:shortVersionString>1.6.42</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Vintage Hardware-Modeled Sampler with Classic File Format Support (E-mu, Akai, Ensoniq & WAV)**: Load classic E-mu (`.sf2`, `.eii`, `.emx`), Akai (`.snd`, `.akp`, `.xpm`, `.pgm`), Ensoniq (`.efe`, `.mir`, `.eda`), and WAV/AIFF/M4A/MP3/FLAC files straight into OHM's 12 vintage hardware chip models (SP-1200, Emulator II, Emax I, Emulator III Z-Plane, Ensoniq Mirage, ASR-10, Akai S900/S950, MPC60, MPC3000, Fairlight CMI IIx, Roland S-50, and Crystal 48kHz), with draggable slice flags, MPC Note Repeat, live pad loop recording with Roger Linn Swing, 16 Levels, USB MIDI support, `.ohmsampler` patch save/load, one-click normalize, Emulator chromatic synthesis, and vintage chip resampling to the Stems timeline.
+- **Complete Pro DAW Workflow & Redesigned Live PAL Harmonic Glass Orb**: Added Arrangement Section Markers (`Intro · Verse · Chorus · Bridge · Outro`), 1-click Split Imported Track into 4 Stems, Piano Roll Synth Voice Picker, Sequencer `½× / 1× / 2×` speed toggle, Effects Stem Switcher bar, Natural-Language AI Mix Engineer with A/B compare & Reference Track Master Match, Sidechain Ducking, Vocal De-Bleed, Standard MIDI (`.mid`) & `.ohmstem` project save/load, 30-step Undo/Redo, Metronome, Tap Tempo, Mic Recording, 12 new Luxury Interior scenery options in Image Studio, and a taller sculptural Live PAL Harmonic Glass Orb.
+- **All-New AI Stem Music Studio & Polymetric Sequencer**: Reimagined Music Studio into one calm, unified workspace where simple prompts automatically generate editable multi-stem tracks (Vocals, Melody, Bass, and Drums) — or start from an Empty DAW anytime — with high-resolution zoomable waveforms, interactive automation curves, a polymetric step sequencer, Piano Roll, synced Grand-Staff Sheet Music, Spatial Glass Mixer, Effects with native macOS AudioUnit hosting, toggleable Lyrics drawer, and Audio-to-Video export.
+- **Editable Live Compiled Image Prompts & Cleaner Engine Inspector**: Grouped Seed, Prompt Enforcement, Negative Prompt, and the Live Compiled Render Call cleanly under the Image Studio Engine tab, with direct editing and execution that automatically syncs your active studio settings.
+- **Head-to-Head Image Shootouts, Offline Slide Decks, Beat-Cut Sync & Simple Personal Model Controls**: Compare two local image models side by side on a locked seed, export Private Notebook notes as offline presentation decks, align Storyboard cuts automatically to local music beats, and easily view, add, edit, remove, or clear Personal Model tuning preferences.
+- **Precision Render Quick-Fixes, Dialect Optimization & Chat Style Contracts**: Added one-click same-seed diagnostic fixes for common image render issues, automatic prompt tuning tailored to your active image model family, and customizable Chat Style Contracts with format preferences, cliché filtering, and example responses.
+- **Private Multi-Source Deep Research & Inline Citations in Chat**: Research live web, academic, code, forum, and news topics privately with clickable inline citations, follow-up suggestions, and one-click saving to Private Notebook.
+- **Spacious Segmented Studio Inspectors, Undo/Redo & 3D Cinema Soundstage**: Upgraded Settings drawers across every creative studio with segmented tabs, active-setting indicators, multi-step undo/redo, cross-studio Project Lookbook pinning, and an interactive 3D camera and three-point lighting soundstage in Image Studio.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.42/OHM-1.6.42-macOS-arm64.dmg" length="130893100" type="application/octet-stream" sparkle:edSignature="wiwpFTgqM/Yv22W03Q9EsXX882wct0wxj2cUUrJ/5U4mCkiKoBNIxky2ZxHb/YQ+h1NDYA1dUKZ4V49TeDFTCA=="/>
+        </item>
+        <item>
             <title>1.6.41</title>
             <pubDate>Thu, 31 Dec 2026 00:53:22 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.41</link>
@@ -168,25 +187,6 @@
 - **Streamlined Sidebar, Fluid Drawer Transitions, Smarter Updates & Retro CRT Animations**: Reorganized the main sidebar around daily workflow with contextual back links, framed **OHM Spark** in the unified workspace container, verified strictly newer releases in the Update modal, added smooth frosted-glass drawer transitions, and added matching retro CRT power-on and power-off animations.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.33/OHM-1.6.33-macOS-arm64.dmg" length="131173316" type="application/octet-stream" sparkle:edSignature="eajkkA3G14j6GwSxLUm4j4wWbrGX+SYTEH6DRObfE4G4o0MQ+sH3wP/4Y7V8oGq9oThAPzsft43DyektdKBwDw=="/>
-        </item>
-        <item>
-            <title>1.6.32</title>
-            <pubDate>Wed, 30 Dec 2026 15:30:41 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.32</link>
-            <sparkle:version>338</sparkle:version>
-            <sparkle:shortVersionString>1.6.32</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Spacious 4-Tab Image Inspector (`Frame · Stage · Look · Engine`) & 3D Cinema Soundstage**: Reorganized Image Studio Settings into a wider macOS-style segmented inspector with live active-override dots across **Frame**, **Stage**, **Look**, and **Engine**, plus a spacious **Cinema Soundstage** modal with a live Top-Down Camera & Light Stage Map, draggable X/Y Focal Point crosshair, coupled 3D shadows and rim-light preview, 3-point lighting controls, 6 one-click Director Setups, and optional 3D Rig Depth Lock.
-- **App-Wide Industrial-Design & UX Polish**: Refined OHM end-to-end with a cleaner borderless titlebar, responsive press-bounce micro-interactions across primary buttons and studio controls, unified right-hand Settings drawers, progressive toolbar disclosure in 3D, Notebook, Video, and Settings, serene hover-reveal Library artwork cards, humanized model names, frosted macOS HUD notifications, and seamless `⌘K` Spotlight navigation from every screen.
-- **Apple Silicon Unified Memory, GPU & Battery Optimization**: Automatic cross-studio memory coordination and 3-minute idle image-engine unloading keep Unified Memory lean across Chat, Images, Video, 3D, Voice, and Music, alongside quieter background GPU/CPU usage, faster launch behavior, smoother scrolling, and rock-solid multi-thread audio and video export stability.
-- **Expanded Image Studio Scenery, Atmosphere & Art Mediums**: Massively expanded choices across **Background Scenery**, **Atmosphere & Weather**, and **Art Medium** — all integrated directly into the live **Look Preview** viewfinder, Saved Camera Looks, and Library metadata.
-- **Streamlined Models Hub & Unified Memory Card**: Reworked the Local Models header into a clean, non-scrolling toolbar with unified **Add Model** (including Hugging Face search, URL downloads, and local imports) and **Tools** menus, serene 3-level model cards, and active resident-model eject controls directly inside the Unified Memory card.
-- **Offline HTML Portfolio Export in Private Library**: Export selected creations, open folders, or entire projects directly from Private Library into a self-contained offline interactive HTML portfolio with a built-in Lightbox.
-- **Instant Batch Stop & Reliable Sidebar Navigation**: Made stopping active multi-image batches immediate across every stage of generation and ensured the top-left sidebar toggle always reopens cleanly across all spaces including Photos and Zen Mode.
-- **Streamlined Sidebar, Fluid Drawer Transitions, Smarter Updates & Retro CRT Animations**: Reorganized the main sidebar around daily workflow with contextual back links, framed **OHM Spark** in the unified workspace container, verified strictly newer releases in the Update modal, added smooth frosted-glass drawer transitions, and added matching retro CRT power-on and power-off animations.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.32/OHM-1.6.32-macOS-arm64.dmg" length="131161261" type="application/octet-stream" sparkle:edSignature="mY85ee68fssI3v+et6JN+mO68XjdMOkNlDfg/EgsmPmg2dnoHOCBFY3M8X+RuCaPOnNa2BP2+Lw059+9J54IBg=="/>
         </item>
     </channel>
 </rss>
