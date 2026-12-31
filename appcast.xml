@@ -3,6 +3,24 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.52</title>
+            <pubDate>Thu, 31 Dec 2026 17:32:17 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.52</link>
+            <sparkle:version>358</sparkle:version>
+            <sparkle:shortVersionString>1.6.52</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Unified In-Place Image Enhance & Full-Size Develop Workspace**: Added the unified `Magic Edit · Edit · Enhance · Send to · Export` glass action bar directly inside Private Library and Fullscreen image previews so you can use Magic Edit, Finishing Darkroom, Spatial Lens, Subject Lift, Drag-the-Sun Relight, Infinite Uncrop, Magic Wand, Magic Poster, Magic Eraser, Layer Compositor, 2× Upscale, and Develop & Adobe XMP right in place without ever leaving the preview; expanded Develop & Adobe XMP and all Enhance modals to open full-size and drag-resizable; and made the Image Studio Look Preview sphere interactive so you can drag to position focal framing directly.
+- **Storyboards Director’s Stage & Video Cinema Touch Stage**: Added a tactile Director’s Stage to Storyboards with an interactive Story Rhythm & Tension Curve, top-down Blocking Floorplan, Camera Dice, Continuity DNA Lock, and playable Animatic Theater; plus a Cinema Touch Stage in Video Studio with a 2D Camera Motion & Energy XY Pad, Film-Stock Color Mood Wheel, Beat-Drop Rhythm Cutter, and Kinetic Title Styler.
+- **Universal In-Tool Open / Import (`⌘O`)**: Browse compatible Private Library creations or import directly from Macintosh HD, iCloud, and external drives from any creative studio without leaving your active workspace.
+- **Voice Studio Apple-Style Performance Stage & Broadcast Mastering**: Added a tactile 2D Voice Performance XY Pad, Voice DNA Mixer, Interactive Spatial Soundstage, 1-Second Soundcheck, De-Robotizer natural speech warmth, Broadcast Mastering with A/B Compare, live word-by-word karaoke, and inline sound cues.
+- **Native 3D & 2D Physics, Metal 4K Photorender, Private LAN Model Sync & 24-bit/96kHz Audio**: Added real-time 3D physics and 4K photorendering with Blender and Quick Look handoff in 3D Studio, 2D physics in OHM Spark, peer-to-peer Private LAN Model Sync between paired Macs, 24-bit/96kHz Lossless WAV & ALAC export in Music Studio, and 1-click Web 3D Asset capture in Browse.
+- **Full-Size Resizable Enhance Modals & Spatial Glass / HIG Polish**: Eliminated double-wrapper borders across modals and Manage Storage, normalized pill button and chip sizing across every studio, fixed Magic Edit cancel and image-switch behavior, and upgraded PAL’s live throughput meter into a full-width oscilloscope.
+- **Music, Voice & OHM Cut Video Studio Pro Suites**: Includes the unified AI Stem DAW, 7.1.4 Spatial Audio Panner, Sound Design Lab, 12-Chip Vintage Sampler, Interactive Sheet Music & Guitar TAB, Voice Spectral Repair & Mastery Workbench, full-viewport OHM Cut Video Studio, and 130+ categorized Image Studio Scenery locations.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.52/OHM-1.6.52-macOS-arm64.dmg" length="131222289" type="application/octet-stream" sparkle:edSignature="qnTaeBjh5JW/bRy/nJiA7N97/KJMjE9fS30jILjrdZ/2wdpFtjcS5QUcPx30GygflWXBk3fG8zc7jBB8wexmAA=="/>
+        </item>
+        <item>
             <title>1.6.51</title>
             <pubDate>Thu, 31 Dec 2026 16:57:23 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.51</link>
@@ -176,25 +194,6 @@
 - **Private Multi-Source Deep Research & Inline Citations in Chat**: Research live web, academic, code, forum, and news topics privately with clickable inline citations, follow-up suggestions, and one-click saving to Private Notebook.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.43/OHM-1.6.43-macOS-arm64.dmg" length="130904216" type="application/octet-stream" sparkle:edSignature="YnYXgX9ICATs5l70znVbOQtyWprXP+PzJPcvBMnXDJQucz4OPWG5NRw9BnB4dTQAhtpWoSwrrLQWraZVBnKHDg=="/>
-        </item>
-        <item>
-            <title>1.6.42</title>
-            <pubDate>Thu, 31 Dec 2026 01:03:51 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.42</link>
-            <sparkle:version>348</sparkle:version>
-            <sparkle:shortVersionString>1.6.42</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Vintage Hardware-Modeled Sampler with Classic File Format Support (E-mu, Akai, Ensoniq & WAV)**: Load classic E-mu (`.sf2`, `.eii`, `.emx`), Akai (`.snd`, `.akp`, `.xpm`, `.pgm`), Ensoniq (`.efe`, `.mir`, `.eda`), and WAV/AIFF/M4A/MP3/FLAC files straight into OHM's 12 vintage hardware chip models (SP-1200, Emulator II, Emax I, Emulator III Z-Plane, Ensoniq Mirage, ASR-10, Akai S900/S950, MPC60, MPC3000, Fairlight CMI IIx, Roland S-50, and Crystal 48kHz), with draggable slice flags, MPC Note Repeat, live pad loop recording with Roger Linn Swing, 16 Levels, USB MIDI support, `.ohmsampler` patch save/load, one-click normalize, Emulator chromatic synthesis, and vintage chip resampling to the Stems timeline.
-- **Complete Pro DAW Workflow & Redesigned Live PAL Harmonic Glass Orb**: Added Arrangement Section Markers (`Intro · Verse · Chorus · Bridge · Outro`), 1-click Split Imported Track into 4 Stems, Piano Roll Synth Voice Picker, Sequencer `½× / 1× / 2×` speed toggle, Effects Stem Switcher bar, Natural-Language AI Mix Engineer with A/B compare & Reference Track Master Match, Sidechain Ducking, Vocal De-Bleed, Standard MIDI (`.mid`) & `.ohmstem` project save/load, 30-step Undo/Redo, Metronome, Tap Tempo, Mic Recording, 12 new Luxury Interior scenery options in Image Studio, and a taller sculptural Live PAL Harmonic Glass Orb.
-- **All-New AI Stem Music Studio & Polymetric Sequencer**: Reimagined Music Studio into one calm, unified workspace where simple prompts automatically generate editable multi-stem tracks (Vocals, Melody, Bass, and Drums) — or start from an Empty DAW anytime — with high-resolution zoomable waveforms, interactive automation curves, a polymetric step sequencer, Piano Roll, synced Grand-Staff Sheet Music, Spatial Glass Mixer, Effects with native macOS AudioUnit hosting, toggleable Lyrics drawer, and Audio-to-Video export.
-- **Editable Live Compiled Image Prompts & Cleaner Engine Inspector**: Grouped Seed, Prompt Enforcement, Negative Prompt, and the Live Compiled Render Call cleanly under the Image Studio Engine tab, with direct editing and execution that automatically syncs your active studio settings.
-- **Head-to-Head Image Shootouts, Offline Slide Decks, Beat-Cut Sync & Simple Personal Model Controls**: Compare two local image models side by side on a locked seed, export Private Notebook notes as offline presentation decks, align Storyboard cuts automatically to local music beats, and easily view, add, edit, remove, or clear Personal Model tuning preferences.
-- **Precision Render Quick-Fixes, Dialect Optimization & Chat Style Contracts**: Added one-click same-seed diagnostic fixes for common image render issues, automatic prompt tuning tailored to your active image model family, and customizable Chat Style Contracts with format preferences, cliché filtering, and example responses.
-- **Private Multi-Source Deep Research & Inline Citations in Chat**: Research live web, academic, code, forum, and news topics privately with clickable inline citations, follow-up suggestions, and one-click saving to Private Notebook.
-- **Spacious Segmented Studio Inspectors, Undo/Redo & 3D Cinema Soundstage**: Upgraded Settings drawers across every creative studio with segmented tabs, active-setting indicators, multi-step undo/redo, cross-studio Project Lookbook pinning, and an interactive 3D camera and three-point lighting soundstage in Image Studio.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.42/OHM-1.6.42-macOS-arm64.dmg" length="130893100" type="application/octet-stream" sparkle:edSignature="wiwpFTgqM/Yv22W03Q9EsXX882wct0wxj2cUUrJ/5U4mCkiKoBNIxky2ZxHb/YQ+h1NDYA1dUKZ4V49TeDFTCA=="/>
         </item>
     </channel>
 </rss>
