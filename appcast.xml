@@ -3,6 +3,28 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.48</title>
+            <pubDate>Thu, 31 Dec 2026 13:39:20 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.48</link>
+            <sparkle:version>354</sparkle:version>
+            <sparkle:shortVersionString>1.6.48</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Categorized Image Studio Scenery & 66 New Portrait Locations (130+ Total)**: Reorganized Background Scenery with instant category filter pills (`Studio · Interiors · Luxury · Exteriors · Urban · Nature · Sci-Fi & Surreal`) and added 66 new curated portrait-ready interiors, exteriors, luxury venues, and cinematic environments.
+- **Music Studio Pro Mastery & Frontier Suite**: Added a unified borderless 2-row prompt bar, 7.1.4 Spatial Audio 3D Object Panner, Sound Design Lab (Wavetable/FM Synth, Granular Cloud, Tube Amp & IR Cabinets, Convolution Space IRs), Live Chord Re-Harmonizer, Reorderable Modular FX Rack, Groove Pool, Live Clip Launcher, Auto-Carve Vocal Pocket, USB CoreMIDI input & CC Learn, Independent Pitch/Time-Stretch, Multi-Lane Automation, Swipe Comping, Drum Sub-Split, 3-Band Mastering & LUFS Presets, AUv3 Plugin UI & Presets, Extract MIDI, Vocal Pitch Lock, Piano Roll Scale Lock & Quantize, Vintage 12-Chip Sampler with E-mu/Akai/Ensoniq/WAV import, Interactive Sheet Music & 6-String Guitar TAB, Natural-Language AI Mix Engineer, and 1-Click Release Pack Export.
+- **Voice Studio Pro Mastery & Frontier Suite**: Added a visual Spectral Repair Brush (with 60Hz De-Hum & De-Clip), Voice Mastery Workbench (Mic-Distance & Vintage Modeling, Binaural Ambient Soundscapes, 10-Language Batch Localization Matrix, Phoneme Audition, Podcast Bumpers, Audiobook Proofreader, Podcast RSS Export, Speaker Diarization, Quote Highlighter), Word-Level Prosody Sculptor, 4-Lane Voice & Podcast Timeline, Live Voice Booth, Smart Episode Highlights → OHM Cut, Script-to-B-Roll Cues, Local Voice Clone & Designer, Multi-Character Cast & Emotion Tags, Local Auto-Dubbing, De-Reverb & Studio Enhance, ACX Validation, and Live Teleprompter.
+- **Full-Viewport OHM Cut Video Studio & Music↔Video Bridge**: Consolidated Video Studio into one full-viewport `Generate · OHM Cut` workspace with Apple Vision AI Background Removal, Smart Reframe, Portrait Bokeh (`f/1.4`) & Subject Relighting, Descript-style Transcript Cut, Kinetic Word-Pop Captions, Animated Obsidian Lower-Thirds, Node Power Window & HSL Secondary Grading, AI 2× Upscale & De-Noise, Blend Modes, Multi-Cam Switching (`1–4`), AI Scene Cut Detection, Motion Track Pin, Smart 720p Proxy Mode, Cinema Finish Optics, Speed Ramps, Apple ProRes 422 / HEVC 10-bit & 1-Click 3× Social Pack Export, SFX & Foley Lane, Snap Cuts to Beats, Whisper Auto-Captions, Continue Last Frame shot chaining, Synced Score-to-Picture Monitor, and 1-Click Auto Music Video.
+- **Deep Midnight-Blue 3D Viewports & App-Wide Spatial Consistency**: Upgraded all 4 3D quad viewports to a rich midnight cobalt-blue palette harmonizing with OHM’s Spatial Glass theme; removed dark overlay veils so PAL, Director, OHM Lab, and Settings share the same luminous translucent Spatial Grid; lifted PAL’s sculpted glass orb cleanly above its bottom controls; unified borderless prompt bars and shortcut badges across studios; and fixed the Image Studio filmstrip edit-history bar.
+- **Live PAL Harmonic Glass Orb & Tightened Local Voice Clarity**: Upgraded PAL’s live voice visualizer into a taller sculptural glass sphere over the translucent Spatial Grid with smoother, clearer local voice pacing.
+- **Image Studio 3D Cinema Soundstage, Editable Compiled Prompts & Shootouts**: Added an interactive 3D camera & three-point lighting soundstage with focal-point framing, directly editable live compiled prompts under the Engine tab, 2-model head-to-head image shootouts, 1-click same-seed Quick Fix diagnostics, and expanded art mediums & atmospheres.
+- **Private Multi-Source Deep Research & Chat Style Contracts**: Research live web, academic, code, forum, and news topics privately in Chat with clickable inline citations, follow-up suggestions, and customizable Chat Style Contracts.
+- **Spacious Segmented Inspectors, Simple Personal Model Controls & Offline Portfolios**: Upgraded Settings drawers across every studio with segmented tabs, undo/redo, and cross-studio Project Lookbook pinning; added simple View/Add/Edit/Clear controls for Personal Model preferences; and enabled offline HTML Slide Decks from Notebook and offline HTML Portfolios from Private Library.
+- **Zero-Chrome Touch ID Vault Lock, Streamlined Models Hub & Apple Silicon Optimization**: Concealed workspace chrome cleanly behind Touch ID Vault Lock, made Dock & Menu Bar render progress optional, simplified the Local Models Hub with resident-model eject controls and instant batch-render stopping, and optimized Apple Silicon memory, thermal, and battery efficiency across studios.
+- **Native macOS Integration & Creative OS Polish**: Includes the floating Split-Screen Companion, Apple Shortcuts, expanded Spotlight indexing, Dock-drop file routing, automatic temp-cache cleanup, opt-in live music waveform grid reactivity, smooth frosted-glass drawer transitions, retro CRT launch/exit animations, and single-hop update verification.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.48/OHM-1.6.48-macOS-arm64.dmg" length="131095226" type="application/octet-stream" sparkle:edSignature="+6bBtdvy1k0JOWm23z5wn/BKq2GwrKMEDnnXtInEKVEcxWOevt9M0cYDM4dZV8FkqC2Jpk6ix/vT6xeKs3gVAg=="/>
+        </item>
+        <item>
             <title>1.6.47</title>
             <pubDate>Thu, 31 Dec 2026 13:12:28 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.47</link>
@@ -173,24 +195,6 @@
 - **Expanded Creative Looks, Streamlined Models Hub, HTML Portfolios & Apple Silicon Tuning**: Added dozens of new art mediums, atmospheres, and background scenes with live look previews, simplified model management and memory controls, enabled offline HTML portfolio exports from Private Library, and optimized Apple Silicon memory and thermal efficiency across studios.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.39/OHM-1.6.39-macOS-arm64.dmg" length="130722386" type="application/octet-stream" sparkle:edSignature="/3cIRmpdpqfY8QuM9CS7PqIcxSA5EC2F+zSd5HwuDOfXhpYPGzjLrWSLhs7W2VUiLOAOld0booyQdBnzsUfEBA=="/>
-        </item>
-        <item>
-            <title>1.6.38</title>
-            <pubDate>Wed, 30 Dec 2026 23:31:02 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.38</link>
-            <sparkle:version>344</sparkle:version>
-            <sparkle:shortVersionString>1.6.38</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Editable Live Compiled Image Prompts & Cleaner Engine Inspector**: Grouped Seed, Prompt Enforcement, Negative Prompt, and the Live Compiled Render Call cleanly under the Image Studio **Engine** tab — and made the Live Compiled Render Call directly editable and runnable so changes to compiled prompt cues, negative terms, or render parameters automatically adjust your active studio settings in real time.
-- **Head-to-Head Image Shootouts, Offline Slide Decks, Beat-Cut Sync & Simple Personal Model Controls**: Compare two local image models side by side on a locked seed, export Private Notebook notes as offline presentation decks, align Storyboard cuts automatically to local music beats, and view, add, edit, remove, or clear Personal Model tuning preferences with ease.
-- **Precision Render Quick-Fixes, Dialect Optimization & Chat Style Contracts**: Added one-click same-seed diagnostic fixes for common image render issues, automatic prompt tuning tailored to your active image model family, and customizable Chat Style Contracts with format preferences, cliché filtering, and example responses.
-- **Private Multi-Source Deep Research & Inline Citations in Chat**: Research live web, academic, code, forum, and news topics privately with clickable inline citations, follow-up suggestions, and one-click saving to Private Notebook.
-- **Spacious Segmented Studio Inspectors, Undo/Redo & 3D Cinema Soundstage**: Upgraded Settings drawers across every creative studio with segmented tabs, active-setting indicators, multi-step undo/redo, cross-studio Project Lookbook pinning, and an interactive 3D camera and three-point lighting soundstage in Image Studio.
-- **Zero-Chrome Touch ID Vault Lock, Optional Progress Indicators & Welcome Tour**: Enhanced Touch ID Vault Lock to conceal workspace chrome cleanly while locked, made Dock and Menu Bar render progress indicators optional (off by default), and added a quick interactive Welcome Tour.
-- **Expanded Creative Looks, Streamlined Models Hub, HTML Portfolios & Apple Silicon Tuning**: Added dozens of new art mediums, atmospheres, and background scenes with live look previews, simplified model management and memory controls, enabled offline HTML portfolio exports from Private Library, and optimized Apple Silicon memory and thermal efficiency across studios.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.38/OHM-1.6.38-macOS-arm64.dmg" length="131290744" type="application/octet-stream" sparkle:edSignature="Vb1zmp8mIOs8+ep1wY2TPuiPca0m1l4fcQgKk0wWZthtLaa3FrlYZ4WH4siRfqxfdsM6sx74Ia7x1k7hqtNuDw=="/>
         </item>
     </channel>
 </rss>
