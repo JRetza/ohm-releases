@@ -3,6 +3,23 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.60</title>
+            <pubDate>Fri, 01 Jan 2027 01:16:32 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.60</link>
+            <sparkle:version>366</sparkle:version>
+            <sparkle:shortVersionString>1.6.60</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **PAL Watchdog Real-Time Apple Silicon Telemetry & Silky Orb Motion**: Added live **Metal GPU %** and **CPU Load %** rolling sparklines, **Unified Memory** readout, and **Silicon Thermals & Fan RPM** monitoring directly to PAL’s Watchdog Monitor, while smoothing and slowing PAL’s liquid-crystal orb and orbital rings for calm, jitter-free motion.
+- **3D Studio Spatial Inspector Redesign, Look A/B/C/D Compare & Real `.3mf` Export**: Reorganized 3D Studio’s workspaces (**Worlds · Lighting · Characters · Nodes · Animate**) with calm segmented macOS inspectors, pinned bottom action footers, **Look A/B/C/D** lighting snapshots, interactive IK posing, click-to-toggle 2D node graphs, slicer-ready binary `.3mf` archives, auto-attached **AI Restyle 3D → Images**, and consistent canvas-first proportions.
+- **Unified Live Render Status Bar Across All Creative Studios**: Added a consistent live progress rail with stage readout, percentage badge, elapsed/ETA timing, and quick Stop control right beneath the header in **3D Studio**, **Video**, **Voice**, and **Storyboards**, matching **Images** and **Music**.
+- **3D Studio 6-Workspace Production Suite (`Objects · Worlds · Lighting · Characters · Nodes · Animate`)**: Complete Apple Silicon 3D suite with 1-click showcases across every tab, live sculpting, hydraulic terrain erosion, carved rivers, 24-hour sky & weather, procedural HDRI reflections, 19-bone IK characters, procedural geometry nodes, and native Metal MP4 rendering.
+- **Fine-Precision Image Controls, OHM Lab 13 Instruments & Tactile Studio Stages**: Extended Image Studio guidance precision (`1.0–30.0`), expanded Theorem Lab to 13 interactive visual sandboxes, and unified in-place Library Enhance, Darkroom Light Table, Optical Director’s Viewfinder, Voice Performance Stage, and Music Magic Stage.
+- **Native 3D & 2D Physics, 4K Photorendering, Private LAN Model Sync & Lossless Audio**: Real-time SceneKit 3D physics, OHM Spark 2D physics, peer-to-peer Private LAN Model Sync, Hi-Res Lossless WAV & ALAC mastering, and Universal Open / Import (`⌘O`).
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.60/OHM-1.6.60-macOS-arm64.dmg" length="131528111" type="application/octet-stream" sparkle:edSignature="7nuLirC1W5ypQO6WNToHTTFydwieu0NWtN9YOhx7YKdEFi/8eTfqYtXK0Sudz5RthSFmgVci1drUKf31zqtECw=="/>
+        </item>
+        <item>
             <title>1.6.59</title>
             <pubDate>Thu, 31 Dec 2026 23:55:37 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.59</link>
@@ -176,22 +193,6 @@
 - **Music, Voice & OHM Cut Video Studio Pro Mastery Suites**: Includes the unified AI Stem DAW, 7.1.4 Spatial Audio Panner, Sound Design Lab, 12-Chip Vintage Sampler, Interactive Sheet Music & Guitar TAB, Voice Spectral Repair Brush & Mastery Workbench, full-viewport OHM Cut Video Studio with Apple Vision Background Removal, Smart Reframe, Portrait Bokeh, Transcript Cut, Multi-Cam Switching, ProRes 422 / HEVC 10-bit export, and 130+ categorized Image Studio Scenery locations.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.51/OHM-1.6.51-macOS-arm64.dmg" length="131213756" type="application/octet-stream" sparkle:edSignature="aD8r6pMkQYUr0nVf/d2uXRFqaTPTc2H3/6Lx1bf7300w3BUR5upalyP9iic6T62FKlV7ID1JxTE4xYG8qOa3DQ=="/>
-        </item>
-        <item>
-            <title>1.6.50</title>
-            <pubDate>Thu, 31 Dec 2026 15:03:15 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.50</link>
-            <sparkle:version>356</sparkle:version>
-            <sparkle:shortVersionString>1.6.50</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Native 3D & 2D Physics Engines, Metal 4K Studio Photorender, Private LAN Model Sync, 24-bit/96kHz Hi-Res Audio & Updated OHM Self-Knowledge**: Added a real-time native Apple SceneKit 3D Physics Engine (gravity, rigid-body collisions, Drop-to-Floor, Burst/Wind/Shake impulses, and Pose Baking), 4× MSAA Metal HDR + SSAO 4K Studio Photorender, and 1-click Blender / Apple Quick Look handoff in 3D Studio; added 2D Rigid-Body Collisions, Elastic Springs, and Magnetic Gravity/Repulsor Fields to OHM Spark’s HTML5 engine; enabled peer-to-peer Private LAN Model Sync to pull installed models directly between paired Macs over local Wi-Fi/Thunderbolt; added 24-bit/96kHz Lossless WAV & Apple ALAC mastering export in Music Studio and 1-click Web 3D Asset capture in Browse; and refreshed OHM’s built-in self-knowledge docs with every studio, setting, and workflow.
-- **Full-Size Resizable Image Enhance Modals & App-Wide Spatial Glass / HIG Craft Pass**: Upgraded every Image Enhance, Inpaint, Outpaint, Crop, Relight, Layer Compositor, Finishing Darkroom, Compare, and Showcase modal across Image Studio and Private Library to open generously full-size with smooth corner drag-to-resize (double-click grip to reset); eliminated double-wrapper outer borders across every modal, confirmation dialog, and Manage Storage; unified macOS HIG pill button heights, chip sizing, and full-pill geometry across all studios; fixed Magic Edit preview cancel and image-switch behavior; and upgraded PAL’s Watchdog live token throughput waveform into a full-width luminous oscilloscope.
-- **Cross-Studio Muscle-Memory Consistency & Categorized Image Scenery (130+ Locations)**: Aligned Settings, History, and primary action placement across every creative studio and reorganized Background Scenery with instant category filter pills and 66 new portrait locations.
-- **Music, Voice & OHM Cut Video Studio Pro Mastery & Frontier Suites**: Includes the unified AI Stem DAW, 7.1.4 Spatial Audio Panner, Sound Design Lab, 12-Chip Vintage Sampler, Interactive Sheet Music & Guitar TAB, Voice Spectral Repair Brush & Mastery Workbench, and full-viewport OHM Cut Video Studio with Apple Vision Background Removal, Smart Reframe, Portrait Bokeh, Transcript Cut, Multi-Cam Switching, ProRes 422 / HEVC 10-bit export, and Music ↔ Video Bridge.
-- **Deep Midnight-Blue 3D Viewports, Live PAL Harmonic Glass Orb, Deep Research & Zero-Chrome Touch ID Vault Lock**: Rich midnight cobalt-blue 3D quad viewports, luminous translucent Spatial Grid across all pages, taller sculptural PAL orb, Private Multi-Source Deep Research with clickable citations, Chat Style Contracts, simple Personal Model controls, Touch ID Vault Lock, and Apple Silicon memory and battery optimizations.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.50/OHM-1.6.50-macOS-arm64.dmg" length="131122534" type="application/octet-stream" sparkle:edSignature="zhjmFNzkARz9A7zectsV6jfdvS3Dkv6FBpMz2mzje1VKoGO5AzIyowRl5XSGS7MS4dNLfvnaHqrZM5TH1bzHBw=="/>
         </item>
     </channel>
 </rss>
