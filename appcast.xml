@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.72</title>
+            <pubDate>Fri, 01 Jan 2027 16:36:04 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.72</link>
+            <sparkle:version>378</sparkle:version>
+            <sparkle:shortVersionString>1.6.72</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Custom Atmosphere & Weather, Background Scenery & Saved Camera Angles in Image Studio**: Generate and store your own reusable **Atmosphere & Weather** and **Background Scenery** presets (with instant offline creative token synthesis + Surprise Me inspiration), and save your exact **Camera Angle & Framing** rig setups (lens, elevation, yaw, roll, zoom, focus X/Y, aperture, and gaze) for 1-click recall with smooth camera glide transitions.
+- **Pace-Setting Unified Live 3D Stage, World-to-Stage 360° HDRI Dome, Neural Look-Dev Lens & Spatial Director**: Kept the real-time Apple Metal 3D Stage live across **Model Lab · Light Lab · Character Lab · Nodes Lab · Animation Studio**; added 1-click **World Lab → 360° Lighting Dome** environment projection, a floating **Direct-Manipulation Gizmo Bar**, **Live Neural Look-Dev Lens**, multi-clause **Natural-Language Spatial Director**, live **Games · Movies · VR** viewport optics & quick actions, and **BPM Audio-Reactive Living 3D**.
+- **Unified Private Library Storage Across Every Studio**: Routed all renders, exports, and saved scenes from **World Lab**, **3D Studio**, **Art Stylize Studio**, **Music Studio**, and **Spark** directly into OHM’s managed **Private Library** instead of external folders.
+- **Image Studio Batch Prompt Persistence Fix**: Fixed edge cases where the active Image Studio prompt could clear or revert during multi-image batch runs across tab switches, batch grid clicks, quick edits, and inline prompt tools.
+- **Art Stylize Studio Across Image Studio, Private Library & Apple Photos**: Transform any generated artwork or personal photo into **Line Art**, **B&W Manga**, **Comic Book**, **2D Cartoon**, **Anime**, **Animated 3D**, **Pencil Sketch**, **Charcoal**, **Watercolor**, **Oil Impasto**, **16-Bit Pixel Art**, **Pop Art**, **Stained Glass**, or **Technical Blueprint** — with both real-time Apple GPU filters and 1-click Local AI Restyle.
+- **Expanded Creative Look Art Mediums & 1-Click Saved Looks**: Added 14 new illustration, comic, manga, cartoon, anime, and stylized 3D presets plus new 1-click Saved Camera Looks.
+- **World Lab & 3D Studio Apple Silicon Performance & Thermal Optimizations**: Reduced idle GPU load, memory overhead, and fan noise across 3D Worlds with persistent GPU resource reuse, smarter viewport caching, and cleaner background resource lifecycle management.
+- **PAL Watchdog Full-Width Real-Time Dashboard, Live PiP Read-Along & Symmetric Launch**: Full-width Apple Silicon hardware & token throughput dashboard in PAL Watchdog, real-time word-by-word read-along captions in the floating PAL PiP, and a centered macOS launch animation.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.72/OHM-1.6.72-macOS-arm64.dmg" length="131959885" type="application/octet-stream" sparkle:edSignature="+oqX//x1XCHjmugjP8Z++PQRcfsynVaW+gCsIUDQjjBGJlDj8beyhvoDp7HZoL7DI8iIwnpcVKOEEDM1bN/xAA=="/>
+        </item>
+        <item>
             <title>1.6.71</title>
             <pubDate>Fri, 01 Jan 2027 15:04:44 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.71</link>
@@ -171,24 +190,6 @@
 - **Native 3D & 2D Physics, 4K Photorendering, Private LAN Model Sync & Lossless Audio**: Real-time SceneKit 3D physics, OHM Spark 2D physics, peer-to-peer Private LAN Model Sync, Hi-Res Lossless WAV & ALAC mastering, and Universal Open / Import (`⌘O`).
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.63/OHM-1.6.63-macOS-arm64.dmg" length="131749876" type="application/octet-stream" sparkle:edSignature="gPjrRP5jWB2V3rlMJyk1bgXkNfd4CSS2tGzB2uvMp7V36/MyWDpmuMYu7soGDOTjQQr4U5TNZ3LemiXDyqRbBw=="/>
-        </item>
-        <item>
-            <title>1.6.62</title>
-            <pubDate>Fri, 01 Jan 2027 01:56:08 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.62</link>
-            <sparkle:version>368</sparkle:version>
-            <sparkle:shortVersionString>1.6.62</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **OHM Worlds Sculptural Landscape Studio, Directional Shading & Showcase Fixes**: Reimagined 3D Worlds with a classic tactile left Camera Trackball & live Nano-Preview dock, 4 camera memory viewpoints, a top 3D Object Creation shelf (*Chrome Orb · Pyramid · Ring Portal · Monolith · Boulder · Pine*), directional sunlight & shadow terrain shading with sandy beaches and crystal-clear turquoise water, an interactive Sky & Sun Trackball, floating Wonder Stamps (*Surprise Me · Volcano · Twin Peaks · Lagoon Atoll · Aurora Night · Stone Arch*), and fixes so every biome showcase and wonder stamp renders cleanly without blanking the viewport.
-- **PAL Watchdog Real-Time Apple Silicon Telemetry & Silky Orb Motion**: Added live **Metal GPU %** and **CPU Load %** rolling sparklines, **Unified Memory** readout, and **Silicon Thermals & Fan RPM** monitoring directly to PAL’s Watchdog Monitor, while smoothing and slowing PAL’s liquid-crystal orb and orbital rings for calm, jitter-free motion.
-- **3D Studio Spatial Inspector Redesign, Look A/B/C/D Compare & Real `.3mf` Export**: Reorganized 3D Studio’s workspaces (**Worlds · Lighting · Characters · Nodes · Animate**) with calm segmented macOS inspectors, pinned bottom action footers, **Look A/B/C/D** lighting snapshots, interactive IK posing, click-to-toggle 2D node graphs, slicer-ready binary `.3mf` archives, auto-attached **AI Restyle 3D → Images**, and consistent canvas-first proportions.
-- **Unified Live Render Status Bar Across All Creative Studios**: Added a consistent live progress rail with stage readout, percentage badge, elapsed/ETA timing, and quick Stop control right beneath the header in **3D Studio**, **Video**, **Voice**, and **Storyboards**, matching **Images** and **Music**.
-- **3D Studio 6-Workspace Production Suite (`Objects · Worlds · Lighting · Characters · Nodes · Animate`)**: Complete Apple Silicon 3D suite with 1-click showcases across every tab, multi-brush live sculpting, hydraulic terrain erosion, carved rivers, 24-hour sky & weather, procedural HDRI reflections, 19-bone IK characters, procedural geometry nodes, and native Metal MP4 rendering.
-- **Fine-Precision Image Controls, OHM Lab 13 Instruments & Tactile Studio Stages**: Extended Image Studio guidance precision (`1.0–30.0`), expanded Theorem Lab to 13 interactive visual sandboxes, and unified in-place Library Enhance, Darkroom Light Table, Optical Director’s Viewfinder, Voice Performance Stage, and Music Magic Stage.
-- **Native 3D & 2D Physics, 4K Photorendering, Private LAN Model Sync & Lossless Audio**: Real-time SceneKit 3D physics, OHM Spark 2D physics, peer-to-peer Private LAN Model Sync, Hi-Res Lossless WAV & ALAC mastering, and Universal Open / Import (`⌘O`).
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.62/OHM-1.6.62-macOS-arm64.dmg" length="131570188" type="application/octet-stream" sparkle:edSignature="8cNA6wl80Xg8OYBA13ZFajJ7AQGxwFikTUi0ydcRIXfl/yAMNQmRF1xDd31NBfn3K6iyuwT4DLLX8QGNPK2uCQ=="/>
         </item>
     </channel>
 </rss>
