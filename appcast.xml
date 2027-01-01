@@ -3,6 +3,24 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.61</title>
+            <pubDate>Fri, 01 Jan 2027 01:34:17 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.61</link>
+            <sparkle:version>367</sparkle:version>
+            <sparkle:shortVersionString>1.6.61</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **Playful OHM Worlds Cockpit — Interactive Sky Trackball, Wonder Stamps & Surprise Me**: Reimagined 3D Worlds into a tactile, curiosity-driven landscape playground with a draggable Sky & Sun Trackball (sweep smoothly from starry emerald-aurora night to golden dawn and sunset), a 1-click **Surprise Me** world mutator, floating **Wonder Stamps** (*Volcano · Twin Peaks · Lagoon Atoll · Aurora Night · Stone Arch*), a live horizon compass, drifting clouds, and animated weather particles.
+- **PAL Watchdog Real-Time Apple Silicon Telemetry & Silky Orb Motion**: Added live **Metal GPU %** and **CPU Load %** rolling sparklines, **Unified Memory** readout, and **Silicon Thermals & Fan RPM** monitoring directly to PAL’s Watchdog Monitor, while smoothing and slowing PAL’s liquid-crystal orb and orbital rings for calm, jitter-free motion.
+- **3D Studio Spatial Inspector Redesign, Look A/B/C/D Compare & Real `.3mf` Export**: Reorganized 3D Studio’s workspaces (**Worlds · Lighting · Characters · Nodes · Animate**) with calm segmented macOS inspectors, pinned bottom action footers, **Look A/B/C/D** lighting snapshots, interactive IK posing, click-to-toggle 2D node graphs, slicer-ready binary `.3mf` archives, auto-attached **AI Restyle 3D → Images**, and consistent canvas-first proportions.
+- **Unified Live Render Status Bar Across All Creative Studios**: Added a consistent live progress rail with stage readout, percentage badge, elapsed/ETA timing, and quick Stop control right beneath the header in **3D Studio**, **Video**, **Voice**, and **Storyboards**, matching **Images** and **Music**.
+- **3D Studio 6-Workspace Production Suite (`Objects · Worlds · Lighting · Characters · Nodes · Animate`)**: Complete Apple Silicon 3D suite with 1-click showcases across every tab, multi-brush live sculpting, hydraulic terrain erosion, carved rivers, 24-hour sky & weather, procedural HDRI reflections, 19-bone IK characters, procedural geometry nodes, and native Metal MP4 rendering.
+- **Fine-Precision Image Controls, OHM Lab 13 Instruments & Tactile Studio Stages**: Extended Image Studio guidance precision (`1.0–30.0`), expanded Theorem Lab to 13 interactive visual sandboxes, and unified in-place Library Enhance, Darkroom Light Table, Optical Director’s Viewfinder, Voice Performance Stage, and Music Magic Stage.
+- **Native 3D & 2D Physics, 4K Photorendering, Private LAN Model Sync & Lossless Audio**: Real-time SceneKit 3D physics, OHM Spark 2D physics, peer-to-peer Private LAN Model Sync, Hi-Res Lossless WAV & ALAC mastering, and Universal Open / Import (`⌘O`).
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.61/OHM-1.6.61-macOS-arm64.dmg" length="131557974" type="application/octet-stream" sparkle:edSignature="kHxlOiN2vTPQWzgdDRX0P5SzKKVmskQWY+YuxBs89h0psJDgZ4O06hk5kUBdnmPrgD0Od6wowdOux4bZsE3sBg=="/>
+        </item>
+        <item>
             <title>1.6.60</title>
             <pubDate>Fri, 01 Jan 2027 01:16:32 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.60</link>
@@ -176,23 +194,6 @@
 - **Music, Voice & OHM Cut Video Studio Pro Suites**: Includes the unified AI Stem DAW, 7.1.4 Spatial Audio Panner, Sound Design Lab, 12-Chip Vintage Sampler, Interactive Sheet Music & Guitar TAB, Voice Spectral Repair & Mastery Workbench, full-viewport OHM Cut Video Studio, and 130+ categorized Image Studio Scenery locations.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.52/OHM-1.6.52-macOS-arm64.dmg" length="131222289" type="application/octet-stream" sparkle:edSignature="qnTaeBjh5JW/bRy/nJiA7N97/KJMjE9fS30jILjrdZ/2wdpFtjcS5QUcPx30GygflWXBk3fG8zc7jBB8wexmAA=="/>
-        </item>
-        <item>
-            <title>1.6.51</title>
-            <pubDate>Thu, 31 Dec 2026 16:57:23 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.51</link>
-            <sparkle:version>357</sparkle:version>
-            <sparkle:shortVersionString>1.6.51</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Storyboards Director’s Stage & Video Cinema Touch Stage**: Added a tactile **Director’s Stage** to Storyboards with an interactive **Story Rhythm & Tension Curve** (Pixar 3-Act, Apple Keynote, A24 Slow-Burn, 30s Trailer), top-down **Blocking Floorplan** with live 180°-rule sightline, **Director’s Camera Dice**, **Continuity DNA Lock**, and a playable **Ken Burns Animatic Theater** with local Scratch VO; plus a **Cinema Touch Stage** in Video Studio with a **2D Camera Motion & Energy XY Pad**, circular **Film-Stock Color Mood Wheel** (35mm Grain, Halation & Anamorphic Flare), **Beat-Drop Rhythm Cutter**, and **Apple Keynote Kinetic Title Styler**.
-- **Universal In-Tool Open / Import (`⌘O`) from Private Library or External Drives**: Every studio tool (`Chat · Notebook · Browse · Images · Storyboards · 3D · Video · Voice · Music · Spark`) now includes a consistent top-bar **Open / Import (`⌘O`)** modal so you can browse compatible Private Library items or import directly from Macintosh HD, iCloud, and external drives without ever leaving your active studio.
-- **Voice Studio Apple-Style Performance Stage, De-Robotizer, Broadcast Mastering & Inline Foley**: Added a tactile **Voice Performance Stage** featuring a luminous **2D Performance XY Pad** with 6 vocal delivery presets (*Apple Keynote · Late-Night NPR · Pixar Storyteller · Cinema Trailer · Calm Meditation · Hype Broadcast*), **Voice DNA Mixer** to blend two voices into a custom vocal timbre, top-down **Interactive Spatial Soundstage** across 6 acoustic rooms, **1-Second First-Line Soundcheck**, native CoreAudio **De-Robotizer** (continuous warm room tone, organic micro-breaths, and natural podcast cross-talk), **Neumann U87 / Apple Podcasts Broadcast Mastering** with live **Original ↔ Mastered A/B Compare**, **Apple Music–style Live Word-by-Word Karaoke**, and procedural **Inline Foley** sound cues (`[chime]`, `[applause]`, `[rain]`, `[typing]`, `[whoosh]`, `[page_turn]`, `[vinyl]`).
-- **Native 3D & 2D Physics Engines, Metal 4K Studio Photorender, Private LAN Model Sync, 24-bit/96kHz Hi-Res Audio & Updated OHM Self-Knowledge**: Added a real-time native Apple SceneKit 3D Physics Engine (gravity, rigid-body collisions, Drop-to-Floor, Burst/Wind/Shake impulses, and Pose Baking), 4× MSAA Metal HDR + SSAO 4K Studio Photorender, and 1-click Blender / Apple Quick Look handoff in 3D Studio; added 2D Rigid-Body Collisions, Elastic Springs, and Magnetic Gravity/Repulsor Fields to OHM Spark’s HTML5 engine; enabled peer-to-peer Private LAN Model Sync to pull installed models directly between paired Macs over local Wi-Fi/Thunderbolt; added 24-bit/96kHz Lossless WAV & Apple ALAC mastering export in Music Studio and 1-click Web 3D Asset capture in Browse; and refreshed OHM’s built-in self-knowledge docs with every studio, setting, and workflow.
-- **Full-Size Resizable Image Enhance Modals & App-Wide Spatial Glass / HIG Craft Pass**: Upgraded every Image Enhance, Inpaint, Outpaint, Crop, Relight, Layer Compositor, Finishing Darkroom, Compare, and Showcase modal across Image Studio and Private Library to open generously full-size with smooth corner drag-to-resize (double-click grip to reset); eliminated double-wrapper outer borders across every modal, confirmation dialog, and Manage Storage; unified macOS HIG pill button heights, chip sizing, and full-pill geometry across all studios; fixed Magic Edit preview cancel and image-switch behavior; and upgraded PAL’s Watchdog live token throughput waveform into a full-width luminous oscilloscope.
-- **Music, Voice & OHM Cut Video Studio Pro Mastery Suites**: Includes the unified AI Stem DAW, 7.1.4 Spatial Audio Panner, Sound Design Lab, 12-Chip Vintage Sampler, Interactive Sheet Music & Guitar TAB, Voice Spectral Repair Brush & Mastery Workbench, full-viewport OHM Cut Video Studio with Apple Vision Background Removal, Smart Reframe, Portrait Bokeh, Transcript Cut, Multi-Cam Switching, ProRes 422 / HEVC 10-bit export, and 130+ categorized Image Studio Scenery locations.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.51/OHM-1.6.51-macOS-arm64.dmg" length="131213756" type="application/octet-stream" sparkle:edSignature="aD8r6pMkQYUr0nVf/d2uXRFqaTPTc2H3/6Lx1bf7300w3BUR5upalyP9iic6T62FKlV7ID1JxTE4xYG8qOa3DQ=="/>
         </item>
     </channel>
 </rss>
