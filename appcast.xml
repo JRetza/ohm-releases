@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.63</title>
+            <pubDate>Fri, 01 Jan 2027 02:31:56 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.63</link>
+            <sparkle:version>369</sparkle:version>
+            <sparkle:shortVersionString>1.6.63</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **OHM Worlds Volumetric Apple Metal GPU Engine, Cinema Optics & Living Ambience**: Upgraded 3D Worlds with true 3D volumetric raymarched clouds casting moving shadows onto mountains and water, swirling valley mist and crepuscular god-rays, real-time GPU evergreen forests, animated alpine rivers and waterfalls, rolling ocean swells with storm raindrop ripples, raymarched **Floating Sky Islands** (with cascading waterfalls) and **Ancient Stone Arches** with click-to-place positioning, dynamic weather optics (*Lightning Storm · Embers & Fireflies · Snowfall Mist · Anamorphic Lens Flare*), **World Cinema Optics** (*14–100mm Focal Length · Tilt-Shift Miniature Mode · 6 Film Looks*), a **2D Terrain Lab** with **Image-to-Mountain** import, multi-object **Boolean CSG** & 7-material **Material Lab**, 6-surface **Water & Caustics Lab**, **Celestial Optics** (*Ringed Planet · Twin Moons · Milky Way · Rainbow*), **Describe a World** prompt bar, **Flythrough Timeline & MP4 Export**, **360° Skybox & Beauty/Depth/Normal Export**, live procedural **World Soundscape** ambience, and 1-click handoff to **Image Studio (`AI Photo`)** and **Video Studio (`AI Video`)**.
+- **OHM Worlds Sculptural Cockpit & Showcase Polish**: Classic tactile left Camera Trackball & live Nano-Preview dock, 4 camera memory viewpoints, top 3D Object Creation shelf, interactive Sky & Sun Trackball, and floating Wonder Stamps (*Surprise Me · Volcano · Twin Peaks · Lagoon Atoll · Aurora Night · Stone Arch*).
+- **PAL Watchdog Real-Time Apple Silicon Telemetry & Silky Orb Motion**: Live **Metal GPU %** and **CPU Load %** rolling sparklines, **Unified Memory** readout, and **Silicon Thermals & Fan RPM** monitoring in PAL’s Watchdog Monitor, plus calmer, smoother PAL orb motion.
+- **3D Studio Spatial Inspector Redesign, Look A/B/C/D Compare & Real `.3mf` Export**: Calm segmented macOS inspectors across **Worlds · Lighting · Characters · Nodes · Animate**, pinned bottom action footers, **Look A/B/C/D** lighting snapshots, interactive IK posing, click-to-toggle 2D node graphs, slicer-ready binary `.3mf` archives, and auto-attached **AI Restyle 3D → Images**.
+- **Unified Live Render Status Bar Across All Creative Studios**: Consistent live progress rail with stage readout, percentage badge, elapsed/ETA timing, and Stop control right beneath the header in **3D Studio**, **Video**, **Voice**, and **Storyboards**, matching **Images** and **Music**.
+- **3D Studio 6-Workspace Production Suite (`Objects · Worlds · Lighting · Characters · Nodes · Animate`)**: Complete Apple Silicon 3D suite with 1-click showcases across every tab, multi-brush live sculpting, hydraulic terrain erosion, carved rivers, 24-hour sky & weather, procedural HDRI reflections, 19-bone IK characters, procedural geometry nodes, and native Metal MP4 rendering.
+- **Fine-Precision Image Controls, OHM Lab 13 Instruments & Tactile Studio Stages**: Extended Image Studio guidance precision (`1.0–30.0`), expanded Theorem Lab to 13 interactive visual sandboxes, and unified in-place Library Enhance, Darkroom Light Table, Optical Director’s Viewfinder, Voice Performance Stage, and Music Magic Stage.
+- **Native 3D & 2D Physics, 4K Photorendering, Private LAN Model Sync & Lossless Audio**: Real-time SceneKit 3D physics, OHM Spark 2D physics, peer-to-peer Private LAN Model Sync, Hi-Res Lossless WAV & ALAC mastering, and Universal Open / Import (`⌘O`).
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.63/OHM-1.6.63-macOS-arm64.dmg" length="131749876" type="application/octet-stream" sparkle:edSignature="gPjrRP5jWB2V3rlMJyk1bgXkNfd4CSS2tGzB2uvMp7V36/MyWDpmuMYu7soGDOTjQQr4U5TNZ3LemiXDyqRbBw=="/>
+        </item>
+        <item>
             <title>1.6.62</title>
             <pubDate>Fri, 01 Jan 2027 01:56:08 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.62</link>
@@ -175,25 +194,6 @@
 - **Live PAL Harmonic Glass Orb, Zero-Chrome Touch ID Vault Lock & App-Wide Spatial Glass Polish**: Upgraded PAL into a taller sculptural glass orb over the luminous translucent Spatial Grid with clearer local voice pacing and a full-width Watchdog throughput oscilloscope; concealed workspace chrome behind Touch ID Vault Lock; eliminated double-wrapper borders across modals and Manage Storage; normalized macOS HIG pill button and chip sizing across every studio; streamlined the Local Models Hub with Zero-Trust Model Security Guard verification and resident-model eject controls; and tuned Apple Silicon memory, GPU, thermal, and battery performance across all studios.
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.54/OHM-1.6.54-macOS-arm64.dmg" length="131314856" type="application/octet-stream" sparkle:edSignature="oF1RBy9QrQRKjLeaoyRXHYphq2D2Mg7mOAnQhTlZdjQ07oU2wbYqlgh/wJVxGkFjSPvU+dgngSTY4Qv+dqJLBw=="/>
-        </item>
-        <item>
-            <title>1.6.53</title>
-            <pubDate>Thu, 31 Dec 2026 18:04:42 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.53</link>
-            <sparkle:version>359</sparkle:version>
-            <sparkle:shortVersionString>1.6.53</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **Unified In-Place Image Enhance & Full-Canvas Preview Modals**: Added the unified `Magic Edit · Edit · Enhance · Send to · Export` glass action bar directly inside Private Library and Fullscreen image previews so every Enhance tool runs right in place without leaving the preview; expanded Develop & Adobe XMP, Infinite Uncrop (with live frame expansion preview), Live Sketch Split Canvas, Spatial Lens, Spatial Moodboard, and Video Editor to open full-size and drag-resizable with edge-to-edge previews; and made the Image Studio Look Preview sphere interactive so you can drag to frame composition directly.
-- **Spatial Sidebar Project Switcher, Balanced System Monitor & Non-Destructive PAL PiP**: Replaced the sidebar footer with a single frosted Project Switcher capsule and circular quick-create button that keeps your active studio tool as the sole visual focus; evenly distributed the System Memory & Metal popover action buttons; and added a non-destructive close button to the floating PAL PiP window so you can hide it without ending your live conversation.
-- **Storyboards Director’s Stage & Video Cinema Touch Stage**: Added a tactile Director’s Stage to Storyboards with an interactive Story Rhythm & Tension Curve, top-down Blocking Floorplan, Camera Dice, Continuity DNA Lock, and playable Animatic Theater; plus a Cinema Touch Stage in Video Studio with a 2D Camera Motion & Energy XY Pad, Film-Stock Color Mood Wheel, Beat-Drop Rhythm Cutter, and Kinetic Title Styler.
-- **Universal In-Tool Open / Import (`⌘O`)**: Browse compatible Private Library creations or import directly from Macintosh HD, iCloud, and external drives from any creative studio without leaving your active workspace.
-- **Voice Studio Performance Stage & Broadcast Mastering**: Added a tactile 2D Voice Performance XY Pad, Voice DNA Mixer, Interactive Spatial Soundstage, 1-Second Soundcheck, natural speech De-Robotizer, Broadcast Mastering with A/B Compare, live word-by-word karaoke, and inline sound cues.
-- **Native 3D & 2D Physics, Metal 4K Photorender, Private LAN Model Sync & 24-bit/96kHz Audio**: Added real-time 3D physics and 4K photorendering with Blender and Quick Look handoff in 3D Studio, 2D physics in OHM Spark, peer-to-peer Private LAN Model Sync between paired Macs, 24-bit/96kHz Lossless WAV & ALAC export in Music Studio, and 1-click Web 3D Asset capture in Browse.
-- **App-Wide Spatial Glass & macOS HIG Craft Pass**: Eliminated double-wrapper borders across every modal and Manage Storage, normalized pill button and chip sizing across all studios, fixed Magic Edit preview cancel and image-switch behavior, and upgraded PAL’s live throughput meter into a full-width oscilloscope.
-- **Music, Voice & OHM Cut Video Studio Pro Suites**: Includes the unified AI Stem DAW, 7.1.4 Spatial Audio Panner, Sound Design Lab, 12-Chip Vintage Sampler, Interactive Sheet Music & Guitar TAB, Voice Spectral Repair & Mastery Workbench, full-viewport OHM Cut Video Studio, and 130+ categorized Image Studio Scenery locations.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.53/OHM-1.6.53-macOS-arm64.dmg" length="131225732" type="application/octet-stream" sparkle:edSignature="rjD4y4h2oiVNbsJC9IIO31mjMbWaMZspT6Tj9YgJ6OdMJp43YK61jwiu0ztHiI9QE427M5SedbMy4MAmnXIhDg=="/>
         </item>
     </channel>
 </rss>
