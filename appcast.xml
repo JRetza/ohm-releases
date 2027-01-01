@@ -3,6 +3,25 @@
     <channel>
         <title>OHM</title>
         <item>
+            <title>1.6.69</title>
+            <pubDate>Fri, 01 Jan 2027 12:46:42 -0600</pubDate>
+            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.69</link>
+            <sparkle:version>375</sparkle:version>
+            <sparkle:shortVersionString>1.6.69</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **World Lab & 3D Studio Apple Silicon Performance, Memory & Thermal Optimizations**: Significantly reduced idle GPU load, fan noise, and memory overhead across 3D Worlds through persistent GPU resource reuse, smarter viewport caching, automatic temporary file cleanup after movie exports, and cleaner background ambience lifecycle management.
+- **World Lab & 3D Studio Apple Silicon Performance, Memory & Thermal Optimizations**: Significantly reduced idle GPU load, fan noise, and memory overhead across 3D Worlds through persistent GPU resource reuse, smarter viewport caching, automatic temporary file cleanup after movie exports, and cleaner background ambience lifecycle management.
+- **World Lab Sculptural Mini-3D Shelf (`Create · Edit · Sky & Fog`), Real-Time Wireframe Mode & Top-Bar Save/Open**: Replaced text-chip clutter with custom-painted mini 3D shaded shape tiles (*Ocean · Mountain · Pine Forest · Sky Island · Stone Arch · Chrome Orb · Ring Portal · Pyramid · Lighthouse · Torii Gate · Crystal Spires · Viaduct*), glossy Material & Water swatches, instant **Shaded · Wireframe · Hybrid** Apple Metal viewport modes, and prominent top-bar **Save** and **Open** preserving full `.ohmworld` scenes (including painted 2D Terrain Lab heightmaps) alongside PNG snapshots.
+- **2D Terrain Lab Painting Fix & Clean Single-Wrapper Modal**: Fixed click/drag canvas painting and live GPU heightmap elevation sync in World Lab’s 2D Terrain Lab, added a live brush reticle and 1-click **Fractal Peaks** stamp, and removed the double-border modal wrapper.
+- **World Lab Console-Grade Apple Metal PBR, 3D Triplanar Cliffs, Voronoi Fractures, Zoom & Pan**: Real-time Apple Metal GPU engine with analytical slope-eroded geology, true 3D triplanar rock-wall micro-normals, Voronoi cellular granite fractures, lacy shoreline surf foam, close-range micro-horizon contact shadows, stippled pine needle canopies, 5-octave glittering ocean waves, crystalline snow sparkle glints, smooth scroll-wheel/trackpad zoom, Right/Shift-drag panning, double-click camera reset, and a live **Micro Detail** slider.
+- **3D Studio 6-Lab Spatial Architecture (`Model Lab · World Lab · Character Lab · Light Lab · Nodes Lab · Animation Studio`) & Universal `Games · Movies · VR` Engine**: Reorganized 3D Studio around one unified spatial scene with a live **Destination Selector (`Games · Movies · VR`)**, a real-time **Living Scene & Triangle Budget Strip**, and 1-click **Ship Game Pack / Ship Film Pack / Ship VR Pack** export.
+- **Symmetric Center-Screen Launch Animation**: Fixed the macOS opening animation so OHM blooms outward cleanly from the exact center of the screen — matching the mirror inverse of its power-off closing animation.
+- **PAL Watchdog Full-Width Real-Time Apple Silicon Dashboard & Live PiP Read-Along**: Full-width 4-card live hardware dashboard (**Metal GPU**, **Silicon CPU**, **Unified Memory** with headroom bar, and **Thermals & Fans**) plus a full-width **Live Token Throughput Oscilloscope** and real-time word-by-word karaoke read-along captions in the floating PAL PiP.
+]]></description>
+            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.69/OHM-1.6.69-macOS-arm64.dmg" length="131865053" type="application/octet-stream" sparkle:edSignature="r6EyKebP+gshwCuSX8u1M/q85JmyKUimhDjG8Www8N0XLRnvfpcGyntG9LwzaRx/wXBjcX6R7AKPAzdG+K6EAQ=="/>
+        </item>
+        <item>
             <title>1.6.68</title>
             <pubDate>Fri, 01 Jan 2027 11:28:22 -0600</pubDate>
             <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.68</link>
@@ -168,25 +187,6 @@
 - **Native 3D & 2D Physics, 4K Photorendering, Private LAN Model Sync & Lossless Audio**: Real-time SceneKit 3D physics, OHM Spark 2D physics, peer-to-peer Private LAN Model Sync, Hi-Res Lossless WAV & ALAC mastering, and Universal Open / Import (`⌘O`).
 ]]></description>
             <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.60/OHM-1.6.60-macOS-arm64.dmg" length="131528111" type="application/octet-stream" sparkle:edSignature="7nuLirC1W5ypQO6WNToHTTFydwieu0NWtN9YOhx7YKdEFi/8eTfqYtXK0Sudz5RthSFmgVci1drUKf31zqtECw=="/>
-        </item>
-        <item>
-            <title>1.6.59</title>
-            <pubDate>Thu, 31 Dec 2026 23:55:37 -0600</pubDate>
-            <link>https://github.com/JRetza/ohm-releases/releases/tag/v1.6.59</link>
-            <sparkle:version>365</sparkle:version>
-            <sparkle:shortVersionString>1.6.59</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- **3D Studio Spatial Inspector Redesign & Maximized Viewports**: Reorganized 3D Studio’s workspaces (**Worlds · Lighting · Characters · Nodes · Animate**) with calm segmented macOS inspectors, pinned bottom action footers, and consistent canvas-first proportions so the main 3D viewports and ray-traced monitor own the screen, while fixing overlapping camera controls and compacting the animation timeline.
-- **Unified Live Render Status Bar Across All Creative Studios**: Added a consistent live progress rail with stage readout, percentage badge, elapsed/ETA timing, and quick Stop control right beneath the header in **3D Studio**, **Video**, **Voice**, and **Storyboards**, matching **Images** and **Music**.
-- **3D Studio 6-Workspace Production Suite (`Objects · Worlds · Lighting · Characters · Nodes · Animate`)**: Expanded 3D Studio into 6 seamless Apple Silicon workspaces with 1-click starter showcases in every tab — **Objects** (Starter Scenes, Smart Kitbash & CAD Parts, 1-click Stage It, multi-brush live sculpting, build-plate auto-nesting, and material baking), **Worlds** (hydraulic erosion, carved rivers & roads, stone arches, 24-hour sky & weather, ecosystem scatter, GPU particles, and game-world export), **Lighting** (click-to-highlight look-dev, photometric profiles, filmic tone mapping, exposure metering, procedural HDRI reflections, gobos, and cinema rigs), **Characters** (articulated IK posing, strand hair grooming, modular wardrobe, facial morphs, lip-sync, crowd scatter, and skinned rig export), **Nodes** (visual wire-and-socket graph, natural-language prompt compilation, procedural city blocks & botanical trees, Boolean CSG, surface scatter, and remeshing), and **Animate** (F-curve velocity editor, interactive dope sheet, Music BPM beat-sync, compositor passes, multi-camera cuts, batch render queue, native Metal MP4 rendering, and 1-click AI restyle handoff).
-- **Fine-Precision Image Controls & Unified Studio Proportions**: Extended Image Studio guidance precision and range with fine nudge controls, aligned Music Studio and OHM Spark prompt bars with consistent right-aligned settings muscle memory, and expanded Spark’s main canvas.
-- **OHM Lab — 13 Playable AI, Math & Physics Instruments**: Expanded Theorem Lab with interactive visual sandboxes covering self-attention, diffusion guidance, Fourier sampling, Bayesian belief updates, quantization tradeoffs, latent space exploration, prompt inspection, and chaotic attractors.
-- **Tactile Studio Stages Across Images, Storyboards, Video, Voice & Music**: Includes the synced Darkroom Light Table and Steal Look in Images; Optical Director’s Viewfinder and 1-Click Local Table Read in Storyboards; Match Frame Grade and Magnetic Beat-Drop Auto-Cut in Video; Direct Emotion Paint, Performance Stage, De-Robotizer, and Broadcast Mastering in Voice; and Hum/Tap-a-Beat and Mood Morph XY in Music.
-- **Unified In-Place Library Enhance, Full-Canvas Modals & Spatial Sidebar Polish**: Run Magic Edit, Develop, and all Enhance tools right inside Private Library and Fullscreen previews with full-size resizable modals, a streamlined frosted Project Switcher in the sidebar, balanced System Monitor actions, non-destructive PAL PiP close, and Universal Open / Import (`⌘O`).
-- **Native 3D & 2D Physics, 4K Studio Photorendering, Private LAN Model Sync & Lossless Audio**: Real-time 3D rigid-body physics and 4K studio photorendering, 2D physics in OHM Spark, peer-to-peer Private LAN Model Sync between paired Macs, Hi-Res Lossless WAV & ALAC mastering in Music Studio, and 1-click Web 3D capture in Browse.
-]]></description>
-            <enclosure url="https://github.com/JRetza/ohm-releases/releases/download/v1.6.59/OHM-1.6.59-macOS-arm64.dmg" length="131546289" type="application/octet-stream" sparkle:edSignature="qDtFNRYTNoRdtidB5dX5TwDtCN6vx+Il5buGWYPT00sbYVj4utFnEKjj6TToMwAi065LkVXy3GGgDwKGPH/8Dw=="/>
         </item>
     </channel>
 </rss>
